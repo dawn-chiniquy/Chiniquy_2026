@@ -1,0 +1,10 @@
+Genome	Phylum	Class	Order	Family_tax	Genus	Species	Core_Microbiome	Frac_Pres_Exp	Core_95	GH10	GH11	GH3	GH43	GH51	GH62	hemicellulose_GH_total
+AngeloEnr2023_xylan_30_C12_OT19_TP14_concoct_5	p__Acidobacteriota	c__Acidobacteriae	o__Acidobacteriales	f__Acidobacteriaceae	g__Terriglobus_A	s__	TRUE	100	TRUE	1	0	6	13	2	0	22
+AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_metabat.16	p__Proteobacteria	c__Alphaproteobacteria	o__Caulobacterales	f__Caulobacteraceae	g__BOG-938	s__	TRUE	100	TRUE	0	0	2	1	1	0	4
+AngeloEnr2023_lbgedit_82_MCC_GL30_TRA_spades_metabat.6	p__Proteobacteria	c__Alphaproteobacteria	o__Rhizobiales	f__Xanthobacteraceae	g__Bradyrhizobium	s__	TRUE	100	TRUE	1	0	2	0	0	0	3
+AngeloEnr2023_lbgedit_85_MCD_GL30_TRA_spades_concoct_13	p__Proteobacteria	c__Alphaproteobacteria	o__Rhizobiales	f__Xanthobacteraceae	g__Bradyrhizobium	s__	TRUE	100	TRUE	1	0	2	0	0	0	3
+AngeloEnr2023_xylan_51_C01_OT19_TP21_metabat.18	p__Proteobacteria	c__Alphaproteobacteria	o__Rhizobiales	f__Xanthobacteraceae	g__Bradyrhizobium	s__	TRUE	100	TRUE	1	0	1	0	1	0	3
+AngeloEnr2023_xylan_65_C05_OT13_TP21_spades_concoct_29	p__Proteobacteria	c__Alphaproteobacteria	o__Rhizobiales	f__Xanthobacteraceae	g__Bradyrhizobium	s__	TRUE	100	TRUE	1	0	2	0	0	0	3
+AngeloEnr2023_xylanedit_77_MCA_GL30_TRB_concoct_27	p__Proteobacteria	c__Alphaproteobacteria	o__Rhizobiales	f__Xanthobacteraceae	g__Bradyrhizobium	s__	TRUE	100	TRUE	1	0	1	0	0	0	2
+AngeloEnr2023_xylanedit_80_MCA_4C_TRB_concoct_0	p__Proteobacteria	c__Alphaproteobacteria	o__Rhizobiales	f__Rhizobiaceae	g__Mesorhizobium	s__	FALSE	98.5915493	TRUE	0	0	1	0	1	0	2
+AngeloEnr2023_xylan_03_C01_OT19_TP07_spades_metabat.3	p__Proteobacteria	c__Alphaproteobacteria	o__Rhizobiales	f__Rhizobiaceae	g__Mesorhizobium	s__	FALSE	97.18309859	TRUE	0	0	1	0	0	0	1

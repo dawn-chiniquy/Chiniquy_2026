@@ -1,0 +1,285 @@
+---
+title: "new Enrichment Data Analysis Scripts "
+output: html_notebook
+---
+
+#####################
+#### iTagger Analyses
+#####################
+
+#### Raw data from 16S rRNA v4 amplicon datasets sequenced on the Illumina MiSeq platform
+#### with v3 chemistry were clustered using the iTagger pipeline (Tremblay et al2015) with default settings, 
+#### with the following exceptions: 1) samples with less than 500 reads were discarded, 2) a custom
+####  database comprised of dereplicated  Silva databases was used for taxonomic classification. 
+#### The resulting OTU table was processed with the bash script "cleanup_otu_table.sh" to remove chloroplast 
+#### and mitochondiral contaminants, and to reformat incomplete taxonomic assignments for use downstream use in 
+#### R. 
+
+
+```{r}
+#clears current global environment
+rm(list = ls())
+
+# Sets the main working directory containing your OTU table and mapping file.
+root_directory<-"./"
+setwd(".")
+
+# Sources functions used in analysis 
+source("itag_diversity.R")
+library(plyr)
+
+farrowAndBall_palette <- c(
+  "#4d5b6a" #Stiffkey Blue
+  ,"#6a90b4" #Cook's Blue
+  ,"#599ec4" #ST Giles Blue
+  ,"#a1c5c8" #Blue Ground
+  ,"#7997a1" #Stone Blue
+  ,"#427e83" #Vardo
+  ,"#84b59c" #Arsenic
+  ,"#919f70" #Yeabridge Green
+  ,"#686a47" #Bancha
+  ,"#c8bd83" #Churlish Green
+  ,"#cb9e59" #India Yellow
+  ,"#ecc363" #Babouche
+  ,"#c57b67" #Red Earth
+  ,"#d65f3d" #Charlotte's Locks
+  ,"#a04344" #Incarnadine
+  ,"#bf7a8f" #Rangwali
+  ,"#8d8089" #Brassica
+  ,"#50414c" #Pelt
+  ,"#e5e0db" #Strong White
+  ,"#444546" #Off-Black
+)
+
+
+# Sets the RNG seed for rarifaction commands
+set.seed(42)
+
+get_OTU_tables("otu_table_fixed_isolates.txt",minreadspersample=100,
+               rarifycount=100,threshold_sample=1,threshold_readcount=1)
+#This OTU table had some empty wells removed. 
+# Gets the OTU tables used in the remainder of the analyses. 
+  # The first argument is the name of the otu table file.
+  # minreadspersample   = minimum number of reads that a sample must have to be 
+  #                       included in the analysis.
+  # rarifycount         = the read depth to which all samples will be randomly sampled
+  #                       in the rarefied tables.
+  # threshold_sample,   = OTUs without at least threshold_readcount number of reads in
+  # threshold_readcount   at least threshold_sample number of samples are excluded in 
+  #                       the measureable OTU tables.jgi
+
+
+get_mapping_file("metadata_isolates.txt","Site")
+
+#env$SampleType<-factor(env$Sample,levels=c("soil","rhizosphere","root"))
+#env$Month<-factor(env$Month,levels=c("July","September"))
+
+raw_env<- env
+raw_env<- test_samplenames(OTU_table_full,raw_env)
+rm(env)
+
+#raw_env$Timepoint<-factor(raw_env$Timepoint,levels=c("0","1","2","3","4","5","6","7","8","9","10","11","12"))
+#raw_env$compound<-factor(raw_env$compound,levels=c("T0_soil_tea","no_compound","arabinoxylan","glucoranoxylan","mannan","locust_bean_gum","cellobiose","cellopentose","megamix"))
+#raw_env$time<-factor(raw_env$time,levels=c("T0_soil_tea","T7","T13","T19","T25","Defrosted_T19_plate5_same_well"))
+#raw_env$time<-revalue(raw_env$time,c("Defrosted_T19_plate5_same_well"="Defrosted_T19"))
+
+subset_OTU_table("OTU_table_measureable_rare")
+make_Rank_readcounts_tables("measureable_rare")
+
+save.image(paste(root_directory,"measureable_rare_isolates.RData",sep=""))
+#load("measureable_rare.RData")
+```
+
+Figure 1 Legend. 
+
+```{r}
+##### Fig1a SampleType Diversity
+
+Fig1a<-get_Shannon(measureable_rare_AllSamples_AllSamples_OTU_readcounts)
+
+Fig1a<-cbind(Fig1a,get_env(Fig1a))
+ggplot(data=Fig1a,aes(x = Site,y=SpecRich,fill=Site))+
+      facet_grid(.~Plate)+
+      geom_boxplot()+
+      scale_y_continuous(name="Observed OTUs",limits = c(0,10),)+
+      scale_fill_manual(values=c(farrowAndBall_palette[1-13]),name="Sample Type")+
+      geom_point(position=position_jitterdodge(dodge.width=0.9))+
+      scale_x_discrete(name="SampleType")+
+      theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8), axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename = "./Figures/AlphaDiversity_Location_Isolates.pdf",width = 10,height = 4)
+
+```
+
+```{r}
+##### Fig1a Sampletype and Dilution Observed ASVs
+Fig1a<-get_Shannon(measureable_rare_AllSamples_AllSamples_OTU_readcounts)
+
+Fig1a<-cbind(Fig1a,get_env(Fig1a))
+Fig1a<-Fig1a[Fig1a$Timepoint %in% c("0","1","2","3","4","5","6","7","8","9","10","11","12"),]
+ggplot(data=Fig1a,aes(x = Timepoint,y=SpecRich,fill=Timepoint))+
+      facet_grid(.~SampleType+Dilution)+
+      geom_boxplot()+
+      scale_y_continuous(name="Observed OTUs",limits = c(0,300),)+
+      scale_fill_manual(values=c(farrowAndBall_palette[1-13]),name="Sample Type")+
+      geom_point(position=position_jitterdodge(dodge.width=0.9))+
+      scale_x_discrete(name="SampleType and Dilution")+
+      theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8), axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename = "./Figures/AlphaDiversity_SampleType_Dilution.pdf",width = 10,height = 4)
+```
+
+
+
+```{r}
+##### Fig1a Shaking Only AlphaDiversity by Compound and Time
+
+Fig1a<-get_Shannon(measureable_rare_AllSamples_AllSamples_OTU_readcounts)
+Fig1a<-cbind(Fig1a,get_env(Fig1a))
+Fig1a<-Fig1a[Fig1a$treatment%in% c("shaking","T0_soil_tea"),]
+ggplot(data=Fig1a,aes(x = time,y=ShanEnt,fill=treatment))+
+      facet_grid(.~compound)+
+      geom_boxplot()+
+      scale_y_continuous(name="Shannon's Diversity",limits = c(0,3),)+
+      #scale_fill_manual(values=c(brewer.pal(9,"YlOrBr")[c(9,7,5)]),name="Sample Type")+
+      geom_point(position=position_jitterdodge(dodge.width=0.9))+
+      scale_x_discrete(name="Time Point")+
+      theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8), axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename = "./Figures/AlphaDivbyCompoundandTime_shakingOnly.pdf",width = 8,height = 4)
+
+```
+
+
+
+```{r}
+### Fig 1a Anova
+#env_current<-get_env(Fig1a)
+#Fig1a_reg_salt<-Fig1a[env_current$treatment %in% c("shaking"),]
+#Fig1a_anova<-aov(ShanEnt~treatment,data = Fig1a_reg_salt)
+#summary(Fig1a_anova)
+
+```
+
+```{r message=FALSE}
+#### Fig 1b Family level plots for SampleType and Location without unknowns
+
+#measureable_rare_AllSamples_AllSamples_phylum_readcounts<-measureable_rare_AllSamples_AllSamples_phylum_readcounts[,!c(colnames(measureable_rare_AllSamples_AllSamples_phylum_readcounts)%in%c("Firmicutes.1","Firmicutes.2","Firmicutes.3"))]
+
+Fig1b<-measureable_rare_AllSamples_AllSamples_family_readcounts
+Fig1b<-Fig1b[,order(colSums(-Fig1b))]
+Fig1b<-cbind(Fig1b[,c(1,2,3,4,5,6,7,8,9,10,11,12,13,14,15)],get_env(Fig1b))
+#Fig1b<-Fig1b[Fig1b$SampleType%in% c("rhizosphere","root","stem"),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=Colony,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  facet_grid(.~ID,scales="free_x")+
+  scale_fill_manual(values=c(farrowAndBall_palette[1-15]),name="Family")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="Time Point, by SampleType and Location")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/FamilyAbundance_Isolates_byIDand Colony.pdf",height=4,width=90,limitsize=FALSE) 
+
+
+```
+
+
+
+```{r}
+### Class level Boxplot of Acidobacteria readcounts
+#fixing an error where there are multple counts for two classes.
+measureable_rare_AllSamples_AllSamples_class_readcounts<-measureable_rare_AllSamples_AllSamples_class_readcounts[,!c(colnames(measureable_rare_AllSamples_AllSamples_class_readcounts)%in%c("Bacilli.1","Bacilli.2","Bacilli.3"))]
+### Acidobacteria Abund
+Fig1b<-measureable_rare_AllSamples_AllSamples_class_readcounts
+Fig1b<-as.data.frame(Fig1b[,c("AcidobacteriaPH","Actinobacteria")])
+Fig1b<-cbind(Fig1b,get_env(Fig1b))
+Fig1b_melt<-melt(Fig1b)
+Fig1b_melt<-Fig1b_melt[Fig1b_melt$variable == c("AcidobacteriaPH"),]
+Fig1b_melt<-Fig1b_melt[Fig1b_melt$treatment == c("shaking"),]
+ggplot(Fig1b_melt,aes(x=time,y=log2(value),fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_boxplot()+
+  facet_grid(.~ compound)+
+  scale_fill_manual(values=c(farrowAndBall_palette[1-7]),name="Genera")+
+  scale_y_continuous(name="Total Readcounts (out of 1000)",breaks=c(1,2,3,4,5,6,7,8,9,10), labels=c(2,4,8,16,32,64,128,256,512,1024))+
+  scale_x_discrete(name="treatment")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/Acidobacteria Boxplot Treatment log scaled.pdf",height=4,width=8) 
+
+```
+
+
+```{r}
+#### Figure 3a PCoA
+
+distance_current<-vegdist(measureable_rare_AllSamples_AllSamples_OTU_readcounts,"bray")
+env_current<-get_env(distance_current)
+distance_current.pcoa <- pcoa(distance_current, correction = "none", rn = NULL)
+axes_to_plot<-c(1,2)
+percent_var_axes1 <- round(distance_current.pcoa$values[c(axes_to_plot[1]),2]*100,4)
+percent_var_axes2 <- round(distance_current.pcoa$values[c(axes_to_plot[2]),2]*100,4)
+allsampleordination<-as.data.frame(distance_current.pcoa$vectors[,c(1,2)])
+allsampleordination<-cbind(allsampleordination,env_current)
+
+test<-farrowAndBall_palette[1-15]
+
+test_Plate<-test[c(1,4,7,10,12,14,15)]
+plot_Plate<-ggplot(data=allsampleordination,aes(x=Axis.1,y=Axis.2,group=Plate))+
+  geom_point(aes(colour=Plate,size =0.2)) + 
+  scale_color_manual(values=c(test_Plate))+
+  theme(axis.text.x=element_text(size=6,color="black",angle=90), axis.text.y=element_text(size=6,color="black"), axis.title=element_text(size=6,face="bold"),text=element_text(size=6)) 
+
+ggsave(plot_Plate,filename = "./Figures/PCoAv2_OTU_plate.pdf",width=15,height=15)
+
+
+test_SampleType<-test[c(1,7,10,15)]
+plot_SampleType<-ggplot(data=allsampleordination,aes(x=Axis.1,y=Axis.2,group=SampleType))+
+  geom_point(aes(colour=SampleType,size =0.2)) + 
+  scale_color_manual(values=c(test_SampleType))+
+  theme(axis.text.x=element_text(size=6,color="black",angle=90), axis.text.y=element_text(size=6,color="black"), axis.title=element_text(size=6,face="bold"),text=element_text(size=6)) 
+
+ggsave(plot_SampleType,filename = "./Figures/PCoAv2_OTU_SampleType.pdf",width=15,height=15)
+
+
+test_Row<-test[c(1,3,5,7,9,11,13,15)]
+plot_Row<-sampletype<-ggplot(data=allsampleordination,aes(x=Axis.1,y=Axis.2,group=Row))+
+  geom_point(aes(colour=Row,size =0.2)) + 
+  scale_color_manual(values=c(test_Row))+
+  theme(axis.text.x=element_text(size=6,color="black",angle=90), axis.text.y=element_text(size=6,color="black"), axis.title=element_text(size=6,face="bold"),text=element_text(size=6)) 
+
+ggsave(plot_Row,filename = "./Figures/PCoAv2_OTU_Row.pdf",width=15,height=15)
+
+
+test_Column<-test[c(1,2,3,4,5,6,7,8,9,10,11,12)]
+plot_Column<-sampletype<-ggplot(data=allsampleordination,aes(x=Axis.1,y=Axis.2,group=Column))+
+  geom_point(aes(colour=Column,size =0.2)) + 
+  scale_color_manual(values=c(test_Column))+
+  theme(axis.text.x=element_text(size=6,color="black",angle=90), axis.text.y=element_text(size=6,color="black"), axis.title=element_text(size=6,face="bold"),text=element_text(size=6)) 
+
+ggsave(plot_Column,filename = "./Figures/PCoAv2_OTU_Column.pdf",width=15,height=15)
+
+
+distance_current<-vegdist(measureable_rare_AllSamples_AllSamples_OTU_readcounts,"bray")
+test<-hclust(distance_current, method="ward.D2")  
+test2<-plot(test, las = 1, 
+     main="Cluster diagram of soil chemistry", 
+     xlab="Sample", 
+     ylab="Euclidean distance")
+
+ggsave(test2,filename ="./Figures/cluster.pdf",width=35,height=15)
+
+
+```
+
+
+```{r}
+#Trying clustering to resolve the duplicate sample issues
+
+distance_current<-vegdist(measureable_rare_AllSamples_AllSamples_OTU_readcounts,"bray")
+test<-hclust(distance_current, method="ward.D2")  
+test2<-plot(test, las = 1, 
+     main="Cluster diagram of soil chemistry", 
+     xlab="Sample", 
+     ylab="Euclidean distance")
+
+ggsave(test2,filename ="./Figures/cluster.pdf",width=35,height=15)
+
+
+```
+

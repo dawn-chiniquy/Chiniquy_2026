@@ -1,0 +1,953 @@
+---
+title: "Figures for manuscript 20250527 "
+output: html_notebook
+---
+
+DATASET #1
+
+Load the environment with the Dataset #1 CAZy compound screen, for analysis with rarefaction for most figures -20210325
+```{r}
+
+#clears current global environment
+rm(list = ls())
+
+# Sets the main working directory containing your OTU table and mapping file.
+root_directory<-"./"
+setwd(root_directory)
+
+# Sources functions used in analysis 
+source("itag_diversity.R")
+library(plyr)
+library(dplyr)
+
+farrowAndBall_palette <- c(
+  "#4d5b6a" #Stiffkey Blue
+  ,"#6a90b4" #Cook's Blue
+  ,"#599ec4" #ST Giles Blue
+  ,"#a1c5c8" #Blue Ground
+  ,"#7997a1" #Stone Blue
+  ,"#427e83" #Vardo  #284C4F,356569,68989C,8EB2B5,B3CBCD
+  ,"#84b59c" #Arsenic
+  ,"#919f70" #Yeabridge Green
+  ,"#686a47" #Bancha #535539,3E402B,86886C,A4A691,C3C3B5
+  ,"#c8bd83" #Churlish Green
+  ,"#cb9e59" #India Yellow
+  ,"#ecc363" #Babouche  #BD9C4F,8E753B,5E4E28,F0CF82,F4DBA1 
+  ,"#c57b67" #Red Earth
+  ,"#d65f3d" #Charlotte's Locks
+  ,"#a04344" #Incarnadine
+  ,"#bf7a8f" #Rangwali  #996272,734956,CC95A5,D9AFBC,E5CAD2
+  ,"#8d8089" #Brassica
+  ,"#50414c" #Pelt
+  ,"#e5e0db" #Strong White
+  ,"#444546" #Off-Black
+)
+
+genuscolors<-c("grey",# Other
+               "#444546",#Acidobacteria
+               "#bf7a8f",#
+               "#ecc363",#
+               "#f4f6f1",#
+               "#9fab82",#
+               "#8a9966",#
+               "#b4be9e",#
+               "#cad0ba",#
+               "#dfe3d5",#
+               "#586141",#
+               "#f3f8f8",#
+               "#ddeaeb",#
+               "#c6dcdd",#
+               "#afcdd0",#
+               "#98bfc2",#
+               "#81b1b5",#
+               "#6aa3a8",#
+               "#579195")
+
+
+# Sets the RNG seed for rarifaction commands
+set.seed(42)
+
+get_OTU_tables("otu_table_fixed.txt",minreadspersample=1000,
+               rarifycount=1000,threshold_sample=2,threshold_readcount=5)
+# Gets the OTU tables used in the remainder of the analyses. 
+  # The first argument is the name of the otu table file.
+  # minreadspersample   = minimum number of reads that a sample must have to be 
+  #                       included in the analysis.
+  # rarifycount         = the read depth to which all samples will be randomly sampled
+  #                       in the rarefied tables.
+  # threshold_sample,   = OTUs without at least threshold_readcount number of reads in
+  # threshold_readcount   at least threshold_sample number of samples are excluded in 
+  #                       the measureable OTU tables.jgi
+
+
+get_mapping_file("./metadata.txt","treatment:salinity")
+
+raw_env<- env
+raw_env<- test_samplenames(OTU_table_full,raw_env)
+rm(env)
+
+raw_env$treatment   <- recode_factor(raw_env$treatment, 
+                                   "Rhamnogalacturonan" = "Rhamnogalacturonan-II", 
+                                   "Rhamnogalacturonan I" = "Rhamnogalacturonan-I",
+                                   "Locust bean gum" = "Galactomannan",
+                                   "Xylan" = "Birch Xylan")
+
+subset_OTU_table("OTU_table_measureable_rare")
+make_Rank_readcounts_tables("measureable_rare")
+
+save.image(paste(root_directory,"measureable_rare.RData",sep=""))
+load("measureable_rare.RData")
+```
+
+Figure 3A Shannon's diversity by Treatment in Reg Salt
+```{r}
+Fig3A<-get_Shannon(`measureable_rare_salinity_Minimal salt_OTU_readcounts`)
+Fig3A<-cbind(Fig3A,get_env(Fig3A))
+#Fig3A$treatment<-factor(Fig3A$treatment,levels=c("No compound control", "Aliginic acid", "Amylopectin", "Arabinogalactan", "Arabinoxylan", "Cellobiose", "Cellopentaose", "Cellulose", "Chitin", "Chondroitin", "Dextran", "Ethylene glycol", "Glucosamine", "Glucuronoxylan", "Glycogen", "Laminarin", "Locust bean gum", "Mannan", "Rhamnogalacturonan-I", "Rhamnogalacturonan-II", "Salicylic acid", "Shikimic acid", "Starch", "Xylan", "Xylose"))
+
+Fig3A<-Fig3A[Fig3A$treatment %in% c("No compound control", "Aliginic acid", "Arabinoxylan", "Glucuronoxylan", "Birch Xylan", "Galactomannan", "Mannan", "Arabinogalactan", "Cellobiose", "Cellopentaose", "Cellulose", "Glycogen", "Amylopectin", "Starch", "Chitin", "Dextran", "Laminarin", "Chondroitin", "Ethylene glycol","Glucosamine", "Rhamnogalacturonan-I", "Rhamnogalacturonan-II"),]
+
+Fig3A$treatment<-factor(Fig3A$treatment,levels=c("No compound control", "Aliginic acid", "Arabinoxylan","Glucuronoxylan", "Birch Xylan", "Galactomannan", "Mannan", "Arabinogalactan", "Cellobiose", "Cellopentaose", "Cellulose", "Glycogen", "Amylopectin", "Starch", "Chitin", "Dextran", "Laminarin", "Chondroitin", "Ethylene glycol","Glucosamine", "Rhamnogalacturonan-I", "Rhamnogalacturonan-II"))
+                                                 
+              
+ggplot(data=Fig3A,aes(x =treatment,y=SpecRich))+
+      geom_boxplot(fill = "grey",outlier.shape = 1,  
+               outlier.color = "black",
+               outlier.fill = "grey",
+               outlier.size = 2)+
+      scale_y_continuous(name="Observed ASVs",limits = c(0,25),)+
+      #geom_point(position=position_jitterdodge(dodge.width=0.9))+
+      scale_x_discrete(name="Compound")+
+      theme_bw()+
+      theme(axis.text.x=element_text(angle=90,hjust=1,vjust=0.5,color="black"), axis.text.y=element_text(), axis.title=element_text(,face="bold"),text=element_text(),panel.grid.major = element_blank(),
+        panel.grid.minor = element_blank())
+
+ggsave(last_plot(),filename = "./Figures/Fig3A.pdf",width = 5,height = 5)
+
+ANOVA<-aov(data=Fig3A, formula = SpecRich ~ treatment)
+summary(ANOVA)
+#p<2e-16
+
+```
+
+Figure 3B Genus level Abundance
+```{r}
+Fig3B<-measureable_rare_AllSamples_AllSamples_genus_readcounts
+Fig3B<-Fig3B[,order(colSums(-Fig3B))]
+Fig3B<-cbind(rowSums(Fig3B[,c(18:ncol(Fig3B))]),Fig3B[,rev(c(1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17))],get_env(Fig3B))
+names(Fig3B)[1]<-"Other"
+
+Fig3B<-Fig3B[c("Other","AcidobacteriaPH","Pedobacter","Gryllotalpicola","Sphingomonas","Rhizobium","Massilia", "Pantoea", "Phyllobacterium","Burkholderia","Microbacteriaceae_f","Nocardia","Saccharopolyspora","Leifsonia","Nocardioides","Amycolatopsis","Arthrobacter","Streptomyces","treatment" , "salinity" ,  "rep"  ,"AllSamples" )]
+
+colnames(Fig3B)[which(names(Fig3B) == "AcidobacteriaPH")] <- "Terriglobus"
+colnames(Fig3B)[which(names(Fig3B) == "Microbacteriaceae_f")] <- "Microbacterium"
+
+Fig3B<-Fig3B[Fig3B$treatment %in% c("No compound control", "Aliginic acid", "Arabinoxylan", "Glucuronoxylan", "Birch Xylan", "Galactomannan", "Mannan", "Arabinogalactan", "Cellobiose", "Cellopentaose", "Cellulose", "Glycogen", "Amylopectin", "Starch", "Chitin", "Dextran", "Laminarin", "Chondroitin", "Ethylene glycol","Glucosamine", "Rhamnogalacturonan-I", "Rhamnogalacturonan-II"),]
+
+Fig3B$treatment<-factor(Fig3B$treatment,levels=c("No compound control", "Aliginic acid", "Arabinoxylan","Glucuronoxylan", "Birch Xylan", "Galactomannan", "Mannan", "Arabinogalactan", "Cellobiose", "Cellopentaose", "Cellulose", "Glycogen", "Amylopectin", "Starch", "Chitin", "Dextran", "Laminarin", "Chondroitin", "Ethylene glycol","Glucosamine", "Rhamnogalacturonan-I", "Rhamnogalacturonan-II"))
+
+genuscolors<-c("grey",# Other
+               "#444546",#AcidobacteriaPH
+               "#bf7a8f",#Pedobacter (Bacteroidetes)
+               "#ecc363",#Gryllotalpicola (Firmicutes)
+               "#f4f6f1",#Sphingomonas
+               "#dfe3d5",#Rhizobia
+               "#cad0ba",#Massilia    
+               "#b4be9e",#Pantoea
+               "#9fab82",#Phyllobacterium
+               "#8a9966",#Burkholderia
+               "#f0f6f6",#Microbacteriaceae_f
+               "#f3f8f8",#Nocardia
+               "#ddeaeb",#Saccharopolyspora
+               "#c6dcdd",#Leifsonia
+               "#afcdd0",#Nocardiodes
+               "#98bfc2",#Amycolatopsis
+               "#81b1b5",#Arthrobacter
+               "#6aa3a8"#Streptomyces   "#579195" Not needed
+              )
+
+Fig3B_melt<-melt(Fig3B)
+Fig3B_melt<-Fig3B_melt[Fig3B_melt$salinity == "Minimal salt",]
+
+ggplot(Fig3B_melt,aes(x=treatment,y=value,fill=variable))+
+  geom_bar(stat="identity",position="fill")+
+  scale_fill_manual(values=genuscolors,name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="Compound")+
+  theme_bw()+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,color="black",angle=90), axis.text.y=element_text(), axis.title=element_text(face="bold"),text=element_text())
+ggsave(last_plot(),filename="./Figures/Fig3B.pdf",height=5,width=6.5)
+```
+
+Supplemental Figure S4 Genus level with treatment
+```{r}
+
+SuppFigS4<-measureable_rare_AllSamples_AllSamples_genus_readcounts
+SuppFigS4<-SuppFigS4[,order(colSums(-SuppFigS4))]
+SuppFigS4<-cbind(rowSums(SuppFigS4[,c(18:ncol(SuppFigS4))]),SuppFigS4[,rev(c(1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17))],get_env(SuppFigS4))
+names(SuppFigS4)[1]<-"Other"
+
+SuppFigS4<-SuppFigS4[c("Other","AcidobacteriaPH","Pedobacter","Gryllotalpicola","Sphingomonas","Rhizobium","Massilia", "Pantoea", "Phyllobacterium","Burkholderia","Microbacteriaceae_f","Nocardia","Saccharopolyspora","Leifsonia","Nocardioides","Amycolatopsis","Arthrobacter","Streptomyces","treatment" , "salinity" ,  "rep"  ,"AllSamples" )]
+
+colnames(SuppFigS4)[which(names(SuppFigS4) == "AcidobacteriaPH")] <- "Terriglobus"
+colnames(SuppFigS4)[which(names(SuppFigS4) == "Microbacteriaceae_f")] <- "Microbacterium"
+
+SuppFigS4<-SuppFigS4[SuppFigS4$treatment %in% c("No compound control", "Aliginic acid", "Arabinoxylan", "Glucuronoxylan", "Birch Xylan", "Galactomannan", "Mannan", "Arabinogalactan", "Cellobiose", "Cellopentaose", "Cellulose", "Glycogen", "Amylopectin", "Starch", "Chitin", "Dextran", "Laminarin", "Chondroitin", "Ethylene glycol","Glucosamine", "Rhamnogalacturonan-I", "Rhamnogalacturonan-II"),]
+
+SuppFigS4$treatment<-factor(SuppFigS4$treatment,levels=c("No compound control", "Aliginic acid", "Arabinoxylan","Glucuronoxylan", "Birch Xylan", "Galactomannan", "Mannan", "Arabinogalactan", "Cellobiose", "Cellopentaose", "Cellulose", "Glycogen", "Amylopectin", "Starch", "Chitin", "Dextran", "Laminarin", "Chondroitin", "Ethylene glycol","Glucosamine", "Rhamnogalacturonan-I", "Rhamnogalacturonan-II"))
+
+
+genuscolors<-c("grey",# Other
+               "#444546",#AcidobacteriaPH
+               "#bf7a8f",#Pedobacter (Bacteroidetes)
+               "#ecc363",#Gryllotalpicola (Firmicutes)
+               "#f4f6f1",#Sphingomonas
+               "#dfe3d5",#Rhizobia
+               "#cad0ba",#Massilia    
+               "#b4be9e",#Pantoea
+               "#9fab82",#Phyllobacterium
+               "#8a9966",#Burkholderia
+               "#f0f6f6",#Microbacteriaceae_f
+               "#f3f8f8",#Nocardia
+               "#ddeaeb",#Saccharopolyspora
+               "#c6dcdd",#Leifsonia
+               "#afcdd0",#Nocardiodes
+               "#98bfc2",#Amycolatopsis
+               "#81b1b5",#Arthrobacter
+               "#6aa3a8"#Streptomyces   "#579195" Not needed
+              )
+
+SuppFigS4_melt<-melt(SuppFigS4)
+
+ggplot(SuppFigS4_melt,aes(x=treatment,y=value,fill=variable))+
+  geom_bar(stat="identity",position="fill")+
+  facet_grid(.~salinity,scales="free_x")+
+  scale_fill_manual(values=genuscolors,name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="Sample Type")+
+  theme_bw()+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,color="black",angle=90), axis.text.y=element_text(), axis.title=element_text(face="bold"),text=element_text())
+ggsave(last_plot(),filename="./Figures/FigS4.pdf",height=5,width=12)
+```
+
+PERMAnova of data
+```{r}
+dist_current<-vegdist(measureable_rare_AllSamples_AllSamples_OTU_readcounts,"bray")
+env_current<-get_env(measureable_rare_AllSamples_AllSamples_OTU_readcounts)
+test<-adonis2(dist_current~salinity+treatment+rep,data = env_current,permutations = 999)
+test
+
+#Permutation test for adonis under reduced model
+#Terms added sequentially (first to last)
+#Permutation: free
+#Number of permutations: 9999
+
+#adonis2(formula = dist_current ~ salinity + treatment + rep, data = env_current, permutations = 9999)
+#           Df SumOfSqs      R2        F Pr(>F)    
+#salinity    1   36.097 0.29766 148.2901 0.0001 ***
+#treatment  24   12.485 0.10296   2.1371 0.0001 ***
+#rep         7    1.850 0.01525   1.0856 0.3090    
+#Residual  291   70.836 0.58413                    
+#Total     323  121.269 1.00000                    
+#---
+#Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+```
+
+Figure 4A  Heatmap of Phylum abundance per treatment
+```{r}
+Fig4A<-`measureable_rare_salinity_Minimal salt_phylum_readcounts`
+Fig4A<-Fig4A[,order(colSums(-Fig4A))]
+
+Fig4A<-cbind(Fig4A[,c(1,2,3,4,5)],get_env(Fig4A))
+Fig4A_melt<-melt(Fig4A)
+Fig4A_test<-aggregate(value ~ treatment+variable,Fig4A_melt,FUN=mean)
+Fig4A_cast<-dcast(Fig4A_test,treatment ~ variable, value='value')
+rownames(Fig4A_cast)<-Fig4A_cast$treatment
+Fig4A_cast<-Fig4A_cast[-c(1,0)]
+Fig4A_scale<-(scale((Fig4A_cast)))
+Fig4A_scalemelt<-melt(Fig4A_scale)
+
+Fig4A_scalemelt$Var2<-factor(Fig4A_scalemelt$Var2,levels=c("Acidobacteria","Firmicutes","Bacteroidetes","Actinobacteria","Proteobacteria"))
+
+Fig4A_scalemelt<-Fig4A_scalemelt[Fig4A_scalemelt$Var1 %in% c("No compound control", "Aliginic acid", "Arabinoxylan", "Glucuronoxylan", "Birch Xylan", "Galactomannan", "Mannan", "Arabinogalactan", "Cellobiose", "Cellopentaose", "Cellulose", "Glycogen", "Amylopectin", "Starch", "Chitin", "Dextran", "Laminarin", "Chondroitin", "Ethylene glycol","Glucosamine", "Rhamnogalacturonan-I", "Rhamnogalacturonan-II"),]
+
+Fig4A_scalemelt$Var1<-factor(Fig4A_scalemelt$Var1,levels=c("No compound control", "Aliginic acid", "Arabinoxylan","Glucuronoxylan", "Birch Xylan", "Galactomannan", "Mannan", "Arabinogalactan", "Cellobiose", "Cellopentaose", "Cellulose", "Glycogen", "Amylopectin", "Starch", "Chitin", "Dextran", "Laminarin", "Chondroitin", "Ethylene glycol","Glucosamine", "Rhamnogalacturonan-I", "Rhamnogalacturonan-II"))
+
+
+
+ggplot(data=Fig4A_scalemelt,aes(x =Var1,y=Var2,fill=value))+
+      geom_tile()+
+      scale_fill_distiller(palette = "RdYlBu")+
+      theme_bw()+
+      scale_y_discrete(name="Phylum")+
+      scale_x_discrete(name="Compound")+
+      theme(axis.text.x=element_text(angle=90,hjust=1,vjust=0.5,size=8,color="black"), axis.text.y=element_text(size=8), axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+
+ggsave(last_plot(),filename="./Figures/Fig4A.pdf",height=3,width=5)
+
+
+```
+
+Test of Samples with above-threshold Acidobacterial readcounts 
+```{r}
+test<-measureable_rare_AllSamples_AllSamples_phylum_readcounts
+env_current<-get_env(test)
+test<-test[,order(colSums(-test))]
+test<-cbind(test[,c(1,2,3,4,5),],get_env(test))  #324 samples total
+test<-test[test$treatment %in% c("Aliginic acid","Arabinoxylan","Glucuronoxylan", "Birch Xylan", "Galactomannan", "Mannan","Arabinogalactan","Chondroitin","Rhamnogalacturonan-II"),]  #118 samples with compounds predicted to enrich for Acidos
+str(test)
+print(sum(test$Acidobacteria > 4))  #7 samples out of 118 5.9%
+
+```
+
+
+
+DATASET #2
+
+Load data and environment for Dataset #2, Global compound screen for Supplemental Heatmap Figure - 20210325
+```{r}
+#clears current global environment
+rm(list = ls())
+
+# Sets the main working directory containing your OTU table and mapping file.
+root_directory<-"./"
+setwd(root_directory)
+
+# Sources functions used in analysis 
+source("itag_diversity.R")
+library(plyr)
+
+farrowAndBall_palette <- c(
+  "#4d5b6a" #Stiffkey Blue
+  ,"#6a90b4" #Cook's Blue
+  ,"#599ec4" #ST Giles Blue
+  ,"#a1c5c8" #Blue Ground
+  ,"#7997a1" #Stone Blue
+  ,"#427e83" #Vardo
+  ,"#84b59c" #Arsenic
+  ,"#919f70" #Yeabridge Green
+  ,"#686a47" #Bancha
+  ,"#c8bd83" #Churlish Green
+  ,"#cb9e59" #India Yellow
+  ,"#ecc363" #Babouche
+  ,"#c57b67" #Red Earth
+  ,"#d65f3d" #Charlotte's Locks
+  ,"#a04344" #Incarnadine
+  ,"#bf7a8f" #Rangwali
+  ,"#8d8089" #Brassica
+  ,"#50414c" #Pelt
+  ,"#e5e0db" #Strong White
+  ,"#444546" #Off-Black
+)
+
+# Sets the RNG seed for rarifaction commands
+set.seed(42)
+
+get_OTU_tables("otu_table_fixed_2.txt",minreadspersample=1000,
+               rarifycount=1000,threshold_sample=1,threshold_readcount=1)
+# Gets the OTU tables used in the remainder of the analyses. 
+  # The first argument is the name of the otu table file.
+  # minreadspersample   = minimum number of reads that a sample must have to be 
+  #                       included in the analysis.
+  # rarifycount         = the read depth to which all samples will be randomly sampled
+  #                       in the rarefied tables.
+  # threshold_sample,   = OTUs without at least threshold_readcount number of reads in
+  # threshold_readcount   at least threshold_sample number of samples are excluded in 
+  #                       the measureable OTU tables.jgi
+
+
+get_mapping_file("./metadata_2v2.txt","Compound")
+
+#env$SampleType<-factor(env$Sample,levels=c("soil","rhizosphere","root"))
+#env$Month<-factor(env$Month,levels=c("July","September"))
+
+raw_env<- env
+raw_env<- test_samplenames(OTU_table_full,raw_env)
+rm(env)
+
+#raw_env$SampleType<-revalue(raw_env$SampleType,c("soil"="Soil","rhizosphere"="Rhizo","root"="Root"))
+#raw_env$Month<-revalue(raw_env$Month,c("July"="7-week","September"="15-week"))
+
+subset_OTU_table("OTU_table_measureable_rare")
+make_Rank_readcounts_tables("measureable_rare")
+
+save.image(paste(root_directory,"measureable_rare_2.RData",sep=""))
+load("measureable_rare_2.RData")
+```
+
+Figure 4B Large Panel Screen Heatmap
+```{r}
+
+dist_current<-vegdist(measureable_rare_AllSamples_AllSamples_phylum_readcounts,"bray")
+env_current<-get_env(measureable_rare_AllSamples_AllSamples_phylum_readcounts)
+test<-adonis2(dist_current~Group+Compound+Rep,data = env_current,permutations = 999)
+
+#adonis2(formula = dist_current ~ Group + Compound + Rep, data = env_current, permutations = 999)
+#          Df SumOfSqs      R2       F Pr(>F)    
+#Group      9   21.164 0.17248 52.9574  0.001 ***
+#Compound 187   75.829 0.61800  9.1321  0.001 ***
+#Rep       11    0.532 0.00433  1.0882  0.331    
+#Residual 567   25.177 0.20519                   
+#Total    774  122.702 1.00000 
+#Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Fig4B<-measureable_rare_AllSamples_AllSamples_phylum_readcounts
+Fig4B<-Fig4B[,order(colSums(-Fig4B))]
+Fig4B<-cbind(Fig4B[,c(1,2,3,4,5)],get_env(Fig4B))
+
+Fig4B$Compound<-factor(Fig4B$Compound,levels=c("1_2_propanediol", "1_4_butanediol", "1_5_pentanediol", "2_ethyhexanol", "2_ethyl_hexanal", "2_methyl_1_butanol", "Ethanol", "Glycerol", "n_pentanol", "R_2_methyl_2_4_pentanediol", "beta_alanine", "Carnitine_Hydrochloride", "casamino_acids", "D_Alanine", "D_Serine", "Gly_DL_Asp", "Gly_Glu", "Glycine", "hydroxy_L_proline", "L_Alanine", "L_Arginine", "L_Asparagine", "L_Citrulline", "L_Cysteine_hydrochloride_monohydrate", "L_Glutamine", "L_Histidine", "L_Isoleucine", "L_Leucine", "L_Lysine", "L_Methionine", "L_Phenylalanine", "L_Proline", "L_Serine", "L_Threonine", "L_Tryptophan", "L_tyrosine_disodium_salt", "L_Valine", "2_ethyl_hexanoic_acid", "2_furoic_acid", "2_hydroxyisocaproic_acid", "2_nitrobenzoic_acid", "2_6_dihydroxybenzoic_acid", "3_hydroxy_4_methoxy_cinnamic_acid", "3_hydroxybutyric_acid", "3_hydroxypropionate", "3_nitrobenzoic_acid", "3_nitrocinnamic_acid", "3_4_dihydroxybenzoic_acid", "4_methylsalicylic_acid", "4_amino_benzoic_acid", "4_methyl_2_oxopentanoic_acid", "4_nitrobenzoic_acid", "5_Keto_D_Gluconic_Acid_potassium_salt", "5_Nitroanthranilic_acid", "a_Ketoglutaric_acid_disodium_salt_hydrate", "Benzoic_acid", "Citric_Acid", "Coumaric_acid", "crotonic_acid", "D_L_Malic_Acid", "dimethyl_isobutylmalonate", "ethyl_trans_2_butenoate", "glutamic_acid", "Glycolic_Acid", "Itaconic_Acid", "L_Aspartic_Acid", "L_Glutamic_acid_monopotassium_salt_monohydrate", "L_Malic_acid_disodium_salt_monohydrate", "maleic_acid", "malonic_acid", "mandelic_acid", "methyl_anthranilate", "naphthoic_acid", "Parabanic_Acid", "phenyl_acetic_acid", "phthalic_acid", "pimelic_acid", "Potassium_acetate", "Potassium_oxalate_monohydrate", "quinoline_2_carboxylic_acid", "Sodium_butyrate", "Sodium_Formate", "Sodium_Fumarate_dibasic", "Sodium_propionate", "Sodium_succinate_dibasic_hexahydrate", "Syringic_acid", "Terephthalaldehydric_acid", "trans_2_methyl_2_butenoic_acid", "trans_cinnamic_acid", "2_methyl_3_pentanone", "3_hexanone", "3_methyl_2_butanone", "3_methyl_2_hexanone", "3_methyl_2_pentanone", "3_pentanone", "3_3_dimethyl_2_butanone", "4_methyl_2_pentanone", "methyl_ethyl_ketone", "p_anisaldehyde", "delta_decalactone", "delta_dodecalactone", "delta_nonalactone", "delta_tetradecalactone", "delta_undecalactone", "gamma_caprolactone", "gamma_heptalactone", "gamma_hexalactone", "gamma_nonalactone", "gamma_octalactone", "gamma_undecalactone", "Massoia_Lactone", "2_methylimidazole", "DMSO", "Gelatin", "imidazole", "Lignin", "nicotinamide", "Thiamine", "Tween_20", "water", "Adenine_hydrochloride_hydrate", "Adenosine", "Cytidine", "Cytosine", "DNA", "Inosine", "RNA", "Thymidine", "Thymine", "Uridine", "2_6_dimethoxyphenol", "4_Hydroxybenzoic_Acid", "4_nitrocatechol", "4_nitrophenol", "ferulic_acid", "gallic_acid", "Guaiacol", "hydroquinone", "Phloroglucinol", "protocatechuic_acid", "Pyrogallol", "sinapic_acid", "sodium_salicylate", "thymol", "vanilic_alcohol", "vanillic_acid", "vanillin", "Putrescine_Dihydrochloride", "Sodium_D_Lactate", "Sodium_D_L_Lactate", "Sodium_L_Lactate", "Sodium_octanoate", "Sodium_pyruvate", "Trisodium_citrate_dihydrate", "2_Deoxy_D_Ribose", "a_Cyclodextrin", "Alginate", "Beta_Lactose", "Carboxymethylcellulose", "Chitosan", "D_Arabinose", "D_Cellobiose", "D_Fructose", "D_Galactose", "D_Galacturonic_Acid_monohydrate", "D_Gluconic_Acid_sodium_salt", "D_Glucosamine_Hydrochloride", "D_Glucose", "D_Glucose_6_Phosphate_sodium_salt", "D_Glucuronic_Acid", "D_Maltose_monohydrate", "D_Mannitol", "D_Mannose", "D_Raffinose_pentahydrate", "D_Ribose", "D_Salicin", "D_Sorbitol", "D_Tagatose", "D_Trehalose_dihydrate", "D_Xylose", "Dextran", "glucose", "Glucuronamide", "Inulin", "L_Arabinose", "L_Fucose", "L_Rhamnose_monohydrate", "L_Sorbose", "m_Inositol", "N_Acetyl_D_Glucosamine", "Pectin", "Sucrose", "Xanthan", "Xylan", "Xylitol"))
+
+
+Fig4B_melt<-melt(Fig4B)
+Fig4B_test<-aggregate(value ~ Compound+variable,Fig4B_melt,FUN=mean)
+Fig4B_cast<-dcast(Fig4B_test,Compound ~ variable, value='value')
+rownames(Fig4B_cast)<-Fig4B_cast$Compound
+Fig4B_cast<-Fig4B_cast[-c(1,0)]
+Fig4B_scale<-(scale((Fig4B_cast)))
+Fig4B_scalemelt<-melt(Fig4B_scale)
+Fig4B_scalemelt$Var2<-factor(Fig4B_scalemelt$Var2, levels=c("Acidobacteria","Firmicutes","Bacteroidetes","Actinobacteria","Proteobacteria"))
+
+ggplot(data=Fig4B_scalemelt,aes(x =Var1,y=Var2,fill=value))+
+      geom_tile()+
+      scale_fill_distiller(palette = "RdYlBu")+
+      #scale_y_continuous(name="Gemmatimonadetes",limits = c(0,50),)+
+      #geom_point(position=position_jitterdodge(dodge.width=0.9))+
+      #scale_x_discrete(name="Compound")+
+      scale_y_discrete(name="Phylum")+
+      scale_x_discrete(name="Compound")+
+      theme_bw()+
+      theme(axis.text.x=element_blank(), axis.title=element_text(face="bold"),text=element_text(color="black"),)
+
+ggsave(last_plot(),filename="./Figures/Fig4B.pdf",height=2,width=5)
+
+```
+
+Test of Acidocounts per group in untarget screen for efficiency
+```{r}
+test<-`measureable_rare_Group_Sugars and Sugar Alcohols_phylum_readcounts`
+env_current<-get_env(test)
+test<-test[,order(colSums(-test))]
+test<-cbind(test[,c(1,2,3,4,5,6),],get_env(test))
+str(test)
+print(sum(test$Acidobacteria > 4 )) #9 samples in sugar's group out of 184 = 4.9%
+
+test<-measureable_rare_AllSamples_AllSamples_phylum_readcounts
+env_current<-get_env(test)
+test<-test[,order(colSums(-test))]
+test<-cbind(test[,c(1,2,3,4,5,6),],get_env(test))
+str(test)
+print(sum(test$Acidobacteria > 4 )) #31 samples in sugar's group out of 775 = 4.0%  
+
+```
+
+Supplemental Figure S5 (long format heatmap)
+```{r}
+FigS5<-measureable_rare_AllSamples_AllSamples_phylum_readcounts
+FigS5<-FigS5[,order(colSums(-FigS5))]
+FigS5<-cbind(FigS5[,c(1,2,3,4,5,6,7,8)],get_env(FigS5))
+
+FigS5$Compound<-factor(FigS5$Compound,levels=c("1_2_propanediol", "1_4_butanediol", "1_5_pentanediol", "2_ethyhexanol", "2_ethyl_hexanal", "2_methyl_1_butanol", "Ethanol", "Glycerol", "n_pentanol", "R_2_methyl_2_4_pentanediol", "beta_alanine", "Carnitine_Hydrochloride", "casamino_acids", "D_Alanine", "D_Serine", "Gly_DL_Asp", "Gly_Glu", "Glycine", "hydroxy_L_proline", "L_Alanine", "L_Arginine", "L_Asparagine", "L_Citrulline", "L_Cysteine_hydrochloride_monohydrate", "L_Glutamine", "L_Histidine", "L_Isoleucine", "L_Leucine", "L_Lysine", "L_Methionine", "L_Phenylalanine", "L_Proline", "L_Serine", "L_Threonine", "L_Tryptophan", "L_tyrosine_disodium_salt", "L_Valine", "2_ethyl_hexanoic_acid", "2_furoic_acid", "2_hydroxyisocaproic_acid", "2_nitrobenzoic_acid", "2_6_dihydroxybenzoic_acid", "3_hydroxy_4_methoxy_cinnamic_acid", "3_hydroxybutyric_acid", "3_hydroxypropionate", "3_nitrobenzoic_acid", "3_nitrocinnamic_acid", "3_4_dihydroxybenzoic_acid", "4_methylsalicylic_acid", "4_amino_benzoic_acid", "4_methyl_2_oxopentanoic_acid", "4_nitrobenzoic_acid", "5_Keto_D_Gluconic_Acid_potassium_salt", "5_Nitroanthranilic_acid", "a_Ketoglutaric_acid_disodium_salt_hydrate", "Benzoic_acid", "Citric_Acid", "Coumaric_acid", "crotonic_acid", "D_L_Malic_Acid", "dimethyl_isobutylmalonate", "ethyl_trans_2_butenoate", "glutamic_acid", "Glycolic_Acid", "Itaconic_Acid", "L_Aspartic_Acid", "L_Glutamic_acid_monopotassium_salt_monohydrate", "L_Malic_acid_disodium_salt_monohydrate", "maleic_acid", "malonic_acid", "mandelic_acid", "methyl_anthranilate", "naphthoic_acid", "Parabanic_Acid", "phenyl_acetic_acid", "phthalic_acid", "pimelic_acid", "Potassium_acetate", "Potassium_oxalate_monohydrate", "quinoline_2_carboxylic_acid", "Sodium_butyrate", "Sodium_Formate", "Sodium_Fumarate_dibasic", "Sodium_propionate", "Sodium_succinate_dibasic_hexahydrate", "Syringic_acid", "Terephthalaldehydric_acid", "trans_2_methyl_2_butenoic_acid", "trans_cinnamic_acid", "2_methyl_3_pentanone", "3_hexanone", "3_methyl_2_butanone", "3_methyl_2_hexanone", "3_methyl_2_pentanone", "3_pentanone", "3_3_dimethyl_2_butanone", "4_methyl_2_pentanone", "methyl_ethyl_ketone", "p_anisaldehyde", "delta_decalactone", "delta_dodecalactone", "delta_nonalactone", "delta_tetradecalactone", "delta_undecalactone", "gamma_caprolactone", "gamma_heptalactone", "gamma_hexalactone", "gamma_nonalactone", "gamma_octalactone", "gamma_undecalactone", "Massoia_Lactone", "2_methylimidazole", "DMSO", "Gelatin", "imidazole", "Lignin", "nicotinamide", "Thiamine", "Tween_20", "water", "Adenine_hydrochloride_hydrate", "Adenosine", "Cytidine", "Cytosine", "DNA", "Inosine", "RNA", "Thymidine", "Thymine", "Uridine", "2_6_dimethoxyphenol", "4_Hydroxybenzoic_Acid", "4_nitrocatechol", "4_nitrophenol", "ferulic_acid", "gallic_acid", "Guaiacol", "hydroquinone", "Phloroglucinol", "protocatechuic_acid", "Pyrogallol", "sinapic_acid", "sodium_salicylate", "thymol", "vanilic_alcohol", "vanillic_acid", "vanillin", "Putrescine_Dihydrochloride", "Sodium_D_Lactate", "Sodium_D_L_Lactate", "Sodium_L_Lactate", "Sodium_octanoate", "Sodium_pyruvate", "Trisodium_citrate_dihydrate", "2_Deoxy_D_Ribose", "a_Cyclodextrin", "Alginate", "Beta_Lactose", "Carboxymethylcellulose", "Chitosan", "D_Arabinose", "D_Cellobiose", "D_Fructose", "D_Galactose", "D_Galacturonic_Acid_monohydrate", "D_Gluconic_Acid_sodium_salt", "D_Glucosamine_Hydrochloride", "D_Glucose", "D_Glucose_6_Phosphate_sodium_salt", "D_Glucuronic_Acid", "D_Maltose_monohydrate", "D_Mannitol", "D_Mannose", "D_Raffinose_pentahydrate", "D_Ribose", "D_Salicin", "D_Sorbitol", "D_Tagatose", "D_Trehalose_dihydrate", "D_Xylose", "Dextran", "glucose", "Glucuronamide", "Inulin", "L_Arabinose", "L_Fucose", "L_Rhamnose_monohydrate", "L_Sorbose", "m_Inositol", "N_Acetyl_D_Glucosamine", "Pectin", "Sucrose", "Xanthan", "Xylan", "Xylitol"))
+
+
+FigS5_melt<-melt(FigS5)
+FigS5_test<-aggregate(value ~ Compound+variable,FigS5_melt,FUN=mean)
+FigS5_cast<-dcast(FigS5_test,Compound ~ variable, value='value')
+rownames(FigS5_cast)<-FigS5_cast$Compound
+FigS5_cast<-FigS5_cast[-c(1,0)]
+FigS5_scale<-(scale((FigS5_cast)))
+FigS5_scalemelt<-melt(FigS5_scale)
+FigS5_scalemelt$Var2<-factor(FigS5_scalemelt$Var2, levels=c("Acidobacteria","Deinococcus","Gemmatimonadetes","Phycisphaerae","Firmicutes","Bacteroidetes","Actinobacteria","Proteobacteria"))
+
+ggplot(data=FigS5_scalemelt,aes(x =Var2,y=Var1,fill=value))+
+      geom_tile()+
+      scale_fill_distiller(palette = "RdYlBu")+
+      #scale_y_continuous(name="Gemmatimonadetes",limits = c(0,50),)+
+      #geom_point(position=position_jitterdodge(dodge.width=0.9))+
+      #scale_x_discrete(name="Compound")+
+      scale_x_discrete(name="Phylum")+
+      scale_y_discrete(name="Compound")+
+      theme_bw()+
+      theme(axis.text.x=element_text(angle=90,hjust=1,vjust=0.5,size=8,color="black"), axis.text.y=element_text(size=8), axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+#      theme(axis.title=element_text(face="bold"),text=element_text(color="black"),)
+
+
+#To add a color group indicator to the left of the long supplemental heatmap, this code was suggested. Still needs to be implemented.
+#df <- expand.grid(x = 1:5, y = 1:5) %>%
+#  mutate(value = runif(25, 0, 100)) %>%
+#  mutate(subgroup = rep(c("Group A", "Group B"), each = 10, length.out = 25))
+
+# Create a data frame for the colored indicator bar
+#indicator_data <- FigS5_scalemelt %>%
+#  distinct(y, subgroup) %>%
+#  mutate(x = -0.5) # Position the indicator bar to the left of the heatmap
+
+# Create the plot with the indicator bar
+ggplot(df, aes(x = x, y = y)) +
+  # Main heatmap layer
+  geom_tile(aes(fill = value)) +
+  # Group indicator layer using a fixed x position
+  geom_tile(data = indicator_data, aes(x = x, y = y, fill = subgroup), width = 0.5) +
+  scale_x_continuous(breaks = 1:5, expand = expansion(add = c(0.75, 0))) +
+  scale_fill_manual(values = c("Group A" = "blue", "Group B" = "red")) +
+  theme_minimal()
+
+
+ggsave(last_plot(),filename="./Figures/FigS5_v2.pdf",height=18,width=6)
+```
+
+
+DATASET #3
+
+20210726
+Load dataset #3 Original Timecourse 
+```{r}
+#clears current global environment
+rm(list = ls())
+
+root_directory<-"./"
+setwd(root_directory)
+
+source("itag_diversity.R")
+library(plyr)
+
+farrowAndBall_palette <- c(
+  "#4d5b6a" #Stiffkey Blue
+  ,"#6a90b4" #Cook's Blue
+  ,"#599ec4" #ST Giles Blue
+  ,"#a1c5c8" #Blue Ground
+  ,"#7997a1" #Stone Blue
+  ,"#427e83" #Vardo
+  ,"#84b59c" #Arsenic
+  ,"#919f70" #Yeabridge Green
+  ,"#686a47" #Bancha
+  ,"#c8bd83" #Churlish Green
+  ,"#cb9e59" #India Yellow
+  ,"#ecc363" #Babouche
+  ,"#c57b67" #Red Earth
+  ,"#d65f3d" #Charlotte's Locks
+  ,"#a04344" #Incarnadine
+  ,"#bf7a8f" #Rangwali
+  ,"#8d8089" #Brassica
+  ,"#50414c" #Pelt
+  ,"#e5e0db" #Strong White
+  ,"#444546" #Off-Black
+)
+
+
+# Sets the RNG seed for rarifaction commands
+set.seed(42)
+
+get_OTU_tables("./otu_table_fixed_3.txt",minreadspersample=1000,
+               rarifycount=1000,threshold_sample=1,threshold_readcount=1)
+
+get_mapping_file("./metadata_3.txt","treatment:compound:time")
+
+raw_env<- env
+raw_env<- test_samplenames(OTU_table_full,raw_env)
+rm(env)
+
+raw_env$time<-factor(raw_env$time,levels=c("T0 soil tea", "T7","T13","T19","T19 defrosted","T25"))
+
+raw_env$compound   <- recode_factor(raw_env$compound,
+                                   "Locust bean gum" = "Galactomannan",
+                                   )
+
+subset_OTU_table("OTU_table_measureable_rare")
+make_Rank_readcounts_tables("measureable_rare")
+
+save.image(paste(root_directory,"measureable_rare_3.RData",sep=""))
+load("measureable_rare_3.RData")
+
+```
+
+PERMAnova of dataset
+```{r}
+test<-measureable_rare_AllSamples_AllSamples_OTU_readcounts
+env<-get_env(test)
+test<-test[!env$treatment%in%c("T0 soil tea"),]
+dist_current<-vegdist(test,"bray")
+env_current<-get_env(test)
+test<-adonis2(dist_current~treatment+compound+time+rep,data = env_current,permutations = 999)
+test
+
+#Permutation test for adonis under reduced model
+#Terms added sequentially (first to last)
+#Permutation: free
+#Number of permutations: 9999
+
+#adonis2(formula = dist_current ~ treatment + compound + time + rep, data = env_current, permutations = 999)
+#           Df SumOfSqs      R2       F Pr(>F)    
+#treatment   1    2.505 0.01536 11.5566  0.001 ***
+#compound    7   12.435 0.07626  8.1961  0.001 ***
+#time        4   11.924 0.07313 13.7537  0.001 ***
+#rep        11    6.154 0.03774  2.5810  0.001 ***
+#Residual  600  130.044 0.79752                   
+#Total     623  163.061 1.00000             
+#---
+#Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+```
+
+Supplemental Figure S6A
+```{r}
+FigS6A<-measureable_rare_AllSamples_AllSamples_phylum_readcounts[,!c(colnames(measureable_rare_AllSamples_AllSamples_phylum_readcounts)%in%c("Firmicutes.1"))]
+FigS6A<-FigS6A[,order(colSums(-FigS6A))]
+
+FigS6A<-cbind(rowSums(FigS6A[,c(6:ncol(FigS6A))]),FigS6A[,rev(c(1,2,3,4,5))],get_env(FigS6A))
+names(FigS6A)[1]<-"Other"
+FigS6A<-FigS6A[c(FigS6A$time %in% c("T0 soil tea","T7","T13","T19","T25")),]
+
+FigS6A_melt<-melt(FigS6A)
+FigS6A_melt$time<-factor(FigS6A_melt$time,levels=c("T7","T13","T19","T25","T0 soil tea"))
+FigS6A_melt$variable <- factor(FigS6A_melt$variable, levels=c('Proteobacteria','Actinobacteria', 'Bacteroidetes',"Firmicutes","Acidobacteria","Other"))
+FigS6A_melt$compound<-factor(FigS6A_melt$compound,levels=c("T0 soil tea","No compound control", "Arabinoxylan", "Cellobiose", "Cellopentose", "Glucuranoxylan",  "Galactomannan", "Mannan", "Combination"))
+ggplot(FigS6A_melt,aes(x=time,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  facet_grid(.~treatment,scales = "free",space="free")+
+  scale_fill_manual(values=c("grey",farrowAndBall_palette[c(20,16,12,4,8)]),name="Phylum")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="treatment")+
+  theme_bw()+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8),panel.grid.major = element_blank(),panel.grid.minor = element_blank())
+
+ggsave(last_plot(),filename="./Figures/FigS6A.pdf",height=4,width=4) 
+
+
+```
+
+Supplemental Figure S6B  Acidobacteria Abund
+```{r}
+FigS6B<-measureable_rare_AllSamples_AllSamples_phylum_readcounts[,!c(colnames(measureable_rare_AllSamples_AllSamples_phylum_readcounts)%in%c("Firmicutes.1"))]
+FigS6B<-as.data.frame(FigS6B[,c("Acidobacteria","Actinobacteria")])
+FigS6B<-cbind(FigS6B,get_env(FigS6B))
+FigS6B<-FigS6B[c(FigS6B$time %in% c("T7","T13","T19","T25")),]
+FigS6B_melt<-melt(FigS6B)
+FigS6B_melt<-FigS6B_melt[FigS6B_melt$variable == c("Acidobacteria"),]
+FigS6B_melt<-FigS6B_melt[FigS6B_melt$treatment == c("Shaking"),]
+
+FigS6B_melt$compound<-factor(FigS6B_melt$compound,levels=c("T0 soil tea","No compound control", "Arabinoxylan", "Cellobiose", "Cellopentose", "Glucoranoxylan",  "Galactomannan", "Mannan", "Combination"))
+FigS6B_melt$time<-factor(FigS6B_melt$time, levels=c("T7","T13","T19","T25"))
+
+ggplot(FigS6B_melt,aes(x=time,y=log2(value),fill=factor(variable,levels=rev(levels(variable)))))+
+      geom_boxplot(fill = "grey",outlier.shape = 1,  
+               outlier.color = "black",
+               outlier.fill = "grey",
+               outlier.size = 2)+
+  facet_grid(.~compound)+
+  scale_fill_manual(values=c(farrowAndBall_palette[20]),name="Genera")+
+  scale_y_continuous(name="Total Readcounts (out of 1000)",breaks=c(1,2,3,4,5,6,7,8,9,10), labels=c(2,4,8,16,32,64,128,256,512,1024))+
+  scale_x_discrete(name="treatment")+
+    theme_bw()+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8),panel.grid.major = element_blank(),panel.grid.minor = element_blank())
+ggsave(last_plot(),filename="./Figures/FigS6B.pdf",height=3,width=8) 
+```
+
+Supplemental Figure S6C
+```{r}
+FigS6C<-get_Shannon(measureable_rare_AllSamples_AllSamples_OTU_readcounts)
+FigS6C<-cbind(FigS6C,get_env(FigS6C))
+FigS6C$time<-factor(FigS6C$time,levels=c("T0 soil tea", "T7","T13","T19","T19 defrosted","T25"))
+FigS6C<-FigS6C[c(FigS6C$time %in% c("T0 soil tea","T7","T13","T19","T25")),]
+ggplot(data=FigS6C,aes(x = treatment,y=SpecRich,fill=treatment))+
+      facet_grid(.~time,scales="free",space="free")+
+            geom_boxplot(outlier.shape = 1,  
+               outlier.color = "black",
+               outlier.fill = "grey",
+               outlier.size = 2)+
+      scale_y_continuous(name="Observed ASVs",limits = c(0,80),)+
+      scale_fill_manual(values=c("#808080","grey","white"),name="Sample Type")+
+      #geom_point(size=1,position=position_jitterdodge(dodge.width=0.9))+
+      scale_x_discrete(name="Time Point")+
+      theme_bw()+
+      theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8), axis.title=element_text(size=8,face="bold"),text=element_text(size=8),panel.grid.major = element_blank(),panel.grid.minor = element_blank())
+ggsave(last_plot(),filename = "./Figures/FigS6C.pdf",width = 4,height = 4)
+```
+
+Figure 5A Acidobacteria abundance during second enrichment screen on eight select compounds. 
+```{r}
+Fig5A<-measureable_rare_AllSamples_AllSamples_genus_readcounts
+env_current<-get_env(Fig5A)
+Fig5A<-Fig5A[env_current$time %in% c("T7","T13","T19","T25"),]
+env_current<-get_env(Fig5A)
+Fig5A<-Fig5A[env_current$compound %in% c("Arabinoxylan","Cellobiose", "Cellopentose","Combination", "Glucoranoxylan","Galactomannan","Mannan" ),]
+env_current<-get_env(Fig5A)
+Fig5A<-Fig5A[,!c(colnames(Fig5A) %in% "Burkholderia.1")]
+Fig5A<-Fig5A[order(Fig5A$AcidobacteriaPH,decreasing = TRUE),]
+Fig5A<-Fig5A[c(1:27),] #greater than 0.5% rel abundance is Acidobacteria
+Fig5A<-Fig5A[,order(colSums(-Fig5A))]
+Fig5A<-cbind(rowSums(Fig5A[,c(11:ncol(Fig5A))]),Fig5A[,rev(c(1,2,3,4,5,6,7,8,9,10))],get_env(Fig5A))
+names(Fig5A)[1]<-"Other"
+Fig5A<-Fig5A[c("Other","Paenibacillus","Niastella","Mucilaginibacter","Rhizobium","Pseudomonas","Massilia","Burkholderia","Microbacterium","Arthrobacter","AcidobacteriaPH","treatment" , "compound" ,  "time","rep","AllSamples" )]
+
+genuscolors2<-c("grey",# Other
+               "#bf7a8f", #"Paenibacillus" Firmicutes
+               "#f7e5bb", #"Niastella" Bacteroidota
+               "#ecc363", #"Mucilaginibacter" Bacteroidota
+               "#cad0ba", # Rhizobium"
+               "#b4be9e", #"Pseudomonas" Proteo
+               "#9fab82", #"Massilia"
+               "#8a9966", #"Burkholderia"
+               "#81b1b5", #"Microbacterium"
+               "#6aa3a8", #"Arthrobacter"
+               "#444546" #AcidobacteriaPH Acido
+              )
+
+Fig5A$new<-factor(paste(Fig5A$compound,Fig5A$rep,Fig5A$time,sep = " "))
+Fig5A_melt<-melt(Fig5A)
+
+Fig5A_melt$new<-factor(Fig5A_melt$new,levels=c("Galactomannan rep8 T13", "Galactomannan rep8 T19", "Cellobiose rep9 T19", "Mannan rep7 T19", "Glucoranoxylan rep5 T19", "Mannan rep3 T25", "Cellobiose rep9 T13", "Glucoranoxylan rep5 T13", "Glucoranoxylan rep5 T25", "Arabinoxylan rep12 T19", "Glucoranoxylan rep7 T13", "Mannan rep7 T13", "Arabinoxylan rep5 T25", "Arabinoxylan rep4 T25", "Glucoranoxylan rep1 T19", "Glucoranoxylan rep1 T13", "Glucoranoxylan rep1 T7", "Glucoranoxylan rep7 T19", "Mannan rep3 T13", "Glucoranoxylan rep6 T25", "Galactomannan rep2 T25", "Glucoranoxylan rep6 T13", "Glucoranoxylan rep8 T13", "Glucoranoxylan rep6 T19", "Glucoranoxylan rep12 T19", "Glucoranoxylan rep4 T7", "Glucoranoxylan rep6 T7"))
+
+ggplot(Fig5A_melt,aes(x=new,y=value,fill=variable))+
+  geom_bar(stat="identity",position="fill")+
+  scale_fill_manual(values=genuscolors2,name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="Sample Type")+
+  theme_bw()+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=10,color="black",angle=90), axis.text.y=element_text(size=16), axis.title=element_text(size=16,face="bold"),text=element_text(size=16))
+
+ggsave(last_plot(),filename="./Figures/Fig5A.pdf",height=6,width=10)
+```
+
+Measurement of Acidobacterial presence (>0.5% relative abundance) in samples
+```{r}
+test<-Fig5A
+test2<-test[test$compound %in% c("Galactomannan"),]
+test2<-test2[test2$treatment %in% c("Shaking"),]
+print(sum(test2$AcidobacteriaPH > 4))  #7 samples out of 118 5.9%
+
+test<-Fig5A
+test2<-test[test$compound %in% c("Glucoranoxylan"),]
+test2<-test2[test2$treatment %in% c("Shaking"),]
+print(sum(test2$AcidobacteriaPH > 4))  #7 samples out of 118 5.9%
+```
+
+
+
+
+DATASET #5
+
+20220916 Load Dataset #5 , Additional Glycerol and DMSO tests
+```{r}
+
+#clears current global environment
+rm(list = ls())
+
+root_directory<-"./"
+setwd(root_directory)
+
+# Sources functions used in analysis 
+source("itag_diversity.R")
+library(plyr)
+
+farrowAndBall_palette <- c(
+  "#4d5b6a" #Stiffkey Blue
+  ,"#6a90b4" #Cook's Blue
+  ,"#599ec4" #ST Giles Blue
+  ,"#a1c5c8" #Blue Ground
+  ,"#7997a1" #Stone Blue
+  ,"#427e83" #Vardo
+  ,"#84b59c" #Arsenic
+  ,"#919f70" #Yeabridge Green
+  ,"#686a47" #Bancha
+  ,"#c8bd83" #Churlish Green
+  ,"#cb9e59" #India Yellow
+  ,"#ecc363" #Babouche
+  ,"#c57b67" #Red Earth
+  ,"#d65f3d" #Charlotte's Locks
+  ,"#a04344" #Incarnadine
+  ,"#bf7a8f" #Rangwali
+  ,"#8d8089" #Brassica
+  ,"#50414c" #Pelt
+  ,"#e5e0db" #Strong White
+  ,"#444546" #Off-Black
+)
+
+
+# Sets the RNG seed for rarifaction commands
+set.seed(42)
+
+get_OTU_tables("./otu_table_fixed_5.txt",minreadspersample=2000,
+               rarifycount=2000,threshold_sample=1,threshold_readcount=1)
+#This OTU table had some empty wells removed. 
+# Gets the OTU tables used in the remainder of the analyses. 
+  # The first argument is the name of the otu table file.
+  # minreadspersample   = minimum number of reads that a sample must have to be 
+  #                       included in the analysis.
+  # rarifycount         = the read depth to which all samples will be randomly sampled
+  #                       in the rarefied tables.
+  # threshold_sample,   = OTUs without at least threshold_readcount number of reads in
+  # threshold_readcount   at least threshold_sample number of samples are excluded in 
+  #                       the measureable OTU tables.jgi
+
+
+get_mapping_file("./metadata_5.txt","Experiment:Innoculum_stock:Carbon_source")
+
+raw_env<- env
+raw_env<- test_samplenames(OTU_table_full,raw_env)
+rm(env)
+
+raw_env$Time_regrowth<-factor(raw_env$Time_regrowth,levels=c("7","10","14","21","empty"))
+raw_env$Time_historical<-factor(raw_env$Time_historical,levels=c("7","10","13","14","19","21","empty","n_a"))
+
+subset_OTU_table("OTU_table_measureable_rare")
+make_Rank_readcounts_tables("measureable_rare")
+
+save.image(paste(root_directory,"measureable_rare_5.RData",sep=""))
+load("measureable_rare_5.RData")
+
+```
+
+Figure 5B
+```{r}
+Fig5B<-measureable_rare_AllSamples_AllSamples_genus_readcounts
+Fig5B<-Fig5B[,rev(order(colSums(Fig5B)))]
+Fig5B<-cbind(rowSums(Fig5B[,c(10:ncol(Fig5B))]),Fig5B[,rev(c(6,1,2,3,4,5,7,8,9,10))],get_env(Fig5B))
+names(Fig5B)[1]<-"Other"
+Fig5B<-Fig5B[Fig5B$Carbon_source=="xylan",]
+Fig5B<-Fig5B[Fig5B$Innoculum_stock %in% c("4C_stock","minus80_stock_10percglycerol_culture1","minus80_stock_20percglycerol_culture1","minus80_stock_30percglycerol_culture1","minus80_stock_DMSO_culture1"),]
+Fig5B<-Fig5B[Fig5B$Time_historical %in% c("7","14","n_a"),]
+
+Fig5B_melt<-melt(Fig5B)
+Fig5B_melt$variable<-factor(Fig5B_melt$variable,levels=rev(c("Other","Mucilaginibacter","Sphingomonas","Pseudomonas","Bradyrhizobium","Rhizobium","Massilia","Burkholderia", "Leifsonia","Arthrobacter","Terriglobus")))
+
+genuscolors4<-c("grey",# Other
+               #"#f7e5bb", #"ChitinophagaceaeFA" Firmicutes
+               "#ecc363", #"Mucilaginibacter" Bacteroidota
+               "#dfe3d5", #"Sphingomonas" Proteo
+               "#cad0ba", #"Pseudomonas"
+               "#b4be9e", # "Bradyrhizobium"
+               "#9fab82", #"Rhizobium"
+               "#8a9966", #"Massilia"
+               "#6e7a52", #"Burkholderiales"
+               "#98bfc2", #"Leifsonia"Actino
+               "#6aa3a8", #"Arthrobacter"
+               "#444546" #Terriglobus Acido
+              )
+
+ggplot(Fig5B_melt,aes(x=Innoculum_stock,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  #facet_grid(.~Media_Type+Carbon_source,scales="free",space="free")+
+  scale_fill_manual(values=genuscolors4,name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="")+
+  theme_bw()+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/Fig5B.pdf",height=6,width=3) 
+
+
+```
+
+Figure 5C
+```{r}
+Fig5C<-measureable_rare_AllSamples_AllSamples_genus_readcounts
+Fig5C<-Fig5C[,rev(order(colSums(Fig5C)))]
+Fig5C<-cbind(rowSums(Fig5C[,c(10:ncol(Fig5C))]),Fig5C[,rev(c(6,1,2,3,4,5,7,8,9,10))],get_env(Fig5C))
+names(Fig5C)[1]<-"Other"
+Fig5C<-Fig5C[Fig5C$Carbon_source=="xylan",]
+Fig5C<-Fig5C[Fig5C$Innoculum_stock %in% c("minus80_stock_30percglycerol_culture1"),]
+Fig5C<-Fig5C[Fig5C$Time_historical %in% c("10"),]
+
+Fig5C_melt<-melt(Fig5C)
+Fig5C_melt$variable<-factor(Fig5C_melt$variable,levels=rev(c("Other","Mucilaginibacter","Sphingomonas","Pseudomonas","Bradyrhizobium","Rhizobium","Massilia","Burkholderia", "Leifsonia","Arthrobacter","Terriglobus")))
+
+Fig5C_melt$Media_Type<-factor(Fig5C_melt$Media_Type,levels=c("FUM_pH_5_5","FUM_pH_5_5_premade","0_10_R2A_pH_5_5","R2A_pH_6_0","R2A_pH_7_2"))
+
+genuscolors4<-c("grey",# Other
+               #"#f7e5bb", #"ChitinophagaceaeFA" Firmicutes
+               "#ecc363", #"Mucilaginibacter" Bacteroidota
+               "#dfe3d5", #"Sphingomonas" Proteo
+               "#cad0ba", #"Pseudomonas"
+               "#b4be9e", # "Bradyrhizobium"
+               "#9fab82", #"Rhizobium"
+               "#8a9966", #"Massilia"
+               "#6e7a52", #"Burkholderiales"
+               "#98bfc2", #"Leifsonia"Actino
+               "#6aa3a8", #"Arthrobacter"
+               "#444546" #Terriglobus Acido
+              )
+
+ggplot(Fig5C_melt,aes(x=Media_Type,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  #facet_grid(.~,scales="free",space="free")+
+  scale_fill_manual(values=genuscolors4,name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  #scale_x_discrete(name="Shaking or static")+
+  theme_bw()+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/Fig5C.pdf",height=5,width=3)
+```
+
+
+
+Supplemental Figure S7A
+```{r}
+
+FigS7A<-measureable_rare_AllSamples_AllSamples_genus_readcounts
+FigS7A<-FigS7A[,rev(order(colSums(FigS7A)))]
+FigS7A<-cbind(rowSums(FigS7A[,c(10:ncol(FigS7A))]),FigS7A[,rev(c(6,1,2,3,4,5,7,8,9,10))],get_env(FigS7A))
+names(FigS7A)[1]<-"Other"
+FigS7A<-FigS7A[FigS7A$Carbon_source=="xylan",]
+#FigS7A<-FigS7A[FigS7A$Media_Type %in% c("FUM_pH_5_5"),]
+FigS7A<-FigS7A[FigS7A$Time_historical %in% c("7","13","19"),]
+FigS7A<-FigS7A[FigS7A$Time_regrowth %in% c("7","14","21"),]
+FigS7A<-FigS7A[!FigS7A$repfigure2 %in% c("rep7"),]
+
+FigS7A_melt<-melt(FigS7A)
+
+FigS7A_melt$variable<-factor(FigS7A_melt$variable,levels=rev(c("Other","Mucilaginibacter","Sphingomonas","Pseudomonas","Bradyrhizobium","Rhizobium","Massilia","Burkholderia", "Leifsonia","Arthrobacter","Terriglobus")))
+
+FigS7A_melt$repfigure2<-factor(FigS7A_melt$repfigure2,levels=c("rep1","rep5","rep6","rep12","rep2","rep8","rep9","rep11"))
+
+genuscolors4<-c("grey",# Other
+               #"#f7e5bb", #"ChitinophagaceaeFA" Firmicutes
+               "#ecc363", #"Mucilaginibacter" Bacteroidota
+               "#dfe3d5", #"Sphingomonas" Proteo
+               "#cad0ba", #"Pseudomonas"
+               "#b4be9e", # "Bradyrhizobium"
+               "#9fab82", #"Rhizobium"
+               "#8a9966", #"Massilia"
+               "#6e7a52", #"Burkholderiales"
+               "#98bfc2", #"Leifsonia"Actino
+               "#6aa3a8", #"Arthrobacter"
+               "#444546" #Terriglobus Acido
+              )
+
+ggplot(FigS7A_melt,aes(x=Time_regrowth,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  facet_wrap(.~repfigure2+Time_historical,nrow=2)+
+  scale_fill_manual(values=genuscolors4,name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  #scale_x_discrete(name="Shaking or static")+
+  theme_bw()+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/FigS7A.pdf",height=6,width=12)
+
+
+```
+
+Supplemental Figure S7B
+```{r}
+FigS7B<-measureable_rare_AllSamples_AllSamples_genus_readcounts
+FigS7B<-FigS7B[,rev(order(colSums(FigS7B)))]
+FigS7B<-cbind(rowSums(FigS7B[,c(10:ncol(FigS7B))]),FigS7B[,rev(c(6,1,2,3,4,5,7,8,9,10))],get_env(FigS7B))
+names(FigS7B)[1]<-"Other"
+FigS7B<-FigS7B[FigS7B$Carbon_source=="xylan",]
+#FigS7B<-FigS7B[FigS7B$Media_Type %in% c("FUM_pH_5_5"),]
+FigS7B<-FigS7B[FigS7B$Time_historical %in% c("7","13","19"),]
+FigS7B<-FigS7B[FigS7B$Time_regrowth %in% c("7","14","21"),]
+FigS7B<-FigS7B[!FigS7B$repfigure2 %in% c("rep7"),]
+
+FigS7B$repfigure2<-factor(FigS7B$repfigure2,levels=c("rep1","rep5","rep6","rep12","rep2","rep8","rep9","rep11"))
+#FigS7B_melt$Media_Type<-factor(FigS7B_melt$Media_Type,levels=c("FUM_pH_5_5","FUM_pH_5_5_premade","0_10_R2A_pH_5_5","R2A_pH_6_0","R2A_pH_7_2"))
+
+
+ggplot(FigS7B,aes(x=Time_regrowth,y=Terriglobus,))+
+  geom_boxplot()+
+  facet_wrap(.~repfigure2+Time_historical,nrow=2)+
+  #scale_fill_manual(values=genuscolors4,name="Genera")+
+  scale_y_continuous(name="Readcounts (out of 2000)")+
+  #scale_x_discrete(name="Shaking or static")+
+  theme_bw()+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8),panel.grid.major = element_blank(),panel.grid.minor = element_blank())
+ggsave(last_plot(),filename="./Figures/FigS7Bv2.pdf",height=7,width=12)
+```
+

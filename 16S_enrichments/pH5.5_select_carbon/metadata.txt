@@ -1,0 +1,406 @@
+SampleID	treatment	salinity	rep
+Dawn_1_IT001	Dextran from Leuconostoc mesenteroides	reg_salt	1
+Dawn_1_IT002	(+)-Arabinogalactan	reg_salt	1
+Dawn_1_IT003	D-(+)-Glucosamine hydrochloride	reg_salt	1
+Dawn_1_IT004	Ethylene glycol	reg_salt	1
+Dawn_1_IT005	Shikimic acid	reg_salt	1
+Dawn_1_IT006	Laminarin from Laminaria digitata	reg_salt	1
+Dawn_1_IT007	xylose	reg_salt	1
+Dawn_1_IT008	chondroitin	reg_salt	1
+Dawn_1_IT009	Salicylic acid	reg_salt	1
+Dawn_1_IT010	Glycogen from bovine liver	reg_salt	1
+Dawn_1_IT011	Cellopentaose	reg_salt	1
+Dawn_1_IT012	glucosyl-cellobiose	reg_salt	1
+Dawn_1_IT013	Dextran from Leuconostoc mesenteroides	reg_salt	2
+Dawn_1_IT014	(+)-Arabinogalactan	reg_salt	2
+Dawn_1_IT015	D-(+)-Glucosamine hydrochloride	reg_salt	2
+Dawn_1_IT016	Ethylene glycol	reg_salt	2
+Dawn_1_IT017	Shikimic acid	reg_salt	2
+Dawn_1_IT018	Laminarin from Laminaria digitata	reg_salt	2
+Dawn_1_IT019	xylose	reg_salt	2
+Dawn_1_IT020	chondroitin	reg_salt	2
+Dawn_1_IT021	Salicylic acid	reg_salt	2
+Dawn_1_IT022	Glycogen from bovine liver	reg_salt	2
+Dawn_1_IT023	Cellopentaose	reg_salt	2
+Dawn_1_IT024	glucosyl-cellobiose	reg_salt	2
+Dawn_1_IT025	Dextran from Leuconostoc mesenteroides	reg_salt	3
+Dawn_1_IT026	(+)-Arabinogalactan	reg_salt	3
+Dawn_1_IT027	D-(+)-Glucosamine hydrochloride	reg_salt	3
+Dawn_1_IT028	Ethylene glycol	reg_salt	3
+Dawn_1_IT029	Shikimic acid	reg_salt	3
+Dawn_1_IT030	Laminarin from Laminaria digitata	reg_salt	3
+Dawn_1_IT031	xylose	reg_salt	3
+Dawn_1_IT032	chondroitin	reg_salt	3
+Dawn_1_IT033	Salicylic acid	reg_salt	3
+Dawn_1_IT034	Glycogen from bovine liver	reg_salt	3
+Dawn_1_IT035	Cellopentaose	reg_salt	3
+Dawn_1_IT036	glucosyl-cellobiose	reg_salt	3
+Dawn_1_IT037	Dextran from Leuconostoc mesenteroides	reg_salt	4
+Dawn_1_IT038	(+)-Arabinogalactan	reg_salt	4
+Dawn_1_IT039	D-(+)-Glucosamine hydrochloride	reg_salt	4
+Dawn_1_IT040	Ethylene glycol	reg_salt	4
+Dawn_1_IT041	Shikimic acid	reg_salt	4
+Dawn_1_IT042	Laminarin from Laminaria digitata	reg_salt	4
+Dawn_1_IT043	xylose	reg_salt	4
+Dawn_1_IT044	chondroitin	reg_salt	4
+Dawn_1_IT045	Salicylic acid	reg_salt	4
+Dawn_1_IT046	Glycogen from bovine liver	reg_salt	4
+Dawn_1_IT047	Cellopentaose	reg_salt	4
+Dawn_1_IT048	glucosyl-cellobiose	reg_salt	4
+Dawn_1_IT049	Dextran from Leuconostoc mesenteroides	reg_salt	5
+Dawn_1_IT050	(+)-Arabinogalactan	reg_salt	5
+Dawn_1_IT051	D-(+)-Glucosamine hydrochloride	reg_salt	5
+Dawn_1_IT052	Ethylene glycol	reg_salt	5
+Dawn_1_IT053	Shikimic acid	reg_salt	5
+Dawn_1_IT054	Laminarin from Laminaria digitata	reg_salt	5
+Dawn_1_IT055	xylose	reg_salt	5
+Dawn_1_IT056	chondroitin	reg_salt	5
+Dawn_1_IT057	Salicylic acid	reg_salt	5
+Dawn_1_IT058	Glycogen from bovine liver	reg_salt	5
+Dawn_1_IT059	Cellopentaose	reg_salt	5
+Dawn_1_IT060	glucosyl-cellobiose	reg_salt	5
+Dawn_1_IT061	Dextran from Leuconostoc mesenteroides	reg_salt	6
+Dawn_1_IT062	(+)-Arabinogalactan	reg_salt	6
+Dawn_1_IT063	D-(+)-Glucosamine hydrochloride	reg_salt	6
+Dawn_1_IT064	Ethylene glycol	reg_salt	6
+Dawn_1_IT065	Shikimic acid	reg_salt	6
+Dawn_1_IT066	Laminarin from Laminaria digitata	reg_salt	6
+Dawn_1_IT067	xylose	reg_salt	6
+Dawn_1_IT068	chondroitin	reg_salt	6
+Dawn_1_IT069	Salicylic acid	reg_salt	6
+Dawn_1_IT070	Glycogen from bovine liver	reg_salt	6
+Dawn_1_IT071	Cellopentaose	reg_salt	6
+Dawn_1_IT072	glucosyl-cellobiose	reg_salt	6
+Dawn_1_IT073	Dextran from Leuconostoc mesenteroides	reg_salt	7
+Dawn_1_IT074	(+)-Arabinogalactan	reg_salt	7
+Dawn_1_IT075	D-(+)-Glucosamine hydrochloride	reg_salt	7
+Dawn_1_IT076	Ethylene glycol	reg_salt	7
+Dawn_1_IT077	Shikimic acid	reg_salt	7
+Dawn_1_IT078	Laminarin from Laminaria digitata	reg_salt	7
+Dawn_1_IT079	xylose	reg_salt	7
+Dawn_1_IT080	chondroitin	reg_salt	7
+Dawn_1_IT081	Salicylic acid	reg_salt	7
+Dawn_1_IT082	Glycogen from bovine liver	reg_salt	7
+Dawn_1_IT083	Cellopentaose	reg_salt	7
+Dawn_1_IT084	glucosyl-cellobiose	reg_salt	7
+Dawn_1_IT085	Dextran from Leuconostoc mesenteroides	reg_salt	8
+Dawn_1_IT086	(+)-Arabinogalactan	reg_salt	8
+Dawn_1_IT087	D-(+)-Glucosamine hydrochloride	reg_salt	8
+Dawn_1_IT088	Ethylene glycol	reg_salt	8
+Dawn_1_IT089	Shikimic acid	reg_salt	8
+Dawn_1_IT090	Laminarin from Laminaria digitata	reg_salt	8
+Dawn_1_IT091	xylose	reg_salt	8
+Dawn_1_IT092	chondroitin	reg_salt	8
+Dawn_1_IT093	Salicylic acid	reg_salt	8
+Dawn_1_IT094	Glycogen from bovine liver	reg_salt	8
+Dawn_1_IT095	Cellopentaose	reg_salt	8
+Dawn_1_IT096	glucosyl-cellobiose	reg_salt	8
+Dawn_2_IT001	mannan	reg_salt	1
+Dawn_2_IT002	sodium carboxymethyl cellulose	reg_salt	1
+Dawn_2_IT003	xylan partially acetylated	reg_salt	1
+Dawn_2_IT004	aliginic acid	reg_salt	1
+Dawn_2_IT005	amylopectin from maize	reg_salt	1
+Dawn_2_IT006	wheat arabinoxylan	reg_salt	1
+Dawn_2_IT007	rhamnogalacturonan	reg_salt	1
+Dawn_2_IT008	4-O-methyl-glucuronoxylan	reg_salt	1
+Dawn_2_IT009	rhamnogalacturonan I	reg_salt	1
+Dawn_2_IT010	locust bean gum	reg_salt	1
+Dawn_2_IT011	chitin from shrimp shells	reg_salt	1
+Dawn_2_IT012	starch	reg_salt	1
+Dawn_2_IT013	mannan	reg_salt	2
+Dawn_2_IT014	sodium carboxymethyl cellulose	reg_salt	2
+Dawn_2_IT015	xylan partially acetylated	reg_salt	2
+Dawn_2_IT016	aliginic acid	reg_salt	2
+Dawn_2_IT017	amylopectin from maize	reg_salt	2
+Dawn_2_IT018	wheat arabinoxylan	reg_salt	2
+Dawn_2_IT019	rhamnogalacturonan	reg_salt	2
+Dawn_2_IT020	4-O-methyl-glucuronoxylan	reg_salt	2
+Dawn_2_IT021	rhamnogalacturonan I	reg_salt	2
+Dawn_2_IT022	locust bean gum	reg_salt	2
+Dawn_2_IT023	chitin from shrimp shells	reg_salt	2
+Dawn_2_IT024	starch	reg_salt	2
+Dawn_2_IT025	mannan	reg_salt	3
+Dawn_2_IT026	sodium carboxymethyl cellulose	reg_salt	3
+Dawn_2_IT027	xylan partially acetylated	reg_salt	3
+Dawn_2_IT028	aliginic acid	reg_salt	3
+Dawn_2_IT029	amylopectin from maize	reg_salt	3
+Dawn_2_IT030	wheat arabinoxylan	reg_salt	3
+Dawn_2_IT031	rhamnogalacturonan	reg_salt	3
+Dawn_2_IT032	4-O-methyl-glucuronoxylan	reg_salt	3
+Dawn_2_IT033	rhamnogalacturonan I	reg_salt	3
+Dawn_2_IT034	locust bean gum	reg_salt	3
+Dawn_2_IT035	chitin from shrimp shells	reg_salt	3
+Dawn_2_IT036	starch	reg_salt	3
+Dawn_2_IT037	mannan	reg_salt	4
+Dawn_2_IT038	sodium carboxymethyl cellulose	reg_salt	4
+Dawn_2_IT039	xylan partially acetylated	reg_salt	4
+Dawn_2_IT040	aliginic acid	reg_salt	4
+Dawn_2_IT041	amylopectin from maize	reg_salt	4
+Dawn_2_IT042	wheat arabinoxylan	reg_salt	4
+Dawn_2_IT043	rhamnogalacturonan	reg_salt	4
+Dawn_2_IT044	4-O-methyl-glucuronoxylan	reg_salt	4
+Dawn_2_IT045	rhamnogalacturonan I	reg_salt	4
+Dawn_2_IT046	locust bean gum	reg_salt	4
+Dawn_2_IT047	chitin from shrimp shells	reg_salt	4
+Dawn_2_IT048	starch	reg_salt	4
+Dawn_2_IT049	mannan	reg_salt	5
+Dawn_2_IT050	sodium carboxymethyl cellulose	reg_salt	5
+Dawn_2_IT051	xylan partially acetylated	reg_salt	5
+Dawn_2_IT052	aliginic acid	reg_salt	5
+Dawn_2_IT053	amylopectin from maize	reg_salt	5
+Dawn_2_IT054	wheat arabinoxylan	reg_salt	5
+Dawn_2_IT055	rhamnogalacturonan	reg_salt	5
+Dawn_2_IT056	4-O-methyl-glucuronoxylan	reg_salt	5
+Dawn_2_IT057	rhamnogalacturonan I	reg_salt	5
+Dawn_2_IT058	locust bean gum	reg_salt	5
+Dawn_2_IT059	chitin from shrimp shells	reg_salt	5
+Dawn_2_IT060	starch	reg_salt	5
+Dawn_2_IT061	mannan	reg_salt	6
+Dawn_2_IT062	sodium carboxymethyl cellulose	reg_salt	6
+Dawn_2_IT063	xylan partially acetylated	reg_salt	6
+Dawn_2_IT064	aliginic acid	reg_salt	6
+Dawn_2_IT065	amylopectin from maize	reg_salt	6
+Dawn_2_IT066	wheat arabinoxylan	reg_salt	6
+Dawn_2_IT067	rhamnogalacturonan	reg_salt	6
+Dawn_2_IT068	4-O-methyl-glucuronoxylan	reg_salt	6
+Dawn_2_IT069	rhamnogalacturonan I	reg_salt	6
+Dawn_2_IT070	locust bean gum	reg_salt	6
+Dawn_2_IT071	chitin from shrimp shells	reg_salt	6
+Dawn_2_IT072	starch	reg_salt	6
+Dawn_2_IT073	mannan	reg_salt	7
+Dawn_2_IT074	sodium carboxymethyl cellulose	reg_salt	7
+Dawn_2_IT075	xylan partially acetylated	reg_salt	7
+Dawn_2_IT076	aliginic acid	reg_salt	7
+Dawn_2_IT077	amylopectin from maize	reg_salt	7
+Dawn_2_IT078	wheat arabinoxylan	reg_salt	7
+Dawn_2_IT079	rhamnogalacturonan	reg_salt	7
+Dawn_2_IT080	4-O-methyl-glucuronoxylan	reg_salt	7
+Dawn_2_IT081	rhamnogalacturonan I	reg_salt	7
+Dawn_2_IT082	locust bean gum	reg_salt	7
+Dawn_2_IT083	chitin from shrimp shells	reg_salt	7
+Dawn_2_IT084	starch	reg_salt	7
+Dawn_2_IT085	mannan	reg_salt	8
+Dawn_2_IT086	sodium carboxymethyl cellulose	reg_salt	8
+Dawn_2_IT087	xylan partially acetylated	reg_salt	8
+Dawn_2_IT088	aliginic acid	reg_salt	8
+Dawn_2_IT089	amylopectin from maize	reg_salt	8
+Dawn_2_IT090	wheat arabinoxylan	reg_salt	8
+Dawn_2_IT091	rhamnogalacturonan	reg_salt	8
+Dawn_2_IT092	4-O-methyl-glucuronoxylan	reg_salt	8
+Dawn_2_IT093	rhamnogalacturonan I	reg_salt	8
+Dawn_2_IT094	locust bean gum	reg_salt	8
+Dawn_2_IT095	chitin from shrimp shells	reg_salt	8
+Dawn_2_IT096	starch	reg_salt	8
+Dawn_3_IT001	Dextran from Leuconostoc mesenteroides	high_salt	1
+Dawn_3_IT002	(+)-Arabinogalactan	high_salt	1
+Dawn_3_IT003	D-(+)-Glucosamine hydrochloride	high_salt	1
+Dawn_3_IT004	Ethylene glycol	high_salt	1
+Dawn_3_IT005	Shikimic acid	high_salt	1
+Dawn_3_IT006	Laminarin from Laminaria digitata	high_salt	1
+Dawn_3_IT007	xylose	high_salt	1
+Dawn_3_IT008	chondroitin	high_salt	1
+Dawn_3_IT009	Salicylic acid	high_salt	1
+Dawn_3_IT010	Glycogen from bovine liver	high_salt	1
+Dawn_3_IT011	Cellopentaose	high_salt	1
+Dawn_3_IT012	glucosyl-cellobiose	high_salt	1
+Dawn_3_IT013	Dextran from Leuconostoc mesenteroides	high_salt	2
+Dawn_3_IT014	(+)-Arabinogalactan	high_salt	2
+Dawn_3_IT015	D-(+)-Glucosamine hydrochloride	high_salt	2
+Dawn_3_IT016	Ethylene glycol	high_salt	2
+Dawn_3_IT017	Shikimic acid	high_salt	2
+Dawn_3_IT018	Laminarin from Laminaria digitata	high_salt	2
+Dawn_3_IT019	xylose	high_salt	2
+Dawn_3_IT020	chondroitin	high_salt	2
+Dawn_3_IT021	Salicylic acid	high_salt	2
+Dawn_3_IT022	Glycogen from bovine liver	high_salt	2
+Dawn_3_IT023	Cellopentaose	high_salt	2
+Dawn_3_IT024	glucosyl-cellobiose	high_salt	2
+Dawn_3_IT025	Dextran from Leuconostoc mesenteroides	high_salt	3
+Dawn_3_IT026	(+)-Arabinogalactan	high_salt	3
+Dawn_3_IT027	D-(+)-Glucosamine hydrochloride	high_salt	3
+Dawn_3_IT028	Ethylene glycol	high_salt	3
+Dawn_3_IT029	Shikimic acid	high_salt	3
+Dawn_3_IT030	Laminarin from Laminaria digitata	high_salt	3
+Dawn_3_IT031	xylose	high_salt	3
+Dawn_3_IT032	chondroitin	high_salt	3
+Dawn_3_IT033	Salicylic acid	high_salt	3
+Dawn_3_IT034	Glycogen from bovine liver	high_salt	3
+Dawn_3_IT035	Cellopentaose	high_salt	3
+Dawn_3_IT036	glucosyl-cellobiose	high_salt	3
+Dawn_3_IT037	Dextran from Leuconostoc mesenteroides	high_salt	4
+Dawn_3_IT038	(+)-Arabinogalactan	high_salt	4
+Dawn_3_IT039	D-(+)-Glucosamine hydrochloride	high_salt	4
+Dawn_3_IT040	Ethylene glycol	high_salt	4
+Dawn_3_IT041	Shikimic acid	high_salt	4
+Dawn_3_IT042	Laminarin from Laminaria digitata	high_salt	4
+Dawn_3_IT043	xylose	high_salt	4
+Dawn_3_IT044	chondroitin	high_salt	4
+Dawn_3_IT045	Salicylic acid	high_salt	4
+Dawn_3_IT046	Glycogen from bovine liver	high_salt	4
+Dawn_3_IT047	Cellopentaose	high_salt	4
+Dawn_3_IT048	glucosyl-cellobiose	high_salt	4
+Dawn_3_IT049	Dextran from Leuconostoc mesenteroides	high_salt	5
+Dawn_3_IT050	(+)-Arabinogalactan	high_salt	5
+Dawn_3_IT051	D-(+)-Glucosamine hydrochloride	high_salt	5
+Dawn_3_IT052	Ethylene glycol	high_salt	5
+Dawn_3_IT053	Shikimic acid	high_salt	5
+Dawn_3_IT054	Laminarin from Laminaria digitata	high_salt	5
+Dawn_3_IT055	xylose	high_salt	5
+Dawn_3_IT056	chondroitin	high_salt	5
+Dawn_3_IT057	Salicylic acid	high_salt	5
+Dawn_3_IT058	Glycogen from bovine liver	high_salt	5
+Dawn_3_IT059	Cellopentaose	high_salt	5
+Dawn_3_IT060	glucosyl-cellobiose	high_salt	5
+Dawn_3_IT061	Dextran from Leuconostoc mesenteroides	high_salt	6
+Dawn_3_IT062	(+)-Arabinogalactan	high_salt	6
+Dawn_3_IT063	D-(+)-Glucosamine hydrochloride	high_salt	6
+Dawn_3_IT064	Ethylene glycol	high_salt	6
+Dawn_3_IT065	Shikimic acid	high_salt	6
+Dawn_3_IT066	Laminarin from Laminaria digitata	high_salt	6
+Dawn_3_IT068	chondroitin	high_salt	6
+Dawn_3_IT069	Salicylic acid	high_salt	6
+Dawn_3_IT070	Glycogen from bovine liver	high_salt	6
+Dawn_3_IT071	Cellopentaose	high_salt	6
+Dawn_3_IT072	glucosyl-cellobiose	high_salt	6
+Dawn_3_IT073	Dextran from Leuconostoc mesenteroides	high_salt	7
+Dawn_3_IT074	(+)-Arabinogalactan	high_salt	7
+Dawn_3_IT075	D-(+)-Glucosamine hydrochloride	high_salt	7
+Dawn_3_IT076	Ethylene glycol	high_salt	7
+Dawn_3_IT077	Shikimic acid	high_salt	7
+Dawn_3_IT078	Laminarin from Laminaria digitata	high_salt	7
+Dawn_3_IT079	xylose	high_salt	6
+Dawn_3_IT080	chondroitin	high_salt	7
+Dawn_3_IT081	Salicylic acid	high_salt	7
+Dawn_3_IT082	Glycogen from bovine liver	high_salt	7
+Dawn_3_IT083	Cellopentaose	high_salt	7
+Dawn_3_IT084	glucosyl-cellobiose	high_salt	7
+Dawn_3_IT085	Dextran from Leuconostoc mesenteroides	high_salt	8
+Dawn_3_IT086	(+)-Arabinogalactan	high_salt	8
+Dawn_3_IT087	D-(+)-Glucosamine hydrochloride	high_salt	8
+Dawn_3_IT088	Ethylene glycol	high_salt	8
+Dawn_3_IT089	Shikimic acid	high_salt	8
+Dawn_3_IT090	Laminarin from Laminaria digitata	high_salt	8
+Dawn_3_IT091	xylose	high_salt	7
+Dawn_3_IT092	chondroitin	high_salt	8
+Dawn_3_IT093	Salicylic acid	high_salt	8
+Dawn_3_IT094	Glycogen from bovine liver	high_salt	8
+Dawn_3_IT095	Cellopentaose	high_salt	8
+Dawn_3_IT096	glucosyl-cellobiose	high_salt	8
+Dawn_4_IT001	mannan	high_salt	1
+Dawn_4_IT002	sodium carboxymethyl cellulose	high_salt	1
+Dawn_4_IT003	xylan partially acetylated	high_salt	1
+Dawn_4_IT004	aliginic acid	high_salt	1
+Dawn_4_IT005	amylopectin from maize	high_salt	1
+Dawn_4_IT006	wheat arabinoxylan	high_salt	1
+Dawn_4_IT007	rhamnogalacturonan	high_salt	1
+Dawn_4_IT008	4-O-methyl-glucuronoxylan	high_salt	1
+Dawn_4_IT009	rhamnogalacturonan I	high_salt	1
+Dawn_4_IT010	locust bean gum	high_salt	1
+Dawn_4_IT011	chitin from shrimp shells	high_salt	1
+Dawn_4_IT012	starch	high_salt	1
+Dawn_4_IT013	mannan	high_salt	2
+Dawn_4_IT014	sodium carboxymethyl cellulose	high_salt	2
+Dawn_4_IT015	xylan partially acetylated	high_salt	2
+Dawn_4_IT016	aliginic acid	high_salt	2
+Dawn_4_IT017	amylopectin from maize	high_salt	2
+Dawn_4_IT018	wheat arabinoxylan	high_salt	2
+Dawn_4_IT019	rhamnogalacturonan	high_salt	2
+Dawn_4_IT020	4-O-methyl-glucuronoxylan	high_salt	2
+Dawn_4_IT021	rhamnogalacturonan I	high_salt	2
+Dawn_4_IT022	locust bean gum	high_salt	2
+Dawn_4_IT023	chitin from shrimp shells	high_salt	2
+Dawn_4_IT024	starch	high_salt	2
+Dawn_4_IT025	mannan	high_salt	3
+Dawn_4_IT026	sodium carboxymethyl cellulose	high_salt	3
+Dawn_4_IT027	xylan partially acetylated	high_salt	3
+Dawn_4_IT028	aliginic acid	high_salt	3
+Dawn_4_IT029	amylopectin from maize	high_salt	3
+Dawn_4_IT030	wheat arabinoxylan	high_salt	3
+Dawn_4_IT031	rhamnogalacturonan	high_salt	3
+Dawn_4_IT032	4-O-methyl-glucuronoxylan	high_salt	3
+Dawn_4_IT033	rhamnogalacturonan I	high_salt	3
+Dawn_4_IT034	locust bean gum	high_salt	3
+Dawn_4_IT035	chitin from shrimp shells	high_salt	3
+Dawn_4_IT036	starch	high_salt	3
+Dawn_4_IT037	mannan	high_salt	4
+Dawn_4_IT038	sodium carboxymethyl cellulose	high_salt	4
+Dawn_4_IT039	xylan partially acetylated	high_salt	4
+Dawn_4_IT040	aliginic acid	high_salt	4
+Dawn_4_IT041	amylopectin from maize	high_salt	4
+Dawn_4_IT042	wheat arabinoxylan	high_salt	4
+Dawn_4_IT043	rhamnogalacturonan	high_salt	4
+Dawn_4_IT044	4-O-methyl-glucuronoxylan	high_salt	4
+Dawn_4_IT045	rhamnogalacturonan I	high_salt	4
+Dawn_4_IT046	locust bean gum	high_salt	4
+Dawn_4_IT047	chitin from shrimp shells	high_salt	4
+Dawn_4_IT048	starch	high_salt	4
+Dawn_4_IT049	mannan	high_salt	5
+Dawn_4_IT050	sodium carboxymethyl cellulose	high_salt	5
+Dawn_4_IT051	xylan partially acetylated	high_salt	5
+Dawn_4_IT052	aliginic acid	high_salt	5
+Dawn_4_IT053	amylopectin from maize	high_salt	5
+Dawn_4_IT054	wheat arabinoxylan	high_salt	5
+Dawn_4_IT055	rhamnogalacturonan	high_salt	5
+Dawn_4_IT056	4-O-methyl-glucuronoxylan	high_salt	5
+Dawn_4_IT057	rhamnogalacturonan I	high_salt	5
+Dawn_4_IT058	locust bean gum	high_salt	5
+Dawn_4_IT059	chitin from shrimp shells	high_salt	5
+Dawn_4_IT060	starch	high_salt	5
+Dawn_4_IT061	mannan	high_salt	6
+Dawn_4_IT062	sodium carboxymethyl cellulose	high_salt	6
+Dawn_4_IT063	xylan partially acetylated	high_salt	6
+Dawn_4_IT064	aliginic acid	high_salt	6
+Dawn_4_IT065	amylopectin from maize	high_salt	6
+Dawn_4_IT066	wheat arabinoxylan	high_salt	6
+Dawn_4_IT067	rhamnogalacturonan	high_salt	6
+Dawn_4_IT068	4-O-methyl-glucuronoxylan	high_salt	6
+Dawn_4_IT069	rhamnogalacturonan I	high_salt	6
+Dawn_4_IT070	locust bean gum	high_salt	6
+Dawn_4_IT071	chitin from shrimp shells	high_salt	6
+Dawn_4_IT072	starch	high_salt	6
+Dawn_4_IT073	mannan	high_salt	7
+Dawn_4_IT074	sodium carboxymethyl cellulose	high_salt	7
+Dawn_4_IT076	aliginic acid	high_salt	7
+Dawn_4_IT077	amylopectin from maize	high_salt	7
+Dawn_4_IT078	wheat arabinoxylan	high_salt	7
+Dawn_4_IT079	rhamnogalacturonan	high_salt	7
+Dawn_4_IT080	4-O-methyl-glucuronoxylan	high_salt	7
+Dawn_4_IT081	rhamnogalacturonan I	high_salt	7
+Dawn_4_IT082	locust bean gum	high_salt	7
+Dawn_4_IT083	chitin from shrimp shells	high_salt	7
+Dawn_4_IT084	starch	high_salt	7
+Dawn_4_IT085	mannan	high_salt	8
+Dawn_4_IT086	sodium carboxymethyl cellulose	high_salt	8
+Dawn_4_IT087	xylan partially acetylated	high_salt	7
+Dawn_4_IT089	amylopectin from maize	high_salt	8
+Dawn_4_IT090	wheat arabinoxylan	high_salt	8
+Dawn_4_IT091	rhamnogalacturonan	high_salt	8
+Dawn_4_IT092	4-O-methyl-glucuronoxylan	high_salt	8
+Dawn_4_IT093	rhamnogalacturonan I	high_salt	8
+Dawn_4_IT094	locust bean gum	high_salt	8
+Dawn_4_IT095	chitin from shrimp shells	high_salt	8
+Dawn_4_IT096	starch	high_salt	8
+Dawn_5_IT001	no_compound	reg_salt	1
+Dawn_5_IT002	no_compound	reg_salt	2
+Dawn_5_IT003	no_compound	reg_salt	3
+Dawn_5_IT004	no_compound	reg_salt	4
+Dawn_5_IT005	no_compound	reg_salt	5
+Dawn_5_IT006	no_compound	reg_salt	6
+Dawn_5_IT007	no_compound	reg_salt	7
+Dawn_5_IT008	no_compound	reg_salt	8
+Dawn_5_IT009	no_compound	high_salt	1
+Dawn_5_IT010	no_compound	high_salt	2
+Dawn_5_IT011	no_compound	high_salt	3
+Dawn_5_IT012	no_compound	high_salt	4
+Dawn_5_IT013	no_compound	high_salt	5
+Dawn_5_IT014	no_compound	high_salt	6
+Dawn_5_IT015	no_compound	high_salt	7
+Dawn_5_IT016	no_compound	high_salt	8
+Dawn_5_IT017	T0_soil_tea	none	1
+Dawn_5_IT018	T0_soil_tea	none	2
+Dawn_5_IT019	T0_soil_tea	none	3
+Dawn_5_IT020	T0_soil_tea	none	4
+Dawn_5_IT021	T0_soil_tea	none	5
+Dawn_5_IT022	T0_soil_tea	none	6
+Dawn_5_IT023	T0_soil_tea	none	7
+Dawn_5_IT024	T0_soil_tea	none	8

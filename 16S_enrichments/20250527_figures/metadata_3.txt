@@ -1,0 +1,659 @@
+SampleID	treatment	compound	time	rep
+926R_inline17_IT043	Shaking	Arabinoxylan	T19 defrosted	rep1
+926R_inline17_IT044	Shaking	Arabinoxylan	T19 defrosted	rep2
+926R_inline17_IT045	Shaking	Arabinoxylan	T19 defrosted	rep3
+926R_inline17_IT046	Shaking	Arabinoxylan	T19 defrosted	rep4
+926R_inline17_IT047	Shaking	Arabinoxylan	T19 defrosted	rep5
+926R_inline17_IT048	Shaking	Arabinoxylan	T19 defrosted	rep6
+926R_inline13_IT013	Shaking	Arabinoxylan	T13	rep1
+926R_inline13_IT014	Shaking	Arabinoxylan	T13	rep2
+926R_inline13_IT015	Shaking	Arabinoxylan	T13	rep3
+926R_inline13_IT016	Shaking	Arabinoxylan	T13	rep4
+926R_inline13_IT017	Shaking	Arabinoxylan	T13	rep5
+926R_inline13_IT018	Shaking	Arabinoxylan	T13	rep6
+926R_inline13_IT019	Shaking	Arabinoxylan	T13	rep7
+926R_inline13_IT020	Shaking	Arabinoxylan	T13	rep8
+926R_inline13_IT021	Shaking	Arabinoxylan	T13	rep9
+926R_inline13_IT022	Shaking	Arabinoxylan	T13	rep10
+926R_inline13_IT023	Shaking	Arabinoxylan	T13	rep11
+926R_inline13_IT024	Shaking	Arabinoxylan	T13	rep12
+926R_inline15_IT013	Shaking	Arabinoxylan	T19	rep1
+926R_inline15_IT014	Shaking	Arabinoxylan	T19	rep2
+926R_inline15_IT015	Shaking	Arabinoxylan	T19	rep3
+926R_inline15_IT016	Shaking	Arabinoxylan	T19	rep4
+926R_inline15_IT017	Shaking	Arabinoxylan	T19	rep5
+926R_inline15_IT018	Shaking	Arabinoxylan	T19	rep6
+926R_inline15_IT019	Shaking	Arabinoxylan	T19	rep7
+926R_inline15_IT020	Shaking	Arabinoxylan	T19	rep8
+926R_inline15_IT021	Shaking	Arabinoxylan	T19	rep9
+926R_inline15_IT022	Shaking	Arabinoxylan	T19	rep10
+926R_inline15_IT023	Shaking	Arabinoxylan	T19	rep11
+926R_inline15_IT024	Shaking	Arabinoxylan	T19	rep12
+926R_inline17_IT037	Shaking	Arabinoxylan	T25	rep1
+926R_inline17_IT038	Shaking	Arabinoxylan	T25	rep2
+926R_inline17_IT039	Shaking	Arabinoxylan	T25	rep3
+926R_inline17_IT040	Shaking	Arabinoxylan	T25	rep4
+926R_inline17_IT041	Shaking	Arabinoxylan	T25	rep5
+926R_inline17_IT042	Shaking	Arabinoxylan	T25	rep6
+926R_inline11_IT013	Shaking	Arabinoxylan	T7	rep1
+926R_inline11_IT014	Shaking	Arabinoxylan	T7	rep2
+926R_inline11_IT015	Shaking	Arabinoxylan	T7	rep3
+926R_inline11_IT016	Shaking	Arabinoxylan	T7	rep4
+926R_inline11_IT017	Shaking	Arabinoxylan	T7	rep5
+926R_inline11_IT018	Shaking	Arabinoxylan	T7	rep6
+926R_inline11_IT019	Shaking	Arabinoxylan	T7	rep7
+926R_inline11_IT020	Shaking	Arabinoxylan	T7	rep8
+926R_inline11_IT021	Shaking	Arabinoxylan	T7	rep9
+926R_inline11_IT022	Shaking	Arabinoxylan	T7	rep10
+926R_inline11_IT023	Shaking	Arabinoxylan	T7	rep11
+926R_inline11_IT024	Shaking	Arabinoxylan	T7	rep12
+926R_inline13_IT061	Shaking	Cellobiose	T13	rep1
+926R_inline13_IT062	Shaking	Cellobiose	T13	rep2
+926R_inline13_IT063	Shaking	Cellobiose	T13	rep3
+926R_inline13_IT064	Shaking	Cellobiose	T13	rep4
+926R_inline13_IT065	Shaking	Cellobiose	T13	rep5
+926R_inline13_IT066	Shaking	Cellobiose	T13	rep6
+926R_inline13_IT067	Shaking	Cellobiose	T13	rep7
+926R_inline13_IT068	Shaking	Cellobiose	T13	rep8
+926R_inline13_IT069	Shaking	Cellobiose	T13	rep9
+926R_inline13_IT070	Shaking	Cellobiose	T13	rep10
+926R_inline13_IT071	Shaking	Cellobiose	T13	rep11
+926R_inline13_IT072	Shaking	Cellobiose	T13	rep12
+926R_inline15_IT061	Shaking	Cellobiose	T19	rep1
+926R_inline15_IT062	Shaking	Cellobiose	T19	rep2
+926R_inline15_IT063	Shaking	Cellobiose	T19	rep3
+926R_inline15_IT064	Shaking	Cellobiose	T19	rep4
+926R_inline15_IT065	Shaking	Cellobiose	T19	rep5
+926R_inline15_IT066	Shaking	Cellobiose	T19	rep6
+926R_inline15_IT067	Shaking	Cellobiose	T19	rep7
+926R_inline15_IT068	Shaking	Cellobiose	T19	rep8
+926R_inline15_IT069	Shaking	Cellobiose	T19	rep9
+926R_inline15_IT070	Shaking	Cellobiose	T19	rep10
+926R_inline15_IT071	Shaking	Cellobiose	T19	rep11
+926R_inline15_IT072	Shaking	Cellobiose	T19	rep12
+926R_inline11_IT061	Shaking	Cellobiose	T7	rep1
+926R_inline11_IT062	Shaking	Cellobiose	T7	rep2
+926R_inline11_IT063	Shaking	Cellobiose	T7	rep3
+926R_inline11_IT064	Shaking	Cellobiose	T7	rep4
+926R_inline11_IT065	Shaking	Cellobiose	T7	rep5
+926R_inline11_IT066	Shaking	Cellobiose	T7	rep6
+926R_inline11_IT067	Shaking	Cellobiose	T7	rep7
+926R_inline11_IT068	Shaking	Cellobiose	T7	rep8
+926R_inline11_IT069	Shaking	Cellobiose	T7	rep9
+926R_inline11_IT070	Shaking	Cellobiose	T7	rep10
+926R_inline11_IT071	Shaking	Cellobiose	T7	rep11
+926R_inline11_IT072	Shaking	Cellobiose	T7	rep12
+926R_inline13_IT073	Shaking	Cellopentose	T13	rep1
+926R_inline13_IT074	Shaking	Cellopentose	T13	rep2
+926R_inline13_IT075	Shaking	Cellopentose	T13	rep3
+926R_inline13_IT076	Shaking	Cellopentose	T13	rep4
+926R_inline13_IT077	Shaking	Cellopentose	T13	rep5
+926R_inline13_IT078	Shaking	Cellopentose	T13	rep6
+926R_inline13_IT079	Shaking	Cellopentose	T13	rep7
+926R_inline13_IT080	Shaking	Cellopentose	T13	rep8
+926R_inline13_IT081	Shaking	Cellopentose	T13	rep9
+926R_inline13_IT082	Shaking	Cellopentose	T13	rep10
+926R_inline13_IT083	Shaking	Cellopentose	T13	rep11
+926R_inline13_IT084	Shaking	Cellopentose	T13	rep12
+926R_inline15_IT073	Shaking	Cellopentose	T19	rep1
+926R_inline15_IT074	Shaking	Cellopentose	T19	rep2
+926R_inline15_IT075	Shaking	Cellopentose	T19	rep3
+926R_inline15_IT076	Shaking	Cellopentose	T19	rep4
+926R_inline15_IT077	Shaking	Cellopentose	T19	rep5
+926R_inline15_IT078	Shaking	Cellopentose	T19	rep6
+926R_inline15_IT079	Shaking	Cellopentose	T19	rep7
+926R_inline15_IT080	Shaking	Cellopentose	T19	rep8
+926R_inline15_IT081	Shaking	Cellopentose	T19	rep9
+926R_inline15_IT082	Shaking	Cellopentose	T19	rep10
+926R_inline15_IT083	Shaking	Cellopentose	T19	rep11
+926R_inline15_IT084	Shaking	Cellopentose	T19	rep12
+926R_inline11_IT073	Shaking	Cellopentose	T7	rep1
+926R_inline11_IT074	Shaking	Cellopentose	T7	rep2
+926R_inline11_IT075	Shaking	Cellopentose	T7	rep3
+926R_inline11_IT076	Shaking	Cellopentose	T7	rep4
+926R_inline11_IT077	Shaking	Cellopentose	T7	rep5
+926R_inline11_IT078	Shaking	Cellopentose	T7	rep6
+926R_inline11_IT079	Shaking	Cellopentose	T7	rep7
+926R_inline11_IT080	Shaking	Cellopentose	T7	rep8
+926R_inline11_IT081	Shaking	Cellopentose	T7	rep9
+926R_inline11_IT082	Shaking	Cellopentose	T7	rep10
+926R_inline11_IT083	Shaking	Cellopentose	T7	rep11
+926R_inline11_IT084	Shaking	Cellopentose	T7	rep12
+926R_inline17_IT055	Shaking	Glucoranoxylan	T19 defrosted	rep1
+926R_inline17_IT056	Shaking	Glucoranoxylan	T19 defrosted	rep2
+926R_inline17_IT057	Shaking	Glucoranoxylan	T19 defrosted	rep3
+926R_inline17_IT058	Shaking	Glucoranoxylan	T19 defrosted	rep4
+926R_inline17_IT059	Shaking	Glucoranoxylan	T19 defrosted	rep5
+926R_inline17_IT060	Shaking	Glucoranoxylan	T19 defrosted	rep6
+926R_inline13_IT025	Shaking	Glucoranoxylan	T13	rep1
+926R_inline13_IT026	Shaking	Glucoranoxylan	T13	rep2
+926R_inline13_IT027	Shaking	Glucoranoxylan	T13	rep3
+926R_inline13_IT028	Shaking	Glucoranoxylan	T13	rep4
+926R_inline13_IT029	Shaking	Glucoranoxylan	T13	rep5
+926R_inline13_IT030	Shaking	Glucoranoxylan	T13	rep6
+926R_inline13_IT031	Shaking	Glucoranoxylan	T13	rep7
+926R_inline13_IT032	Shaking	Glucoranoxylan	T13	rep8
+926R_inline13_IT033	Shaking	Glucoranoxylan	T13	rep9
+926R_inline13_IT034	Shaking	Glucoranoxylan	T13	rep10
+926R_inline13_IT035	Shaking	Glucoranoxylan	T13	rep11
+926R_inline13_IT036	Shaking	Glucoranoxylan	T13	rep12
+926R_inline15_IT025	Shaking	Glucoranoxylan	T19	rep1
+926R_inline15_IT026	Shaking	Glucoranoxylan	T19	rep2
+926R_inline15_IT027	Shaking	Glucoranoxylan	T19	rep3
+926R_inline15_IT028	Shaking	Glucoranoxylan	T19	rep4
+926R_inline15_IT029	Shaking	Glucoranoxylan	T19	rep5
+926R_inline15_IT030	Shaking	Glucoranoxylan	T19	rep6
+926R_inline15_IT031	Shaking	Glucoranoxylan	T19	rep7
+926R_inline15_IT032	Shaking	Glucoranoxylan	T19	rep8
+926R_inline15_IT033	Shaking	Glucoranoxylan	T19	rep9
+926R_inline15_IT034	Shaking	Glucoranoxylan	T19	rep10
+926R_inline15_IT035	Shaking	Glucoranoxylan	T19	rep11
+926R_inline15_IT036	Shaking	Glucoranoxylan	T19	rep12
+926R_inline17_IT049	Shaking	Glucoranoxylan	T25	rep1
+926R_inline17_IT050	Shaking	Glucoranoxylan	T25	rep2
+926R_inline17_IT051	Shaking	Glucoranoxylan	T25	rep3
+926R_inline17_IT052	Shaking	Glucoranoxylan	T25	rep4
+926R_inline17_IT053	Shaking	Glucoranoxylan	T25	rep5
+926R_inline17_IT054	Shaking	Glucoranoxylan	T25	rep6
+926R_inline11_IT025	Shaking	Glucoranoxylan	T7	rep1
+926R_inline11_IT026	Shaking	Glucoranoxylan	T7	rep2
+926R_inline11_IT027	Shaking	Glucoranoxylan	T7	rep3
+926R_inline11_IT028	Shaking	Glucoranoxylan	T7	rep4
+926R_inline11_IT029	Shaking	Glucoranoxylan	T7	rep5
+926R_inline11_IT030	Shaking	Glucoranoxylan	T7	rep6
+926R_inline11_IT031	Shaking	Glucoranoxylan	T7	rep7
+926R_inline11_IT032	Shaking	Glucoranoxylan	T7	rep8
+926R_inline11_IT033	Shaking	Glucoranoxylan	T7	rep9
+926R_inline11_IT034	Shaking	Glucoranoxylan	T7	rep10
+926R_inline11_IT035	Shaking	Glucoranoxylan	T7	rep11
+926R_inline11_IT036	Shaking	Glucoranoxylan	T7	rep12
+926R_inline17_IT079	Shaking	Locust bean gum	T19 defrosted	rep1
+926R_inline17_IT080	Shaking	Locust bean gum	T19 defrosted	rep2
+926R_inline17_IT081	Shaking	Locust bean gum	T19 defrosted	rep3
+926R_inline17_IT082	Shaking	Locust bean gum	T19 defrosted	rep4
+926R_inline17_IT083	Shaking	Locust bean gum	T19 defrosted	rep5
+926R_inline13_IT049	Shaking	Locust bean gum	T13	rep1
+926R_inline13_IT050	Shaking	Locust bean gum	T13	rep2
+926R_inline13_IT051	Shaking	Locust bean gum	T13	rep3
+926R_inline13_IT052	Shaking	Locust bean gum	T13	rep4
+926R_inline13_IT053	Shaking	Locust bean gum	T13	rep5
+926R_inline13_IT054	Shaking	Locust bean gum	T13	rep6
+926R_inline13_IT055	Shaking	Locust bean gum	T13	rep7
+926R_inline13_IT056	Shaking	Locust bean gum	T13	rep8
+926R_inline13_IT057	Shaking	Locust bean gum	T13	rep9
+926R_inline13_IT058	Shaking	Locust bean gum	T13	rep10
+926R_inline13_IT059	Shaking	Locust bean gum	T13	rep11
+926R_inline13_IT060	Shaking	Locust bean gum	T13	rep12
+926R_inline15_IT049	Shaking	Locust bean gum	T19	rep1
+926R_inline15_IT050	Shaking	Locust bean gum	T19	rep2
+926R_inline15_IT051	Shaking	Locust bean gum	T19	rep3
+926R_inline15_IT052	Shaking	Locust bean gum	T19	rep4
+926R_inline15_IT053	Shaking	Locust bean gum	T19	rep5
+926R_inline15_IT054	Shaking	Locust bean gum	T19	rep6
+926R_inline15_IT055	Shaking	Locust bean gum	T19	rep7
+926R_inline15_IT056	Shaking	Locust bean gum	T19	rep8
+926R_inline15_IT057	Shaking	Locust bean gum	T19	rep9
+926R_inline15_IT058	Shaking	Locust bean gum	T19	rep10
+926R_inline15_IT059	Shaking	Locust bean gum	T19	rep11
+926R_inline15_IT060	Shaking	Locust bean gum	T19	rep12
+926R_inline17_IT073	Shaking	Locust bean gum	T25	rep1
+926R_inline17_IT074	Shaking	Locust bean gum	T25	rep2
+926R_inline17_IT075	Shaking	Locust bean gum	T25	rep3
+926R_inline17_IT076	Shaking	Locust bean gum	T25	rep4
+926R_inline17_IT077	Shaking	Locust bean gum	T25	rep5
+926R_inline17_IT078	Shaking	Locust bean gum	T25	rep6
+926R_inline11_IT049	Shaking	Locust bean gum	T7	rep1
+926R_inline11_IT050	Shaking	Locust bean gum	T7	rep2
+926R_inline11_IT051	Shaking	Locust bean gum	T7	rep3
+926R_inline11_IT052	Shaking	Locust bean gum	T7	rep4
+926R_inline11_IT053	Shaking	Locust bean gum	T7	rep5
+926R_inline11_IT054	Shaking	Locust bean gum	T7	rep6
+926R_inline11_IT055	Shaking	Locust bean gum	T7	rep7
+926R_inline11_IT056	Shaking	Locust bean gum	T7	rep8
+926R_inline11_IT057	Shaking	Locust bean gum	T7	rep9
+926R_inline11_IT058	Shaking	Locust bean gum	T7	rep10
+926R_inline11_IT059	Shaking	Locust bean gum	T7	rep11
+926R_inline11_IT060	Shaking	Locust bean gum	T7	rep12
+926R_inline17_IT067	Shaking	Mannan	T19 defrosted	rep1
+926R_inline17_IT068	Shaking	Mannan	T19 defrosted	rep2
+926R_inline17_IT069	Shaking	Mannan	T19 defrosted	rep3
+926R_inline17_IT070	Shaking	Mannan	T19 defrosted	rep4
+926R_inline17_IT071	Shaking	Mannan	T19 defrosted	rep5
+926R_inline13_IT037	Shaking	Mannan	T13	rep1
+926R_inline13_IT038	Shaking	Mannan	T13	rep2
+926R_inline13_IT039	Shaking	Mannan	T13	rep3
+926R_inline13_IT040	Shaking	Mannan	T13	rep4
+926R_inline13_IT041	Shaking	Mannan	T13	rep5
+926R_inline13_IT042	Shaking	Mannan	T13	rep6
+926R_inline13_IT043	Shaking	Mannan	T13	rep7
+926R_inline13_IT044	Shaking	Mannan	T13	rep8
+926R_inline13_IT045	Shaking	Mannan	T13	rep9
+926R_inline13_IT046	Shaking	Mannan	T13	rep10
+926R_inline13_IT047	Shaking	Mannan	T13	rep11
+926R_inline13_IT048	Shaking	Mannan	T13	rep12
+926R_inline15_IT037	Shaking	Mannan	T19	rep1
+926R_inline15_IT038	Shaking	Mannan	T19	rep2
+926R_inline15_IT039	Shaking	Mannan	T19	rep3
+926R_inline15_IT040	Shaking	Mannan	T19	rep4
+926R_inline15_IT041	Shaking	Mannan	T19	rep5
+926R_inline15_IT042	Shaking	Mannan	T19	rep6
+926R_inline15_IT043	Shaking	Mannan	T19	rep7
+926R_inline15_IT044	Shaking	Mannan	T19	rep8
+926R_inline15_IT045	Shaking	Mannan	T19	rep9
+926R_inline15_IT046	Shaking	Mannan	T19	rep10
+926R_inline15_IT047	Shaking	Mannan	T19	rep11
+926R_inline15_IT048	Shaking	Mannan	T19	rep12
+926R_inline17_IT061	Shaking	Mannan	T25	rep1
+926R_inline17_IT062	Shaking	Mannan	T25	rep2
+926R_inline17_IT063	Shaking	Mannan	T25	rep3
+926R_inline17_IT064	Shaking	Mannan	T25	rep4
+926R_inline17_IT065	Shaking	Mannan	T25	rep5
+926R_inline17_IT066	Shaking	Mannan	T25	rep6
+926R_inline11_IT037	Shaking	Mannan	T7	rep1
+926R_inline11_IT038	Shaking	Mannan	T7	rep2
+926R_inline11_IT039	Shaking	Mannan	T7	rep3
+926R_inline11_IT040	Shaking	Mannan	T7	rep4
+926R_inline11_IT041	Shaking	Mannan	T7	rep5
+926R_inline11_IT042	Shaking	Mannan	T7	rep6
+926R_inline11_IT043	Shaking	Mannan	T7	rep7
+926R_inline11_IT044	Shaking	Mannan	T7	rep8
+926R_inline11_IT045	Shaking	Mannan	T7	rep9
+926R_inline11_IT046	Shaking	Mannan	T7	rep10
+926R_inline11_IT047	Shaking	Mannan	T7	rep11
+926R_inline11_IT048	Shaking	Mannan	T7	rep12
+926R_inline13_IT085	Shaking	Combination	T13	rep1
+926R_inline13_IT086	Shaking	Combination	T13	rep2
+926R_inline13_IT087	Shaking	Combination	T13	rep3
+926R_inline13_IT088	Shaking	Combination	T13	rep4
+926R_inline13_IT089	Shaking	Combination	T13	rep5
+926R_inline13_IT090	Shaking	Combination	T13	rep6
+926R_inline13_IT091	Shaking	Combination	T13	rep7
+926R_inline13_IT092	Shaking	Combination	T13	rep8
+926R_inline13_IT093	Shaking	Combination	T13	rep9
+926R_inline13_IT094	Shaking	Combination	T13	rep10
+926R_inline13_IT095	Shaking	Combination	T13	rep11
+926R_inline13_IT096	Shaking	Combination	T13	rep12
+926R_inline15_IT085	Shaking	Combination	T19	rep1
+926R_inline15_IT086	Shaking	Combination	T19	rep2
+926R_inline15_IT087	Shaking	Combination	T19	rep3
+926R_inline15_IT088	Shaking	Combination	T19	rep4
+926R_inline15_IT089	Shaking	Combination	T19	rep5
+926R_inline15_IT090	Shaking	Combination	T19	rep6
+926R_inline15_IT091	Shaking	Combination	T19	rep7
+926R_inline15_IT092	Shaking	Combination	T19	rep8
+926R_inline15_IT093	Shaking	Combination	T19	rep9
+926R_inline15_IT094	Shaking	Combination	T19	rep10
+926R_inline15_IT095	Shaking	Combination	T19	rep11
+926R_inline15_IT096	Shaking	Combination	T19	rep12
+926R_inline11_IT085	Shaking	Combination	T7	rep1
+926R_inline11_IT086	Shaking	Combination	T7	rep2
+926R_inline11_IT087	Shaking	Combination	T7	rep3
+926R_inline11_IT088	Shaking	Combination	T7	rep4
+926R_inline11_IT089	Shaking	Combination	T7	rep5
+926R_inline11_IT090	Shaking	Combination	T7	rep6
+926R_inline11_IT091	Shaking	Combination	T7	rep7
+926R_inline11_IT092	Shaking	Combination	T7	rep8
+926R_inline11_IT093	Shaking	Combination	T7	rep9
+926R_inline11_IT094	Shaking	Combination	T7	rep10
+926R_inline11_IT095	Shaking	Combination	T7	rep11
+926R_inline11_IT096	Shaking	Combination	T7	rep12
+926R_inline17_IT031	Shaking	No compound control	T19 defrosted	rep1
+926R_inline17_IT032	Shaking	No compound control	T19 defrosted	rep2
+926R_inline17_IT033	Shaking	No compound control	T19 defrosted	rep3
+926R_inline17_IT034	Shaking	No compound control	T19 defrosted	rep4
+926R_inline17_IT035	Shaking	No compound control	T19 defrosted	rep5
+926R_inline17_IT036	Shaking	No compound control	T19 defrosted	rep6
+926R_inline13_IT001	Shaking	No compound control	T13	rep1
+926R_inline13_IT002	Shaking	No compound control	T13	rep2
+926R_inline13_IT003	Shaking	No compound control	T13	rep3
+926R_inline13_IT004	Shaking	No compound control	T13	rep4
+926R_inline13_IT005	Shaking	No compound control	T13	rep5
+926R_inline13_IT006	Shaking	No compound control	T13	rep6
+926R_inline13_IT007	Shaking	No compound control	T13	rep7
+926R_inline13_IT008	Shaking	No compound control	T13	rep8
+926R_inline13_IT009	Shaking	No compound control	T13	rep9
+926R_inline13_IT010	Shaking	No compound control	T13	rep10
+926R_inline13_IT011	Shaking	No compound control	T13	rep11
+926R_inline13_IT012	Shaking	No compound control	T13	rep12
+926R_inline15_IT001	Shaking	No compound control	T19	rep1
+926R_inline15_IT002	Shaking	No compound control	T19	rep2
+926R_inline15_IT003	Shaking	No compound control	T19	rep3
+926R_inline15_IT004	Shaking	No compound control	T19	rep4
+926R_inline15_IT005	Shaking	No compound control	T19	rep5
+926R_inline15_IT006	Shaking	No compound control	T19	rep6
+926R_inline15_IT007	Shaking	No compound control	T19	rep7
+926R_inline15_IT008	Shaking	No compound control	T19	rep8
+926R_inline15_IT009	Shaking	No compound control	T19	rep9
+926R_inline15_IT010	Shaking	No compound control	T19	rep10
+926R_inline15_IT011	Shaking	No compound control	T19	rep11
+926R_inline15_IT012	Shaking	No compound control	T19	rep12
+926R_inline17_IT025	Shaking	No compound control	T25	rep1
+926R_inline17_IT026	Shaking	No compound control	T25	rep2
+926R_inline17_IT027	Shaking	No compound control	T25	rep3
+926R_inline17_IT028	Shaking	No compound control	T25	rep4
+926R_inline17_IT029	Shaking	No compound control	T25	rep5
+926R_inline17_IT030	Shaking	No compound control	T25	rep6
+926R_inline11_IT001	Shaking	No compound control	T7	rep1
+926R_inline11_IT002	Shaking	No compound control	T7	rep2
+926R_inline11_IT003	Shaking	No compound control	T7	rep3
+926R_inline11_IT004	Shaking	No compound control	T7	rep4
+926R_inline11_IT005	Shaking	No compound control	T7	rep5
+926R_inline11_IT006	Shaking	No compound control	T7	rep6
+926R_inline11_IT007	Shaking	No compound control	T7	rep7
+926R_inline11_IT008	Shaking	No compound control	T7	rep8
+926R_inline11_IT009	Shaking	No compound control	T7	rep9
+926R_inline11_IT010	Shaking	No compound control	T7	rep10
+926R_inline11_IT011	Shaking	No compound control	T7	rep11
+926R_inline11_IT012	Shaking	No compound control	T7	rep12
+926R_inline14_IT013	Static	Arabinoxylan	T13	rep1
+926R_inline14_IT014	Static	Arabinoxylan	T13	rep2
+926R_inline14_IT015	Static	Arabinoxylan	T13	rep3
+926R_inline14_IT016	Static	Arabinoxylan	T13	rep4
+926R_inline14_IT017	Static	Arabinoxylan	T13	rep5
+926R_inline14_IT018	Static	Arabinoxylan	T13	rep6
+926R_inline14_IT019	Static	Arabinoxylan	T13	rep7
+926R_inline14_IT020	Static	Arabinoxylan	T13	rep8
+926R_inline14_IT021	Static	Arabinoxylan	T13	rep9
+926R_inline14_IT022	Static	Arabinoxylan	T13	rep10
+926R_inline14_IT023	Static	Arabinoxylan	T13	rep11
+926R_inline14_IT024	Static	Arabinoxylan	T13	rep12
+926R_inline16_IT013	Static	Arabinoxylan	T19	rep1
+926R_inline16_IT014	Static	Arabinoxylan	T19	rep2
+926R_inline16_IT015	Static	Arabinoxylan	T19	rep3
+926R_inline16_IT016	Static	Arabinoxylan	T19	rep4
+926R_inline16_IT017	Static	Arabinoxylan	T19	rep5
+926R_inline16_IT018	Static	Arabinoxylan	T19	rep6
+926R_inline16_IT019	Static	Arabinoxylan	T19	rep7
+926R_inline16_IT020	Static	Arabinoxylan	T19	rep8
+926R_inline16_IT021	Static	Arabinoxylan	T19	rep9
+926R_inline16_IT022	Static	Arabinoxylan	T19	rep10
+926R_inline16_IT023	Static	Arabinoxylan	T19	rep11
+926R_inline16_IT024	Static	Arabinoxylan	T19	rep12
+926R_inline12_IT013	Static	Arabinoxylan	T7	rep1
+926R_inline12_IT014	Static	Arabinoxylan	T7	rep2
+926R_inline12_IT015	Static	Arabinoxylan	T7	rep3
+926R_inline12_IT016	Static	Arabinoxylan	T7	rep4
+926R_inline12_IT017	Static	Arabinoxylan	T7	rep5
+926R_inline12_IT018	Static	Arabinoxylan	T7	rep6
+926R_inline12_IT019	Static	Arabinoxylan	T7	rep7
+926R_inline12_IT020	Static	Arabinoxylan	T7	rep8
+926R_inline12_IT021	Static	Arabinoxylan	T7	rep9
+926R_inline12_IT022	Static	Arabinoxylan	T7	rep10
+926R_inline12_IT023	Static	Arabinoxylan	T7	rep11
+926R_inline12_IT024	Static	Arabinoxylan	T7	rep12
+926R_inline14_IT061	Static	Cellobiose	T13	rep1
+926R_inline14_IT062	Static	Cellobiose	T13	rep2
+926R_inline14_IT063	Static	Cellobiose	T13	rep3
+926R_inline14_IT064	Static	Cellobiose	T13	rep4
+926R_inline14_IT065	Static	Cellobiose	T13	rep5
+926R_inline14_IT066	Static	Cellobiose	T13	rep6
+926R_inline14_IT067	Static	Cellobiose	T13	rep7
+926R_inline14_IT068	Static	Cellobiose	T13	rep8
+926R_inline14_IT069	Static	Cellobiose	T13	rep9
+926R_inline14_IT070	Static	Cellobiose	T13	rep10
+926R_inline14_IT071	Static	Cellobiose	T13	rep11
+926R_inline14_IT072	Static	Cellobiose	T13	rep12
+926R_inline16_IT061	Static	Cellobiose	T19	rep1
+926R_inline16_IT062	Static	Cellobiose	T19	rep2
+926R_inline16_IT063	Static	Cellobiose	T19	rep3
+926R_inline16_IT064	Static	Cellobiose	T19	rep4
+926R_inline16_IT065	Static	Cellobiose	T19	rep5
+926R_inline16_IT066	Static	Cellobiose	T19	rep6
+926R_inline16_IT067	Static	Cellobiose	T19	rep7
+926R_inline16_IT068	Static	Cellobiose	T19	rep8
+926R_inline16_IT069	Static	Cellobiose	T19	rep9
+926R_inline16_IT070	Static	Cellobiose	T19	rep10
+926R_inline16_IT071	Static	Cellobiose	T19	rep11
+926R_inline16_IT072	Static	Cellobiose	T19	rep12
+926R_inline12_IT061	Static	Cellobiose	T7	rep1
+926R_inline12_IT062	Static	Cellobiose	T7	rep2
+926R_inline12_IT063	Static	Cellobiose	T7	rep3
+926R_inline12_IT064	Static	Cellobiose	T7	rep4
+926R_inline12_IT065	Static	Cellobiose	T7	rep5
+926R_inline12_IT066	Static	Cellobiose	T7	rep6
+926R_inline12_IT067	Static	Cellobiose	T7	rep7
+926R_inline12_IT068	Static	Cellobiose	T7	rep8
+926R_inline12_IT069	Static	Cellobiose	T7	rep9
+926R_inline12_IT070	Static	Cellobiose	T7	rep10
+926R_inline12_IT071	Static	Cellobiose	T7	rep11
+926R_inline12_IT072	Static	Cellobiose	T7	rep12
+926R_inline14_IT073	Static	Cellopentose	T13	rep1
+926R_inline14_IT074	Static	Cellopentose	T13	rep2
+926R_inline14_IT075	Static	Cellopentose	T13	rep3
+926R_inline14_IT076	Static	Cellopentose	T13	rep4
+926R_inline14_IT077	Static	Cellopentose	T13	rep5
+926R_inline14_IT078	Static	Cellopentose	T13	rep6
+926R_inline14_IT079	Static	Cellopentose	T13	rep7
+926R_inline14_IT080	Static	Cellopentose	T13	rep8
+926R_inline14_IT081	Static	Cellopentose	T13	rep9
+926R_inline14_IT082	Static	Cellopentose	T13	rep10
+926R_inline14_IT083	Static	Cellopentose	T13	rep11
+926R_inline14_IT084	Static	Cellopentose	T13	rep12
+926R_inline16_IT073	Static	Cellopentose	T19	rep1
+926R_inline16_IT074	Static	Cellopentose	T19	rep2
+926R_inline16_IT075	Static	Cellopentose	T19	rep3
+926R_inline16_IT076	Static	Cellopentose	T19	rep4
+926R_inline16_IT077	Static	Cellopentose	T19	rep5
+926R_inline16_IT078	Static	Cellopentose	T19	rep6
+926R_inline16_IT079	Static	Cellopentose	T19	rep7
+926R_inline16_IT080	Static	Cellopentose	T19	rep8
+926R_inline16_IT081	Static	Cellopentose	T19	rep9
+926R_inline16_IT082	Static	Cellopentose	T19	rep10
+926R_inline16_IT083	Static	Cellopentose	T19	rep11
+926R_inline16_IT084	Static	Cellopentose	T19	rep12
+926R_inline12_IT073	Static	Cellopentose	T7	rep1
+926R_inline12_IT074	Static	Cellopentose	T7	rep2
+926R_inline12_IT075	Static	Cellopentose	T7	rep3
+926R_inline12_IT076	Static	Cellopentose	T7	rep4
+926R_inline12_IT077	Static	Cellopentose	T7	rep5
+926R_inline12_IT078	Static	Cellopentose	T7	rep6
+926R_inline12_IT079	Static	Cellopentose	T7	rep7
+926R_inline12_IT080	Static	Cellopentose	T7	rep8
+926R_inline12_IT081	Static	Cellopentose	T7	rep9
+926R_inline12_IT082	Static	Cellopentose	T7	rep10
+926R_inline12_IT083	Static	Cellopentose	T7	rep11
+926R_inline12_IT084	Static	Cellopentose	T7	rep12
+926R_inline14_IT025	Static	Glucoranoxylan	T13	rep1
+926R_inline14_IT026	Static	Glucoranoxylan	T13	rep2
+926R_inline14_IT027	Static	Glucoranoxylan	T13	rep3
+926R_inline14_IT028	Static	Glucoranoxylan	T13	rep4
+926R_inline14_IT029	Static	Glucoranoxylan	T13	rep5
+926R_inline14_IT030	Static	Glucoranoxylan	T13	rep6
+926R_inline14_IT031	Static	Glucoranoxylan	T13	rep7
+926R_inline14_IT032	Static	Glucoranoxylan	T13	rep8
+926R_inline14_IT033	Static	Glucoranoxylan	T13	rep9
+926R_inline14_IT034	Static	Glucoranoxylan	T13	rep10
+926R_inline14_IT035	Static	Glucoranoxylan	T13	rep11
+926R_inline14_IT036	Static	Glucoranoxylan	T13	rep12
+926R_inline16_IT025	Static	Glucoranoxylan	T19	rep1
+926R_inline16_IT026	Static	Glucoranoxylan	T19	rep2
+926R_inline16_IT027	Static	Glucoranoxylan	T19	rep3
+926R_inline16_IT028	Static	Glucoranoxylan	T19	rep4
+926R_inline16_IT029	Static	Glucoranoxylan	T19	rep5
+926R_inline16_IT030	Static	Glucoranoxylan	T19	rep6
+926R_inline16_IT031	Static	Glucoranoxylan	T19	rep7
+926R_inline16_IT032	Static	Glucoranoxylan	T19	rep8
+926R_inline16_IT033	Static	Glucoranoxylan	T19	rep9
+926R_inline16_IT034	Static	Glucoranoxylan	T19	rep10
+926R_inline16_IT035	Static	Glucoranoxylan	T19	rep11
+926R_inline16_IT036	Static	Glucoranoxylan	T19	rep12
+926R_inline12_IT025	Static	Glucoranoxylan	T7	rep1
+926R_inline12_IT026	Static	Glucoranoxylan	T7	rep2
+926R_inline12_IT027	Static	Glucoranoxylan	T7	rep3
+926R_inline12_IT028	Static	Glucoranoxylan	T7	rep4
+926R_inline12_IT029	Static	Glucoranoxylan	T7	rep5
+926R_inline12_IT030	Static	Glucoranoxylan	T7	rep6
+926R_inline12_IT031	Static	Glucoranoxylan	T7	rep7
+926R_inline12_IT032	Static	Glucoranoxylan	T7	rep8
+926R_inline12_IT033	Static	Glucoranoxylan	T7	rep9
+926R_inline12_IT034	Static	Glucoranoxylan	T7	rep10
+926R_inline12_IT035	Static	Glucoranoxylan	T7	rep11
+926R_inline12_IT036	Static	Glucoranoxylan	T7	rep12
+926R_inline14_IT049	Static	Locust bean gum	T13	rep1
+926R_inline14_IT050	Static	Locust bean gum	T13	rep2
+926R_inline14_IT051	Static	Locust bean gum	T13	rep3
+926R_inline14_IT052	Static	Locust bean gum	T13	rep4
+926R_inline14_IT053	Static	Locust bean gum	T13	rep5
+926R_inline14_IT054	Static	Locust bean gum	T13	rep6
+926R_inline14_IT055	Static	Locust bean gum	T13	rep7
+926R_inline14_IT056	Static	Locust bean gum	T13	rep8
+926R_inline14_IT057	Static	Locust bean gum	T13	rep9
+926R_inline14_IT058	Static	Locust bean gum	T13	rep10
+926R_inline14_IT059	Static	Locust bean gum	T13	rep11
+926R_inline14_IT060	Static	Locust bean gum	T13	rep12
+926R_inline16_IT049	Static	Locust bean gum	T19	rep1
+926R_inline16_IT050	Static	Locust bean gum	T19	rep2
+926R_inline16_IT051	Static	Locust bean gum	T19	rep3
+926R_inline16_IT052	Static	Locust bean gum	T19	rep4
+926R_inline16_IT053	Static	Locust bean gum	T19	rep5
+926R_inline16_IT054	Static	Locust bean gum	T19	rep6
+926R_inline16_IT055	Static	Locust bean gum	T19	rep7
+926R_inline16_IT056	Static	Locust bean gum	T19	rep8
+926R_inline16_IT057	Static	Locust bean gum	T19	rep9
+926R_inline16_IT058	Static	Locust bean gum	T19	rep10
+926R_inline16_IT059	Static	Locust bean gum	T19	rep11
+926R_inline16_IT060	Static	Locust bean gum	T19	rep12
+926R_inline12_IT049	Static	Locust bean gum	T7	rep1
+926R_inline12_IT050	Static	Locust bean gum	T7	rep2
+926R_inline12_IT051	Static	Locust bean gum	T7	rep3
+926R_inline12_IT052	Static	Locust bean gum	T7	rep4
+926R_inline12_IT053	Static	Locust bean gum	T7	rep5
+926R_inline12_IT054	Static	Locust bean gum	T7	rep6
+926R_inline12_IT055	Static	Locust bean gum	T7	rep7
+926R_inline12_IT056	Static	Locust bean gum	T7	rep8
+926R_inline12_IT057	Static	Locust bean gum	T7	rep9
+926R_inline12_IT058	Static	Locust bean gum	T7	rep10
+926R_inline12_IT059	Static	Locust bean gum	T7	rep11
+926R_inline12_IT060	Static	Locust bean gum	T7	rep12
+926R_inline14_IT037	Static	Mannan	T13	rep1
+926R_inline14_IT038	Static	Mannan	T13	rep2
+926R_inline14_IT039	Static	Mannan	T13	rep3
+926R_inline14_IT040	Static	Mannan	T13	rep4
+926R_inline14_IT041	Static	Mannan	T13	rep5
+926R_inline14_IT042	Static	Mannan	T13	rep6
+926R_inline14_IT043	Static	Mannan	T13	rep7
+926R_inline14_IT044	Static	Mannan	T13	rep8
+926R_inline14_IT045	Static	Mannan	T13	rep9
+926R_inline14_IT046	Static	Mannan	T13	rep10
+926R_inline14_IT047	Static	Mannan	T13	rep11
+926R_inline14_IT048	Static	Mannan	T13	rep12
+926R_inline16_IT037	Static	Mannan	T19	rep1
+926R_inline16_IT038	Static	Mannan	T19	rep2
+926R_inline16_IT039	Static	Mannan	T19	rep3
+926R_inline16_IT040	Static	Mannan	T19	rep4
+926R_inline16_IT041	Static	Mannan	T19	rep5
+926R_inline16_IT042	Static	Mannan	T19	rep6
+926R_inline16_IT043	Static	Mannan	T19	rep7
+926R_inline16_IT044	Static	Mannan	T19	rep8
+926R_inline16_IT045	Static	Mannan	T19	rep9
+926R_inline16_IT046	Static	Mannan	T19	rep10
+926R_inline16_IT047	Static	Mannan	T19	rep11
+926R_inline16_IT048	Static	Mannan	T19	rep12
+926R_inline12_IT037	Static	Mannan	T7	rep1
+926R_inline12_IT038	Static	Mannan	T7	rep2
+926R_inline12_IT039	Static	Mannan	T7	rep3
+926R_inline12_IT040	Static	Mannan	T7	rep4
+926R_inline12_IT041	Static	Mannan	T7	rep5
+926R_inline12_IT042	Static	Mannan	T7	rep6
+926R_inline12_IT043	Static	Mannan	T7	rep7
+926R_inline12_IT044	Static	Mannan	T7	rep8
+926R_inline12_IT045	Static	Mannan	T7	rep9
+926R_inline12_IT046	Static	Mannan	T7	rep10
+926R_inline12_IT047	Static	Mannan	T7	rep11
+926R_inline12_IT048	Static	Mannan	T7	rep12
+926R_inline14_IT085	Static	Combination	T13	rep1
+926R_inline14_IT086	Static	Combination	T13	rep2
+926R_inline14_IT087	Static	Combination	T13	rep3
+926R_inline14_IT088	Static	Combination	T13	rep4
+926R_inline14_IT089	Static	Combination	T13	rep5
+926R_inline14_IT090	Static	Combination	T13	rep6
+926R_inline14_IT091	Static	Combination	T13	rep7
+926R_inline14_IT092	Static	Combination	T13	rep8
+926R_inline14_IT093	Static	Combination	T13	rep9
+926R_inline14_IT094	Static	Combination	T13	rep10
+926R_inline14_IT095	Static	Combination	T13	rep11
+926R_inline14_IT096	Static	Combination	T13	rep12
+926R_inline16_IT085	Static	Combination	T19	rep1
+926R_inline16_IT086	Static	Combination	T19	rep2
+926R_inline16_IT087	Static	Combination	T19	rep3
+926R_inline16_IT088	Static	Combination	T19	rep4
+926R_inline16_IT089	Static	Combination	T19	rep5
+926R_inline16_IT090	Static	Combination	T19	rep6
+926R_inline16_IT091	Static	Combination	T19	rep7
+926R_inline16_IT092	Static	Combination	T19	rep8
+926R_inline16_IT093	Static	Combination	T19	rep9
+926R_inline16_IT094	Static	Combination	T19	rep10
+926R_inline16_IT095	Static	Combination	T19	rep11
+926R_inline16_IT096	Static	Combination	T19	rep12
+926R_inline12_IT085	Static	Combination	T7	rep1
+926R_inline12_IT086	Static	Combination	T7	rep2
+926R_inline12_IT087	Static	Combination	T7	rep3
+926R_inline12_IT088	Static	Combination	T7	rep4
+926R_inline12_IT089	Static	Combination	T7	rep5
+926R_inline12_IT090	Static	Combination	T7	rep6
+926R_inline12_IT091	Static	Combination	T7	rep7
+926R_inline12_IT092	Static	Combination	T7	rep8
+926R_inline12_IT093	Static	Combination	T7	rep9
+926R_inline12_IT094	Static	Combination	T7	rep10
+926R_inline12_IT095	Static	Combination	T7	rep11
+926R_inline12_IT096	Static	Combination	T7	rep12
+926R_inline14_IT001	Static	No compound control	T13	rep1
+926R_inline14_IT002	Static	No compound control	T13	rep2
+926R_inline14_IT003	Static	No compound control	T13	rep3
+926R_inline14_IT004	Static	No compound control	T13	rep4
+926R_inline14_IT005	Static	No compound control	T13	rep5
+926R_inline14_IT006	Static	No compound control	T13	rep6
+926R_inline14_IT007	Static	No compound control	T13	rep7
+926R_inline14_IT008	Static	No compound control	T13	rep8
+926R_inline14_IT009	Static	No compound control	T13	rep9
+926R_inline14_IT010	Static	No compound control	T13	rep10
+926R_inline14_IT011	Static	No compound control	T13	rep11
+926R_inline14_IT012	Static	No compound control	T13	rep12
+926R_inline16_IT001	Static	No compound control	T19	rep1
+926R_inline16_IT002	Static	No compound control	T19	rep2
+926R_inline16_IT003	Static	No compound control	T19	rep3
+926R_inline16_IT004	Static	No compound control	T19	rep4
+926R_inline16_IT005	Static	No compound control	T19	rep5
+926R_inline16_IT006	Static	No compound control	T19	rep6
+926R_inline16_IT007	Static	No compound control	T19	rep7
+926R_inline16_IT008	Static	No compound control	T19	rep8
+926R_inline16_IT009	Static	No compound control	T19	rep9
+926R_inline16_IT010	Static	No compound control	T19	rep10
+926R_inline16_IT011	Static	No compound control	T19	rep11
+926R_inline16_IT012	Static	No compound control	T19	rep12
+926R_inline12_IT001	Static	No compound control	T7	rep1
+926R_inline12_IT002	Static	No compound control	T7	rep2
+926R_inline12_IT003	Static	No compound control	T7	rep3
+926R_inline12_IT004	Static	No compound control	T7	rep4
+926R_inline12_IT005	Static	No compound control	T7	rep5
+926R_inline12_IT006	Static	No compound control	T7	rep6
+926R_inline12_IT007	Static	No compound control	T7	rep7
+926R_inline12_IT008	Static	No compound control	T7	rep8
+926R_inline12_IT009	Static	No compound control	T7	rep9
+926R_inline12_IT010	Static	No compound control	T7	rep10
+926R_inline12_IT011	Static	No compound control	T7	rep11
+926R_inline12_IT012	Static	No compound control	T7	rep12
+926R_inline17_IT001	T0 soil tea	T0 soil tea	T0 soil tea	rep1
+926R_inline17_IT013	T0 soil tea	T0 soil tea	T0 soil tea	rep2
+926R_inline17_IT002	T0 soil tea	T0 soil tea	T0 soil tea	rep3
+926R_inline17_IT014	T0 soil tea	T0 soil tea	T0 soil tea	rep4
+926R_inline17_IT003	T0 soil tea	T0 soil tea	T0 soil tea	rep5
+926R_inline17_IT015	T0 soil tea	T0 soil tea	T0 soil tea	rep6
+926R_inline17_IT004	T0 soil tea	T0 soil tea	T0 soil tea	rep7
+926R_inline17_IT016	T0 soil tea	T0 soil tea	T0 soil tea	rep8
+926R_inline17_IT005	T0 soil tea	T0 soil tea	T0 soil tea	rep9
+926R_inline17_IT017	T0 soil tea	T0 soil tea	T0 soil tea	rep10
+926R_inline17_IT006	T0 soil tea	T0 soil tea	T0 soil tea	rep11
+926R_inline17_IT018	T0 soil tea	T0 soil tea	T0 soil tea	rep12
+926R_inline17_IT007	T0 soil tea	T0 soil tea	T0 soil tea	rep13
+926R_inline17_IT019	T0 soil tea	T0 soil tea	T0 soil tea	rep14
+926R_inline17_IT008	T0 soil tea	T0 soil tea	T0 soil tea	rep15
+926R_inline17_IT020	T0 soil tea	T0 soil tea	T0 soil tea	rep16
+926R_inline17_IT009	T0 soil tea	T0 soil tea	T0 soil tea	rep17
+926R_inline17_IT021	T0 soil tea	T0 soil tea	T0 soil tea	rep18
+926R_inline17_IT010	T0 soil tea	T0 soil tea	T0 soil tea	rep19
+926R_inline17_IT022	T0 soil tea	T0 soil tea	T0 soil tea	rep20
+926R_inline17_IT011	T0 soil tea	T0 soil tea	T0 soil tea	rep21
+926R_inline17_IT023	T0 soil tea	T0 soil tea	T0 soil tea	rep22
+926R_inline17_IT012	T0 soil tea	T0 soil tea	T0 soil tea	rep23
+926R_inline17_IT024	T0 soil tea	T0 soil tea	T0 soil tea	rep24

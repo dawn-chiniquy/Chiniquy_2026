@@ -1,0 +1,14 @@
+# macOS / editor clutter
+.DS_Store
+~$*
+.Rhistory
+.RData
+.Rproj.user/
+# sibling of this folder; never commit internal notes or path-bearing originals
+_kept_out_of_github/
+# never commit raw reads or archives (raw data is in NCBI SRA PRJNA1555148 / Figshare)
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.zip

@@ -1,0 +1,2805 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns
+         http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+<!-- Created by igraph -->
+  <key id="v_name" for="node" attr.name="name" attr.type="string"/>
+  <key id="v_louv_cluster" for="node" attr.name="louv_cluster" attr.type="double"/>
+  <key id="v_leid_cluster" for="node" attr.name="leid_cluster" attr.type="double"/>
+  <key id="v_degree" for="node" attr.name="degree" attr.type="double"/>
+  <key id="v_degree_norm" for="node" attr.name="degree_norm" attr.type="double"/>
+  <key id="v_closeness" for="node" attr.name="closeness" attr.type="double"/>
+  <key id="v_closeness_norm" for="node" attr.name="closeness_norm" attr.type="double"/>
+  <key id="v_closeness_weight_norm" for="node" attr.name="closeness_weight_norm" attr.type="double"/>
+  <key id="v_betweenness" for="node" attr.name="betweenness" attr.type="double"/>
+  <key id="v_betweenness_norm" for="node" attr.name="betweenness_norm" attr.type="double"/>
+  <key id="v_betweenness_weight_norm" for="node" attr.name="betweenness_weight_norm" attr.type="double"/>
+  <key id="v_eigen" for="node" attr.name="eigen" attr.type="double"/>
+  <key id="v_eigen_weight" for="node" attr.name="eigen_weight" attr.type="double"/>
+  <key id="v_hub_rank" for="node" attr.name="hub_rank" attr.type="double"/>
+  <key id="v_hub_weight_rank" for="node" attr.name="hub_weight_rank" attr.type="double"/>
+  <key id="v_hub_norm" for="node" attr.name="hub_norm" attr.type="double"/>
+  <key id="v_hub_weight_norm" for="node" attr.name="hub_weight_norm" attr.type="double"/>
+  <key id="v_Phylum" for="node" attr.name="Phylum" attr.type="string"/>
+  <key id="v_Class" for="node" attr.name="Class" attr.type="string"/>
+  <key id="v_Core_MB" for="node" attr.name="Core_MB" attr.type="boolean"/>
+  <key id="v_Occupancy" for="node" attr.name="Occupancy" attr.type="double"/>
+  <key id="e_Type" for="edge" attr.name="Type" attr.type="string"/>
+  <key id="e_Cor" for="edge" attr.name="Cor" attr.type="double"/>
+  <key id="e_Asso" for="edge" attr.name="Asso" attr.type="double"/>
+  <key id="e_Agree" for="edge" attr.name="Agree" attr.type="boolean"/>
+  <graph id="G" edgedefault="undirected">
+    <node id="n0">
+      <data key="v_name">AngeloEnr2023_lbgedit_82_MCC_GL30_TRA_spades_concoct_13</data>
+      <data key="v_louv_cluster">1</data>
+      <data key="v_leid_cluster">1</data>
+      <data key="v_degree">1</data>
+      <data key="v_degree_norm">0.0119047619047619</data>
+      <data key="v_closeness">0.0026525198938992</data>
+      <data key="v_closeness_norm">0.222811671087533</data>
+      <data key="v_closeness_weight_norm">0.368107009835179</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.137814793056971</data>
+      <data key="v_eigen_weight">0.0594249760092349</data>
+      <data key="v_hub_rank">21</data>
+      <data key="v_hub_weight_rank">15.75</data>
+      <data key="v_hub_norm">0.156911508017529</data>
+      <data key="v_hub_weight_norm">0.120273142879626</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Thermoleophilia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">21.12676056</data>
+    </node>
+    <node id="n1">
+      <data key="v_name">AngeloEnr2023_lbgedit_82_MCC_GL30_TRA_spades_metabat.6</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">2</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00304878048780488</data>
+      <data key="v_closeness_norm">0.25609756097561</data>
+      <data key="v_closeness_weight_norm">0.458574510549129</data>
+      <data key="v_betweenness">271.882631257631</data>
+      <data key="v_betweenness_norm">0.0779927226786091</data>
+      <data key="v_betweenness_weight_norm">0.080895008605852</data>
+      <data key="v_eigen">0.201596773616174</data>
+      <data key="v_eigen_weight">0.10602735406648</data>
+      <data key="v_hub_rank">63.75</data>
+      <data key="v_hub_weight_rank">61</data>
+      <data key="v_hub_norm">0.456109647325658</data>
+      <data key="v_hub_weight_norm">0.434599340240566</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">true</data>
+      <data key="v_Occupancy">100</data>
+    </node>
+    <node id="n2">
+      <data key="v_name">AngeloEnr2023_lbgedit_85_MCD_GL30_TRA_spades_concoct_13</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00285714285714286</data>
+      <data key="v_closeness_norm">0.24</data>
+      <data key="v_closeness_weight_norm">0.397106886180953</data>
+      <data key="v_betweenness">195.912698412698</data>
+      <data key="v_betweenness_norm">0.0561998561137976</data>
+      <data key="v_betweenness_weight_norm">0.03184165232358</data>
+      <data key="v_eigen">0.12596729192566</data>
+      <data key="v_eigen_weight">0.11639232058627</data>
+      <data key="v_hub_rank">54.375</data>
+      <data key="v_hub_weight_rank">46.5</data>
+      <data key="v_hub_norm">0.381459863923311</data>
+      <data key="v_hub_weight_norm">0.323764393694463</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">true</data>
+      <data key="v_Occupancy">100</data>
+    </node>
+    <node id="n3">
+      <data key="v_name">AngeloEnr2023_lbgedit_88_MCD_4C_TRA_spades_concoct_7</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">5</data>
+      <data key="v_degree">1</data>
+      <data key="v_degree_norm">0.0119047619047619</data>
+      <data key="v_closeness">0.00229357798165138</data>
+      <data key="v_closeness_norm">0.192660550458716</data>
+      <data key="v_closeness_weight_norm">0.34217312466034</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.0251282571335496</data>
+      <data key="v_eigen_weight">0.0151512247486131</data>
+      <data key="v_hub_rank">7.25</data>
+      <data key="v_hub_weight_rank">8.25</data>
+      <data key="v_hub_norm">0.0778048677707877</data>
+      <data key="v_hub_weight_norm">0.086706656953621</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">74.64788732</data>
+    </node>
+    <node id="n4">
+      <data key="v_name">AngeloEnr2023_lbgedit_88_MCD_4C_TRA_spades_maxbin.006</data>
+      <data key="v_louv_cluster">3</data>
+      <data key="v_leid_cluster">6</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00278551532033426</data>
+      <data key="v_closeness_norm">0.233983286908078</data>
+      <data key="v_closeness_weight_norm">0.431363895882361</data>
+      <data key="v_betweenness">21.9293956043956</data>
+      <data key="v_betweenness_norm">0.00629070441893161</data>
+      <data key="v_betweenness_weight_norm">0.0123350545037292</data>
+      <data key="v_eigen">0.225693434031949</data>
+      <data key="v_eigen_weight">0.0669825583453762</data>
+      <data key="v_hub_rank">34.625</data>
+      <data key="v_hub_weight_rank">33.875</data>
+      <data key="v_hub_norm">0.247714099099316</data>
+      <data key="v_hub_weight_norm">0.233751264043261</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Actinomycetia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">15.49295775</data>
+    </node>
+    <node id="n5">
+      <data key="v_name">AngeloEnr2023_lbgedit_89_MCD_4C_TRB_spades_concoct_8</data>
+      <data key="v_louv_cluster">4</data>
+      <data key="v_leid_cluster">7</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00279329608938547</data>
+      <data key="v_closeness_norm">0.23463687150838</data>
+      <data key="v_closeness_weight_norm">0.41024899974001</data>
+      <data key="v_betweenness">56.492673992674</data>
+      <data key="v_betweenness_norm">0.01620558634328</data>
+      <data key="v_betweenness_weight_norm">0.00344234079173838</data>
+      <data key="v_eigen">0.562470518603949</data>
+      <data key="v_eigen_weight">0.492011132634716</data>
+      <data key="v_hub_rank">47.5</data>
+      <data key="v_hub_weight_rank">47.25</data>
+      <data key="v_hub_norm">0.388084173087107</data>
+      <data key="v_hub_weight_norm">0.352878751159257</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">49.29577465</data>
+    </node>
+    <node id="n6">
+      <data key="v_name">AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_concoct_51</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.0025706940874036</data>
+      <data key="v_closeness_norm">0.215938303341902</data>
+      <data key="v_closeness_weight_norm">0.367534812089886</data>
+      <data key="v_betweenness">64.1222222222222</data>
+      <data key="v_betweenness_norm">0.0183942117677057</data>
+      <data key="v_betweenness_weight_norm">0.0186460126219162</data>
+      <data key="v_eigen">0.0641218079926398</data>
+      <data key="v_eigen_weight">0.0704794167339282</data>
+      <data key="v_hub_rank">21.25</data>
+      <data key="v_hub_weight_rank">26</data>
+      <data key="v_hub_norm">0.192562078461511</data>
+      <data key="v_hub_weight_norm">0.187105747693903</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">63.38028169</data>
+    </node>
+    <node id="n7">
+      <data key="v_name">AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_maxbin.004</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.0028328611898017</data>
+      <data key="v_closeness_norm">0.237960339943343</data>
+      <data key="v_closeness_weight_norm">0.420304702317177</data>
+      <data key="v_betweenness">177.721428571429</data>
+      <data key="v_betweenness_norm">0.0509814769281207</data>
+      <data key="v_betweenness_weight_norm">0.0625358577165806</data>
+      <data key="v_eigen">0.0992821016537129</data>
+      <data key="v_eigen_weight">0.06835672300178</data>
+      <data key="v_hub_rank">43.875</data>
+      <data key="v_hub_weight_rank">47</data>
+      <data key="v_hub_norm">0.322820682292617</data>
+      <data key="v_hub_weight_norm">0.327806350123965</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">66.1971831</data>
+    </node>
+    <node id="n8">
+      <data key="v_name">AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_maxbin.019</data>
+      <data key="v_louv_cluster">5</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.0022271714922049</data>
+      <data key="v_closeness_norm">0.187082405345212</data>
+      <data key="v_closeness_weight_norm">0.311634909681409</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.0557560320783926</data>
+      <data key="v_eigen_weight">0.149922463961165</data>
+      <data key="v_hub_rank">10.875</data>
+      <data key="v_hub_weight_rank">20.625</data>
+      <data key="v_hub_norm">0.117770710219841</data>
+      <data key="v_hub_weight_norm">0.135750769959985</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">38.02816901</data>
+    </node>
+    <node id="n9">
+      <data key="v_name">AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_maxbin.021</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00319488817891374</data>
+      <data key="v_closeness_norm">0.268370607028754</data>
+      <data key="v_closeness_weight_norm">0.463382978987133</data>
+      <data key="v_betweenness">422.083424908425</data>
+      <data key="v_betweenness_norm">0.12107958258991</data>
+      <data key="v_betweenness_weight_norm">0.118187033849684</data>
+      <data key="v_eigen">0.224305822299329</data>
+      <data key="v_eigen_weight">0.139400554518163</data>
+      <data key="v_hub_rank">67.75</data>
+      <data key="v_hub_weight_rank">65.75</data>
+      <data key="v_hub_norm">0.538894972454765</data>
+      <data key="v_hub_weight_norm">0.492912541591804</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">29.57746479</data>
+    </node>
+    <node id="n10">
+      <data key="v_name">AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_maxbin.025</data>
+      <data key="v_louv_cluster">5</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00223214285714286</data>
+      <data key="v_closeness_norm">0.1875</data>
+      <data key="v_closeness_weight_norm">0.299727448701877</data>
+      <data key="v_betweenness">83</data>
+      <data key="v_betweenness_norm">0.0238095238095238</data>
+      <data key="v_betweenness_weight_norm">0.0238095238095238</data>
+      <data key="v_eigen">0.0587598813789168</data>
+      <data key="v_eigen_weight">0.170031722217854</data>
+      <data key="v_hub_rank">23.25</data>
+      <data key="v_hub_weight_rank">34</data>
+      <data key="v_hub_norm">0.192064337816421</data>
+      <data key="v_hub_weight_norm">0.201378493000741</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">21.12676056</data>
+    </node>
+    <node id="n11">
+      <data key="v_name">AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_metabat.16</data>
+      <data key="v_louv_cluster">6</data>
+      <data key="v_leid_cluster">4</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00251256281407035</data>
+      <data key="v_closeness_norm">0.21105527638191</data>
+      <data key="v_closeness_weight_norm">0.373024299450621</data>
+      <data key="v_betweenness">171.866666666667</data>
+      <data key="v_betweenness_norm">0.0493019697838975</data>
+      <data key="v_betweenness_weight_norm">0.0499139414802065</data>
+      <data key="v_eigen">0.0740166361873171</data>
+      <data key="v_eigen_weight">0.0421548537729557</data>
+      <data key="v_hub_rank">31.375</data>
+      <data key="v_hub_weight_rank">34.5</data>
+      <data key="v_hub_norm">0.268950171377794</data>
+      <data key="v_hub_weight_norm">0.264798070051042</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">true</data>
+      <data key="v_Occupancy">100</data>
+    </node>
+    <node id="n12">
+      <data key="v_name">AngeloEnr2023_xylan_03_C01_OT19_TP07_spades_concoct_37</data>
+      <data key="v_louv_cluster">5</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00238095238095238</data>
+      <data key="v_closeness_norm">0.2</data>
+      <data key="v_closeness_weight_norm">0.345564942308708</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.0675869980186236</data>
+      <data key="v_eigen_weight">0.101522226301837</data>
+      <data key="v_hub_rank">13.875</data>
+      <data key="v_hub_weight_rank">18.625</data>
+      <data key="v_hub_norm">0.142504056847485</data>
+      <data key="v_hub_weight_norm">0.152984843820419</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Actinomycetia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">54.92957746</data>
+    </node>
+    <node id="n13">
+      <data key="v_name">AngeloEnr2023_xylan_03_C01_OT19_TP07_spades_concoct_6</data>
+      <data key="v_louv_cluster">1</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00268817204301075</data>
+      <data key="v_closeness_norm">0.225806451612903</data>
+      <data key="v_closeness_weight_norm">0.384032970078713</data>
+      <data key="v_betweenness">210.566666666667</data>
+      <data key="v_betweenness_norm">0.0604035188372538</data>
+      <data key="v_betweenness_weight_norm">0.0579460699942628</data>
+      <data key="v_eigen">0.132071564171412</data>
+      <data key="v_eigen_weight">0.15549851427475</data>
+      <data key="v_hub_rank">45.25</data>
+      <data key="v_hub_weight_rank">45.75</data>
+      <data key="v_hub_norm">0.322920017135876</data>
+      <data key="v_hub_weight_norm">0.312632878080101</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Actinomycetia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">46.47887324</data>
+    </node>
+    <node id="n14">
+      <data key="v_name">AngeloEnr2023_xylan_03_C01_OT19_TP07_spades_metabat.3</data>
+      <data key="v_louv_cluster">6</data>
+      <data key="v_leid_cluster">4</data>
+      <data key="v_degree">1</data>
+      <data key="v_degree_norm">0.0119047619047619</data>
+      <data key="v_closeness">0.00177935943060498</data>
+      <data key="v_closeness_norm">0.149466192170818</data>
+      <data key="v_closeness_weight_norm">0.245335505167351</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.00506598458933355</data>
+      <data key="v_eigen_weight">0.00377397789408445</data>
+      <data key="v_hub_rank">3.75</data>
+      <data key="v_hub_weight_rank">4</data>
+      <data key="v_hub_norm">0</data>
+      <data key="v_hub_weight_norm">0</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">97.18309859</data>
+    </node>
+    <node id="n15">
+      <data key="v_name">AngeloEnr2023_xylan_06_C12_OT19_TP07_maxbin.013_sub</data>
+      <data key="v_louv_cluster">3</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">6</data>
+      <data key="v_degree_norm">0.0714285714285714</data>
+      <data key="v_closeness">0.00354609929078014</data>
+      <data key="v_closeness_norm">0.297872340425532</data>
+      <data key="v_closeness_weight_norm">0.534052875800406</data>
+      <data key="v_betweenness">665.731776556777</data>
+      <data key="v_betweenness_norm">0.190972970899821</data>
+      <data key="v_betweenness_weight_norm">0.203671830177854</data>
+      <data key="v_eigen">0.635365029018339</data>
+      <data key="v_eigen_weight">0.17267585435967</data>
+      <data key="v_hub_rank">81.625</data>
+      <data key="v_hub_weight_rank">76.625</data>
+      <data key="v_hub_norm">0.866710430373494</data>
+      <data key="v_hub_weight_norm">0.750718764128584</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">43.66197183</data>
+    </node>
+    <node id="n16">
+      <data key="v_name">AngeloEnr2023_xylan_08_C11_OT13_TP07_maxbin.007</data>
+      <data key="v_louv_cluster">5</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">5</data>
+      <data key="v_degree_norm">0.0595238095238095</data>
+      <data key="v_closeness">0.00301204819277108</data>
+      <data key="v_closeness_norm">0.253012048192771</data>
+      <data key="v_closeness_weight_norm">0.440932075953212</data>
+      <data key="v_betweenness">362.453174603175</data>
+      <data key="v_betweenness_norm">0.103973945669299</data>
+      <data key="v_betweenness_weight_norm">0.146299483648881</data>
+      <data key="v_eigen">0.148635566586405</data>
+      <data key="v_eigen_weight">0.176679401493694</data>
+      <data key="v_hub_rank">67.25</data>
+      <data key="v_hub_weight_rank">70.75</data>
+      <data key="v_hub_norm">0.513282494090893</data>
+      <data key="v_hub_weight_norm">0.559001059814813</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">28.16901408</data>
+    </node>
+    <node id="n17">
+      <data key="v_name">AngeloEnr2023_xylan_11_C02_OT13_TP07_spades_concoct_7</data>
+      <data key="v_louv_cluster">7</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00288184438040346</data>
+      <data key="v_closeness_norm">0.24207492795389</data>
+      <data key="v_closeness_weight_norm">0.434937786555659</data>
+      <data key="v_betweenness">208.884523809524</data>
+      <data key="v_betweenness_norm">0.0599209764226976</data>
+      <data key="v_betweenness_weight_norm">0.0633964429145152</data>
+      <data key="v_eigen">0.334709513114552</data>
+      <data key="v_eigen_weight">0.135998230660163</data>
+      <data key="v_hub_rank">61.75</data>
+      <data key="v_hub_weight_rank">58.75</data>
+      <data key="v_hub_norm">0.442277755991458</data>
+      <data key="v_hub_weight_norm">0.400174561714396</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">42.25352113</data>
+    </node>
+    <node id="n18">
+      <data key="v_name">AngeloEnr2023_xylan_11_C02_OT13_TP07_spades_maxbin.014_sub</data>
+      <data key="v_louv_cluster">1</data>
+      <data key="v_leid_cluster">7</data>
+      <data key="v_degree">7</data>
+      <data key="v_degree_norm">0.0833333333333333</data>
+      <data key="v_closeness">0.00317460317460317</data>
+      <data key="v_closeness_norm">0.266666666666667</data>
+      <data key="v_closeness_weight_norm">0.47052194771889</data>
+      <data key="v_betweenness">460.383028083028</data>
+      <data key="v_betweenness_norm">0.132066273116187</data>
+      <data key="v_betweenness_weight_norm">0.13912794033276</data>
+      <data key="v_eigen">0.724494472997739</data>
+      <data key="v_eigen_weight">0.451324955420758</data>
+      <data key="v_hub_rank">81.5</data>
+      <data key="v_hub_weight_rank">80.5</data>
+      <data key="v_hub_norm">0.80109096745258</data>
+      <data key="v_hub_weight_norm">0.728074904848833</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">15.49295775</data>
+    </node>
+    <node id="n19">
+      <data key="v_name">AngeloEnr2023_xylan_11_C02_OT13_TP07_spades_maxbin.023</data>
+      <data key="v_louv_cluster">1</data>
+      <data key="v_leid_cluster">7</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.0028735632183908</data>
+      <data key="v_closeness_norm">0.241379310344828</data>
+      <data key="v_closeness_weight_norm">0.442899082096875</data>
+      <data key="v_betweenness">103.26514041514</data>
+      <data key="v_betweenness_norm">0.0296228171013025</data>
+      <data key="v_betweenness_weight_norm">0.0556511761331038</data>
+      <data key="v_eigen">0.583989236418832</data>
+      <data key="v_eigen_weight">0.253941482529171</data>
+      <data key="v_hub_rank">59.875</data>
+      <data key="v_hub_weight_rank">62.75</data>
+      <data key="v_hub_norm">0.464080302723748</data>
+      <data key="v_hub_weight_norm">0.427158708361699</data>
+      <data key="v_Phylum">p__Firmicutes</data>
+      <data key="v_Class">c__Bacilli</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">15.49295775</data>
+    </node>
+    <node id="n20">
+      <data key="v_name">AngeloEnr2023_xylan_11_C02_OT13_TP07_spades_metabat.29</data>
+      <data key="v_louv_cluster">1</data>
+      <data key="v_leid_cluster">7</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00271739130434783</data>
+      <data key="v_closeness_norm">0.228260869565217</data>
+      <data key="v_closeness_weight_norm">0.378647619729066</data>
+      <data key="v_betweenness">5.39725274725275</data>
+      <data key="v_betweenness_norm">0.00154826527459918</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.448979900047794</data>
+      <data key="v_eigen_weight">0.352858595672276</data>
+      <data key="v_hub_rank">41.5</data>
+      <data key="v_hub_weight_rank">37.75</data>
+      <data key="v_hub_norm">0.329638562436236</data>
+      <data key="v_hub_weight_norm">0.286369883476505</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">18.30985915</data>
+    </node>
+    <node id="n21">
+      <data key="v_name">AngeloEnr2023_xylan_11_C02_OT13_TP07_spades_vamb_81</data>
+      <data key="v_louv_cluster">8</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00224719101123596</data>
+      <data key="v_closeness_norm">0.18876404494382</data>
+      <data key="v_closeness_weight_norm">0.321935556574084</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.453748912061927</data>
+      <data key="v_eigen_weight">0.355512004439384</data>
+      <data key="v_hub_rank">25.125</data>
+      <data key="v_hub_weight_rank">26.625</data>
+      <data key="v_hub_norm">0.220608386650343</data>
+      <data key="v_hub_weight_norm">0.196262179396129</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">43.66197183</data>
+    </node>
+    <node id="n22">
+      <data key="v_name">AngeloEnr2023_xylan_12_C02_OT19_TP07_concoct_18</data>
+      <data key="v_louv_cluster">4</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">5</data>
+      <data key="v_degree_norm">0.0595238095238095</data>
+      <data key="v_closeness">0.00282485875706215</data>
+      <data key="v_closeness_norm">0.23728813559322</data>
+      <data key="v_closeness_weight_norm">0.39847402693205</data>
+      <data key="v_betweenness">208.446703296703</data>
+      <data key="v_betweenness_norm">0.0597953824718024</data>
+      <data key="v_betweenness_weight_norm">0.0393000573723465</data>
+      <data key="v_eigen">0.665494650684012</data>
+      <data key="v_eigen_weight">0.680191198064085</data>
+      <data key="v_hub_rank">67.875</data>
+      <data key="v_hub_weight_rank">62.75</data>
+      <data key="v_hub_norm">0.558833695815568</data>
+      <data key="v_hub_weight_norm">0.517253470990773</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Actinomycetia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">22.53521127</data>
+    </node>
+    <node id="n23">
+      <data key="v_name">AngeloEnr2023_xylan_12_C02_OT19_TP07_maxbin.022</data>
+      <data key="v_louv_cluster">3</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00314465408805031</data>
+      <data key="v_closeness_norm">0.264150943396226</data>
+      <data key="v_closeness_weight_norm">0.467160998879086</data>
+      <data key="v_betweenness">202.314346764347</data>
+      <data key="v_betweenness_norm">0.0580362440517346</data>
+      <data key="v_betweenness_weight_norm">0.046758462421113</data>
+      <data key="v_eigen">0.493598546288335</data>
+      <data key="v_eigen_weight">0.182209715380697</data>
+      <data key="v_hub_rank">67.25</data>
+      <data key="v_hub_weight_rank">62.25</data>
+      <data key="v_hub_norm">0.516923507161825</data>
+      <data key="v_hub_weight_norm">0.419250701251983</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">26.76056338</data>
+    </node>
+    <node id="n24">
+      <data key="v_name">AngeloEnr2023_xylan_12_C02_OT19_TP07_metabat.15</data>
+      <data key="v_louv_cluster">1</data>
+      <data key="v_leid_cluster">7</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00282485875706215</data>
+      <data key="v_closeness_norm">0.23728813559322</data>
+      <data key="v_closeness_weight_norm">0.409814383770816</data>
+      <data key="v_betweenness">191.144841269841</data>
+      <data key="v_betweenness_norm">0.0548321403527944</data>
+      <data key="v_betweenness_weight_norm">0.0533562822719449</data>
+      <data key="v_eigen">0.28122208587979</data>
+      <data key="v_eigen_weight">0.188173319175496</data>
+      <data key="v_hub_rank">51.625</data>
+      <data key="v_hub_weight_rank">51.75</data>
+      <data key="v_hub_norm">0.372445753826615</data>
+      <data key="v_hub_weight_norm">0.337522814739448</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">22.53521127</data>
+    </node>
+    <node id="n25">
+      <data key="v_name">AngeloEnr2023_xylan_14_C09_OT13_TP07_spades_concoct_14</data>
+      <data key="v_louv_cluster">1</data>
+      <data key="v_leid_cluster">7</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.0029585798816568</data>
+      <data key="v_closeness_norm">0.248520710059172</data>
+      <data key="v_closeness_weight_norm">0.445787799127066</data>
+      <data key="v_betweenness">40.8793956043956</data>
+      <data key="v_betweenness_norm">0.0117267342525518</data>
+      <data key="v_betweenness_weight_norm">0.0372920252438325</data>
+      <data key="v_eigen">0.456951394506671</data>
+      <data key="v_eigen_weight">0.159495682980171</data>
+      <data key="v_hub_rank">49.5</data>
+      <data key="v_hub_weight_rank">52</data>
+      <data key="v_hub_norm">0.379095117371767</data>
+      <data key="v_hub_weight_norm">0.341757270242684</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">21.12676056</data>
+    </node>
+    <node id="n26">
+      <data key="v_name">AngeloEnr2023_xylan_14_C09_OT13_TP07_spades_metabat.3</data>
+      <data key="v_louv_cluster">1</data>
+      <data key="v_leid_cluster">7</data>
+      <data key="v_degree">5</data>
+      <data key="v_degree_norm">0.0595238095238095</data>
+      <data key="v_closeness">0.0031055900621118</data>
+      <data key="v_closeness_norm">0.260869565217391</data>
+      <data key="v_closeness_weight_norm">0.462914347586939</data>
+      <data key="v_betweenness">218.820299145299</data>
+      <data key="v_betweenness_norm">0.0627711701506882</data>
+      <data key="v_betweenness_weight_norm">0.0608146873207114</data>
+      <data key="v_eigen">0.676924019051104</data>
+      <data key="v_eigen_weight">0.336172733295702</data>
+      <data key="v_hub_rank">74.25</data>
+      <data key="v_hub_weight_rank">71</data>
+      <data key="v_hub_norm">0.605325630465317</data>
+      <data key="v_hub_weight_norm">0.513130287184269</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Actinomycetia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">49.29577465</data>
+    </node>
+    <node id="n27">
+      <data key="v_name">AngeloEnr2023_xylan_15_C09_OT19_TP07_spades_concoct_25_sub</data>
+      <data key="v_louv_cluster">6</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.0028735632183908</data>
+      <data key="v_closeness_norm">0.241379310344828</data>
+      <data key="v_closeness_weight_norm">0.45144319442445</data>
+      <data key="v_betweenness">180.202380952381</data>
+      <data key="v_betweenness_norm">0.05169316722673</data>
+      <data key="v_betweenness_weight_norm">0.0711417096959266</data>
+      <data key="v_eigen">0.179727295909526</data>
+      <data key="v_eigen_weight">0.0341509611730494</data>
+      <data key="v_hub_rank">50.625</data>
+      <data key="v_hub_weight_rank">48.75</data>
+      <data key="v_hub_norm">0.349725529210923</data>
+      <data key="v_hub_weight_norm">0.356748675020423</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Actinomycetia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">15.49295775</data>
+    </node>
+    <node id="n28">
+      <data key="v_name">AngeloEnr2023_xylan_15_C09_OT19_TP07_spades_maxbin.021</data>
+      <data key="v_louv_cluster">9</data>
+      <data key="v_leid_cluster">9</data>
+      <data key="v_degree">5</data>
+      <data key="v_degree_norm">0.0595238095238095</data>
+      <data key="v_closeness">0.00334448160535117</data>
+      <data key="v_closeness_norm">0.280936454849498</data>
+      <data key="v_closeness_weight_norm">0.494913450117474</data>
+      <data key="v_betweenness">416.042857142857</data>
+      <data key="v_betweenness_norm">0.11934677485452</data>
+      <data key="v_betweenness_weight_norm">0.111876075731497</data>
+      <data key="v_eigen">0.4756363614424</data>
+      <data key="v_eigen_weight">0.158564464773051</data>
+      <data key="v_hub_rank">76.75</data>
+      <data key="v_hub_weight_rank">71.5</data>
+      <data key="v_hub_norm">0.6626138139692</data>
+      <data key="v_hub_weight_norm">0.558944050898388</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">38.02816901</data>
+    </node>
+    <node id="n29">
+      <data key="v_name">AngeloEnr2023_xylan_18_C05_OT19_TP07_spades_concoct_39</data>
+      <data key="v_louv_cluster">7</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00263852242744063</data>
+      <data key="v_closeness_norm">0.221635883905013</data>
+      <data key="v_closeness_weight_norm">0.395103931507491</data>
+      <data key="v_betweenness">190.953174603175</data>
+      <data key="v_betweenness_norm">0.0547771585207041</data>
+      <data key="v_betweenness_weight_norm">0.0599541021227768</data>
+      <data key="v_eigen">0.124616048531745</data>
+      <data key="v_eigen_weight">0.0774246898999923</data>
+      <data key="v_hub_rank">35.625</data>
+      <data key="v_hub_weight_rank">38.125</data>
+      <data key="v_hub_norm">0.264988994908927</data>
+      <data key="v_hub_weight_norm">0.263424934043775</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">78.87323944</data>
+    </node>
+    <node id="n30">
+      <data key="v_name">AngeloEnr2023_xylan_18_C05_OT19_TP07_spades_maxbin.018</data>
+      <data key="v_louv_cluster">6</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00280898876404494</data>
+      <data key="v_closeness_norm">0.235955056179775</data>
+      <data key="v_closeness_weight_norm">0.412972497892729</data>
+      <data key="v_betweenness">191.914285714286</data>
+      <data key="v_betweenness_norm">0.0550528645193017</data>
+      <data key="v_betweenness_weight_norm">0.0530694205393001</data>
+      <data key="v_eigen">0.112160375331859</data>
+      <data key="v_eigen_weight">0.0436951535241572</data>
+      <data key="v_hub_rank">44.5</data>
+      <data key="v_hub_weight_rank">41.75</data>
+      <data key="v_hub_norm">0.328008406129622</data>
+      <data key="v_hub_weight_norm">0.303648936860983</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">56.33802817</data>
+    </node>
+    <node id="n31">
+      <data key="v_name">AngeloEnr2023_xylan_18_C05_OT19_TP07_spades_metabat.13</data>
+      <data key="v_louv_cluster">6</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00279329608938547</data>
+      <data key="v_closeness_norm">0.23463687150838</data>
+      <data key="v_closeness_weight_norm">0.428624269803809</data>
+      <data key="v_betweenness">175.666666666667</data>
+      <data key="v_betweenness_norm">0.050392044367948</data>
+      <data key="v_betweenness_weight_norm">0.0582329317269076</data>
+      <data key="v_eigen">0.120107994301242</data>
+      <data key="v_eigen_weight">0.0333060052183558</data>
+      <data key="v_hub_rank">48.75</data>
+      <data key="v_hub_weight_rank">48.75</data>
+      <data key="v_hub_norm">0.36335011154044</data>
+      <data key="v_hub_weight_norm">0.362599354555983</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">67.6056338</data>
+    </node>
+    <node id="n32">
+      <data key="v_name">AngeloEnr2023_xylan_19_C08_OT07_TP07_spades_maxbin.010</data>
+      <data key="v_louv_cluster">8</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00237529691211401</data>
+      <data key="v_closeness_norm">0.199524940617577</data>
+      <data key="v_closeness_weight_norm">0.332624108059837</data>
+      <data key="v_betweenness">13.7261904761905</data>
+      <data key="v_betweenness_norm">0.00393751878261345</data>
+      <data key="v_betweenness_weight_norm">0.00401606425702811</data>
+      <data key="v_eigen">0.701653364717736</data>
+      <data key="v_eigen_weight">0.60563460522339</data>
+      <data key="v_hub_rank">37</data>
+      <data key="v_hub_weight_rank">36.75</data>
+      <data key="v_hub_norm">0.347848727511714</data>
+      <data key="v_hub_weight_norm">0.31488115999564</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Actinomycetia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">46.47887324</data>
+    </node>
+    <node id="n33">
+      <data key="v_name">AngeloEnr2023_xylan_20_C08_OT13_TP07_concoct_11</data>
+      <data key="v_louv_cluster">8</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">5</data>
+      <data key="v_degree_norm">0.0595238095238095</data>
+      <data key="v_closeness">0.00273224043715847</data>
+      <data key="v_closeness_norm">0.229508196721311</data>
+      <data key="v_closeness_weight_norm">0.419781162485767</data>
+      <data key="v_betweenness">210.240476190476</data>
+      <data key="v_betweenness_norm">0.0603099472720815</data>
+      <data key="v_betweenness_weight_norm">0.0806081468732071</data>
+      <data key="v_eigen">0.709820414733127</data>
+      <data key="v_eigen_weight">0.404437787509187</data>
+      <data key="v_hub_rank">66.75</data>
+      <data key="v_hub_weight_rank">69.5</data>
+      <data key="v_hub_norm">0.557539347496958</data>
+      <data key="v_hub_weight_norm">0.517208007562281</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">15.49295775</data>
+    </node>
+    <node id="n34">
+      <data key="v_name">AngeloEnr2023_xylan_20_C08_OT13_TP07_maxbin.007</data>
+      <data key="v_louv_cluster">8</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00251889168765743</data>
+      <data key="v_closeness_norm">0.211586901763224</data>
+      <data key="v_closeness_weight_norm">0.377445542894941</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.292255510149463</data>
+      <data key="v_eigen_weight">0.135704652581165</data>
+      <data key="v_hub_rank">25.125</data>
+      <data key="v_hub_weight_rank">25.375</data>
+      <data key="v_hub_norm">0.218476080048501</data>
+      <data key="v_hub_weight_norm">0.18916819455164</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">22.53521127</data>
+    </node>
+    <node id="n35">
+      <data key="v_name">AngeloEnr2023_xylan_20_C08_OT13_TP07_maxbin.016</data>
+      <data key="v_louv_cluster">8</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">5</data>
+      <data key="v_degree_norm">0.0595238095238095</data>
+      <data key="v_closeness">0.00246913580246914</data>
+      <data key="v_closeness_norm">0.207407407407407</data>
+      <data key="v_closeness_weight_norm">0.356839951151953</data>
+      <data key="v_betweenness">87.6527777777778</data>
+      <data key="v_betweenness_norm">0.0251442277044687</data>
+      <data key="v_betweenness_weight_norm">0.00889271371199082</data>
+      <data key="v_eigen">0.961250115314008</data>
+      <data key="v_eigen_weight">0.79324205720042</data>
+      <data key="v_hub_rank">53.5</data>
+      <data key="v_hub_weight_rank">51.25</data>
+      <data key="v_hub_norm">0.537451639996248</data>
+      <data key="v_hub_weight_norm">0.472248416356802</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">57.74647887</data>
+    </node>
+    <node id="n36">
+      <data key="v_name">AngeloEnr2023_xylan_23_C06_OT13_TP07_concoct_33</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00261096605744125</data>
+      <data key="v_closeness_norm">0.219321148825065</data>
+      <data key="v_closeness_weight_norm">0.358363056988314</data>
+      <data key="v_betweenness">133.143864468864</data>
+      <data key="v_betweenness_norm">0.0381938796525716</data>
+      <data key="v_betweenness_weight_norm">0.0283993115318417</data>
+      <data key="v_eigen">0.104710609613196</data>
+      <data key="v_eigen_weight">0.116448877688654</data>
+      <data key="v_hub_rank">40</data>
+      <data key="v_hub_weight_rank">40.5</data>
+      <data key="v_hub_norm">0.317712370713208</data>
+      <data key="v_hub_weight_norm">0.286005002539531</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Actinomycetia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">39.43661972</data>
+    </node>
+    <node id="n37">
+      <data key="v_name">AngeloEnr2023_xylan_23_C06_OT13_TP07_maxbin.013</data>
+      <data key="v_louv_cluster">4</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00279329608938547</data>
+      <data key="v_closeness_norm">0.23463687150838</data>
+      <data key="v_closeness_weight_norm">0.420458588498514</data>
+      <data key="v_betweenness">66.7315628815629</data>
+      <data key="v_betweenness_norm">0.0191427317503049</data>
+      <data key="v_betweenness_weight_norm">0.0355708548479633</data>
+      <data key="v_eigen">0.526617076986206</data>
+      <data key="v_eigen_weight">0.406622224338384</data>
+      <data key="v_hub_rank">48.25</data>
+      <data key="v_hub_weight_rank">54.5</data>
+      <data key="v_hub_norm">0.382920148505593</data>
+      <data key="v_hub_weight_norm">0.379727744420536</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">22.53521127</data>
+    </node>
+    <node id="n38">
+      <data key="v_name">AngeloEnr2023_xylan_24_C06_OT19_TP07_maxbin.021</data>
+      <data key="v_louv_cluster">4</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">5</data>
+      <data key="v_degree_norm">0.0595238095238095</data>
+      <data key="v_closeness">0.00289017341040462</data>
+      <data key="v_closeness_norm">0.242774566473988</data>
+      <data key="v_closeness_weight_norm">0.41886029055446</data>
+      <data key="v_betweenness">196.578998778999</data>
+      <data key="v_betweenness_norm">0.0563909921913364</data>
+      <data key="v_betweenness_weight_norm">0.0527825588066552</data>
+      <data key="v_eigen">0.879910356446956</data>
+      <data key="v_eigen_weight">0.893631651893536</data>
+      <data key="v_hub_rank">71.75</data>
+      <data key="v_hub_weight_rank">67.75</data>
+      <data key="v_hub_norm">0.617496179447232</data>
+      <data key="v_hub_weight_norm">0.605017462451849</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">36.61971831</data>
+    </node>
+    <node id="n39">
+      <data key="v_name">AngeloEnr2023_xylan_24_C06_OT19_TP07_metabat.15</data>
+      <data key="v_louv_cluster">9</data>
+      <data key="v_leid_cluster">9</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00228310502283105</data>
+      <data key="v_closeness_norm">0.191780821917808</data>
+      <data key="v_closeness_weight_norm">0.343236684568236</data>
+      <data key="v_betweenness">3.83333333333333</data>
+      <data key="v_betweenness_norm">0.00109963664180532</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.0926187672489112</data>
+      <data key="v_eigen_weight">0.0561851957452366</data>
+      <data key="v_hub_rank">16.375</data>
+      <data key="v_hub_weight_rank">15.125</data>
+      <data key="v_hub_norm">0.136387631275853</data>
+      <data key="v_hub_weight_norm">0.139591613515321</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">91.54929577</data>
+    </node>
+    <node id="n40">
+      <data key="v_name">AngeloEnr2023_xylan_27_C01_OT19_TP14_spades_metabat.35</data>
+      <data key="v_louv_cluster">5</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">5</data>
+      <data key="v_degree_norm">0.0595238095238095</data>
+      <data key="v_closeness">0.00284900284900285</data>
+      <data key="v_closeness_norm">0.239316239316239</data>
+      <data key="v_closeness_weight_norm">0.429171815428876</data>
+      <data key="v_betweenness">314.037698412698</data>
+      <data key="v_betweenness_norm">0.0900853982824723</data>
+      <data key="v_betweenness_weight_norm">0.11675272518646</data>
+      <data key="v_eigen">0.142830917554034</data>
+      <data key="v_eigen_weight">0.147490151934012</data>
+      <data key="v_hub_rank">62.5</data>
+      <data key="v_hub_weight_rank">66</data>
+      <data key="v_hub_norm">0.470571144539062</data>
+      <data key="v_hub_weight_norm">0.505225303100004</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">66.1971831</data>
+    </node>
+    <node id="n41">
+      <data key="v_name">AngeloEnr2023_xylan_28_C12_OT07_TP14_metabat.13</data>
+      <data key="v_louv_cluster">9</data>
+      <data key="v_leid_cluster">9</data>
+      <data key="v_degree">1</data>
+      <data key="v_degree_norm">0.0119047619047619</data>
+      <data key="v_closeness">0.00253164556962025</data>
+      <data key="v_closeness_norm">0.212658227848101</data>
+      <data key="v_closeness_weight_norm">0.38261169828503</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.0843921861625856</data>
+      <data key="v_eigen_weight">0.0198120831731008</data>
+      <data key="v_hub_rank">13</data>
+      <data key="v_hub_weight_rank">14</data>
+      <data key="v_hub_norm">0.126383703681249</data>
+      <data key="v_hub_weight_norm">0.122891994618753</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">59.15492958</data>
+    </node>
+    <node id="n42">
+      <data key="v_name">AngeloEnr2023_xylan_30_C12_OT19_TP14_concoct_20</data>
+      <data key="v_louv_cluster">8</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.0029940119760479</data>
+      <data key="v_closeness_norm">0.251497005988024</data>
+      <data key="v_closeness_weight_norm">0.454717585419561</data>
+      <data key="v_betweenness">349.683333333333</data>
+      <data key="v_betweenness_norm">0.100310766877032</data>
+      <data key="v_betweenness_weight_norm">0.111015490533563</data>
+      <data key="v_eigen">0.444885266337641</data>
+      <data key="v_eigen_weight">0.162363540979588</data>
+      <data key="v_hub_rank">68.25</data>
+      <data key="v_hub_weight_rank">66.25</data>
+      <data key="v_hub_norm">0.538707757559486</data>
+      <data key="v_hub_weight_norm">0.482368865683004</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">46.47887324</data>
+    </node>
+    <node id="n43">
+      <data key="v_name">AngeloEnr2023_xylan_30_C12_OT19_TP14_concoct_5</data>
+      <data key="v_louv_cluster">6</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00269541778975741</data>
+      <data key="v_closeness_norm">0.226415094339623</data>
+      <data key="v_closeness_weight_norm">0.395312352439691</data>
+      <data key="v_betweenness">121.670879120879</data>
+      <data key="v_betweenness_norm">0.0349027191970393</data>
+      <data key="v_betweenness_weight_norm">0.0413080895008606</data>
+      <data key="v_eigen">0.116817185425161</data>
+      <data key="v_eigen_weight">0.0800550567024799</data>
+      <data key="v_hub_rank">43.625</data>
+      <data key="v_hub_weight_rank">46.25</data>
+      <data key="v_hub_norm">0.328396236063571</data>
+      <data key="v_hub_weight_norm">0.324711497689318</data>
+      <data key="v_Phylum">p__Acidobacteriota</data>
+      <data key="v_Class">c__Acidobacteriae</data>
+      <data key="v_Core_MB">true</data>
+      <data key="v_Occupancy">100</data>
+    </node>
+    <node id="n44">
+      <data key="v_name">AngeloEnr2023_xylan_40_C05_OT07_TP14_metabat.13</data>
+      <data key="v_louv_cluster">7</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.002710027100271</data>
+      <data key="v_closeness_norm">0.227642276422764</data>
+      <data key="v_closeness_weight_norm">0.402671337650466</data>
+      <data key="v_betweenness">216.728174603175</data>
+      <data key="v_betweenness_norm">0.0621710196796255</data>
+      <data key="v_betweenness_weight_norm">0.059667240390132</data>
+      <data key="v_eigen">0.349528864195187</data>
+      <data key="v_eigen_weight">0.193112424888813</data>
+      <data key="v_hub_rank">52</data>
+      <data key="v_hub_weight_rank">53</data>
+      <data key="v_hub_norm">0.382967532165267</data>
+      <data key="v_hub_weight_norm">0.340323593262268</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">71.83098592</data>
+    </node>
+    <node id="n45">
+      <data key="v_name">AngeloEnr2023_xylan_41_C05_OT13_TP14_vamb_192</data>
+      <data key="v_louv_cluster">7</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00255102040816327</data>
+      <data key="v_closeness_norm">0.214285714285714</data>
+      <data key="v_closeness_weight_norm">0.362991889989517</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.150177549541293</data>
+      <data key="v_eigen_weight">0.0730894913563653</data>
+      <data key="v_hub_rank">22.875</data>
+      <data key="v_hub_weight_rank">19.625</data>
+      <data key="v_hub_norm">0.187322061182879</data>
+      <data key="v_hub_weight_norm">0.160939703920355</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">26.76056338</data>
+    </node>
+    <node id="n46">
+      <data key="v_name">AngeloEnr2023_xylan_42_C05_OT19_TP14_spades_maxbin.016</data>
+      <data key="v_louv_cluster">3</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00302114803625378</data>
+      <data key="v_closeness_norm">0.253776435045317</data>
+      <data key="v_closeness_weight_norm">0.452245227014235</data>
+      <data key="v_betweenness">168.285714285714</data>
+      <data key="v_betweenness_norm">0.0482747315793788</data>
+      <data key="v_betweenness_weight_norm">0.040447504302926</data>
+      <data key="v_eigen">0.36466194707232</data>
+      <data key="v_eigen_weight">0.102852232722239</data>
+      <data key="v_hub_rank">61.5</data>
+      <data key="v_hub_weight_rank">54.25</data>
+      <data key="v_hub_norm">0.454270023613751</data>
+      <data key="v_hub_weight_norm">0.378674147047839</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Actinomycetia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">46.47887324</data>
+    </node>
+    <node id="n47">
+      <data key="v_name">AngeloEnr2023_xylan_44_C08_OT13_TP14_maxbin.020</data>
+      <data key="v_louv_cluster">8</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00248138957816377</data>
+      <data key="v_closeness_norm">0.208436724565757</data>
+      <data key="v_closeness_weight_norm">0.35352435431835</data>
+      <data key="v_betweenness">40.652380952381</data>
+      <data key="v_betweenness_norm">0.0116616124361391</data>
+      <data key="v_betweenness_weight_norm">0.0109007458405049</data>
+      <data key="v_eigen">0.810992317232912</data>
+      <data key="v_eigen_weight">0.60600660100475</data>
+      <data key="v_hub_rank">45</data>
+      <data key="v_hub_weight_rank">47</data>
+      <data key="v_hub_norm">0.44211330705609</data>
+      <data key="v_hub_weight_norm">0.383189378500384</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">21.12676056</data>
+    </node>
+    <node id="n48">
+      <data key="v_name">AngeloEnr2023_xylan_46_C06_OT07_TP14_concoct_46_sub</data>
+      <data key="v_louv_cluster">4</data>
+      <data key="v_leid_cluster">9</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.0025706940874036</data>
+      <data key="v_closeness_norm">0.215938303341902</data>
+      <data key="v_closeness_weight_norm">0.340857757918224</data>
+      <data key="v_betweenness">62.0388888888889</data>
+      <data key="v_betweenness_norm">0.0177965831580289</data>
+      <data key="v_betweenness_weight_norm">0.0057372346528973</data>
+      <data key="v_eigen">0.309316258270103</data>
+      <data key="v_eigen_weight">0.345272867245036</data>
+      <data key="v_hub_rank">31.25</data>
+      <data key="v_hub_weight_rank">29.875</data>
+      <data key="v_hub_norm">0.253390462934762</data>
+      <data key="v_hub_weight_norm">0.217119661266253</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">60.56338028</data>
+    </node>
+    <node id="n49">
+      <data key="v_name">AngeloEnr2023_xylan_47_C06_OT13_TP14_vamb_5</data>
+      <data key="v_louv_cluster">4</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00274725274725275</data>
+      <data key="v_closeness_norm">0.230769230769231</data>
+      <data key="v_closeness_weight_norm">0.414480857057408</data>
+      <data key="v_betweenness">76.7626984126984</data>
+      <data key="v_betweenness_norm">0.0220202806691619</data>
+      <data key="v_betweenness_weight_norm">0.0206540447504303</data>
+      <data key="v_eigen">0.738252898215372</data>
+      <data key="v_eigen_weight">0.743113927228765</data>
+      <data key="v_hub_rank">55.625</data>
+      <data key="v_hub_weight_rank">58.5</data>
+      <data key="v_hub_norm">0.475016832221797</data>
+      <data key="v_hub_weight_norm">0.482350048442339</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">25.35211268</data>
+    </node>
+    <node id="n50">
+      <data key="v_name">AngeloEnr2023_xylan_48_C06_OT19_TP14_concoct_11</data>
+      <data key="v_louv_cluster">4</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.0026246719160105</data>
+      <data key="v_closeness_norm">0.220472440944882</data>
+      <data key="v_closeness_weight_norm">0.388322268728605</data>
+      <data key="v_betweenness">65.1123015873016</data>
+      <data key="v_betweenness_norm">0.0186782276498283</data>
+      <data key="v_betweenness_weight_norm">0.0186460126219162</data>
+      <data key="v_eigen">0.360631242764814</data>
+      <data key="v_eigen_weight">0.320878177311252</data>
+      <data key="v_hub_rank">34.25</data>
+      <data key="v_hub_weight_rank">39</data>
+      <data key="v_hub_norm">0.275076733994959</data>
+      <data key="v_hub_weight_norm">0.267942414639417</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">84.50704225</data>
+    </node>
+    <node id="n51">
+      <data key="v_name">AngeloEnr2023_xylan_51_C01_OT19_TP21_maxbin.017_sub</data>
+      <data key="v_louv_cluster">5</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00266666666666667</data>
+      <data key="v_closeness_norm">0.224</data>
+      <data key="v_closeness_weight_norm">0.349818295383023</data>
+      <data key="v_betweenness">113.217063492064</data>
+      <data key="v_betweenness_norm">0.032477642998297</data>
+      <data key="v_betweenness_weight_norm">0.00917957544463568</data>
+      <data key="v_eigen">0.118789845159941</data>
+      <data key="v_eigen_weight">0.292481746302876</data>
+      <data key="v_hub_rank">41.875</data>
+      <data key="v_hub_weight_rank">42</data>
+      <data key="v_hub_norm">0.321648892724465</data>
+      <data key="v_hub_weight_norm">0.299189487528351</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">19.71830986</data>
+    </node>
+    <node id="n52">
+      <data key="v_name">AngeloEnr2023_xylan_51_C01_OT19_TP21_metabat.18</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00285714285714286</data>
+      <data key="v_closeness_norm">0.24</data>
+      <data key="v_closeness_weight_norm">0.395627483823028</data>
+      <data key="v_betweenness">246.449023199023</data>
+      <data key="v_betweenness_norm">0.0706967938035064</data>
+      <data key="v_betweenness_weight_norm">0.0645438898450947</data>
+      <data key="v_eigen">0.114889482283528</data>
+      <data key="v_eigen_weight">0.12080125665337</data>
+      <data key="v_hub_rank">54.375</data>
+      <data key="v_hub_weight_rank">53.25</data>
+      <data key="v_hub_norm">0.39765404501179</data>
+      <data key="v_hub_weight_norm">0.363730635747445</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">true</data>
+      <data key="v_Occupancy">100</data>
+    </node>
+    <node id="n53">
+      <data key="v_name">AngeloEnr2023_xylan_53_C12_OT13_TP21_concoct_28</data>
+      <data key="v_louv_cluster">9</data>
+      <data key="v_leid_cluster">9</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00320512820512821</data>
+      <data key="v_closeness_norm">0.269230769230769</data>
+      <data key="v_closeness_weight_norm">0.496874550784703</data>
+      <data key="v_betweenness">283.611904761905</data>
+      <data key="v_betweenness_norm">0.0813574023987105</data>
+      <data key="v_betweenness_weight_norm">0.0929432013769363</data>
+      <data key="v_eigen">0.333434728912667</data>
+      <data key="v_eigen_weight">0.0807941696535311</data>
+      <data key="v_hub_rank">67.75</data>
+      <data key="v_hub_weight_rank">62.5</data>
+      <data key="v_hub_norm">0.515765373349938</data>
+      <data key="v_hub_weight_norm">0.476219834566799</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">33.8028169</data>
+    </node>
+    <node id="n54">
+      <data key="v_name">AngeloEnr2023_xylan_54_C12_OT19_TP21_maxbin.006</data>
+      <data key="v_louv_cluster">6</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">1</data>
+      <data key="v_degree_norm">0.0119047619047619</data>
+      <data key="v_closeness">0.00218340611353712</data>
+      <data key="v_closeness_norm">0.183406113537118</data>
+      <data key="v_closeness_weight_norm">0.300051743136452</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.0162983776994075</data>
+      <data key="v_eigen_weight">0.0146444062318344</data>
+      <data key="v_hub_rank">5.25</data>
+      <data key="v_hub_weight_rank">6.25</data>
+      <data key="v_hub_norm">0.0599964451534303</data>
+      <data key="v_hub_weight_norm">0.0501066222303768</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">85.91549296</data>
+    </node>
+    <node id="n55">
+      <data key="v_name">AngeloEnr2023_xylan_59_C02_OT13_TP21_concoct_15</data>
+      <data key="v_louv_cluster">3</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">1</data>
+      <data key="v_degree_norm">0.0119047619047619</data>
+      <data key="v_closeness">0.0021978021978022</data>
+      <data key="v_closeness_norm">0.184615384615385</data>
+      <data key="v_closeness_weight_norm">0.333495095520617</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.0478676851858001</data>
+      <data key="v_eigen_weight">0.0115943829449011</data>
+      <data key="v_hub_rank">6.75</data>
+      <data key="v_hub_weight_rank">7</data>
+      <data key="v_hub_norm">0.0699660553510249</data>
+      <data key="v_hub_weight_norm">0.0782997836552603</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">56.33802817</data>
+    </node>
+    <node id="n56">
+      <data key="v_name">AngeloEnr2023_xylan_64_C05_OT07_TP21_concoct_16</data>
+      <data key="v_louv_cluster">7</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00292397660818713</data>
+      <data key="v_closeness_norm">0.245614035087719</data>
+      <data key="v_closeness_weight_norm">0.428254287441094</data>
+      <data key="v_betweenness">270.620238095238</data>
+      <data key="v_betweenness_norm">0.0776305903887659</data>
+      <data key="v_betweenness_weight_norm">0.0717154331612163</data>
+      <data key="v_eigen">0.258644123009993</data>
+      <data key="v_eigen_weight">0.117570048027784</data>
+      <data key="v_hub_rank">63</data>
+      <data key="v_hub_weight_rank">57.5</data>
+      <data key="v_hub_norm">0.452309845880581</data>
+      <data key="v_hub_weight_norm">0.399974097617457</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">36.61971831</data>
+    </node>
+    <node id="n57">
+      <data key="v_name">AngeloEnr2023_xylan_68_C08_OT13_TP21_concoct_22</data>
+      <data key="v_louv_cluster">8</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00240963855421687</data>
+      <data key="v_closeness_norm">0.202409638554217</data>
+      <data key="v_closeness_weight_norm">0.360783872915218</data>
+      <data key="v_betweenness">83</data>
+      <data key="v_betweenness_norm">0.0238095238095238</data>
+      <data key="v_betweenness_weight_norm">0.0238095238095238</data>
+      <data key="v_eigen">0.120307066665173</data>
+      <data key="v_eigen_weight">0.0420702019652051</data>
+      <data key="v_hub_rank">24.625</data>
+      <data key="v_hub_weight_rank">24.125</data>
+      <data key="v_hub_norm">0.190979088694047</data>
+      <data key="v_hub_weight_norm">0.180468937141898</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">46.47887324</data>
+    </node>
+    <node id="n58">
+      <data key="v_name">AngeloEnr2023_xylan_70_C06_OT07_TP21_spades_maxbin.020</data>
+      <data key="v_louv_cluster">4</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00321543408360129</data>
+      <data key="v_closeness_norm">0.270096463022508</data>
+      <data key="v_closeness_weight_norm">0.490737820371382</data>
+      <data key="v_betweenness">360.123504273504</data>
+      <data key="v_betweenness_norm">0.103305652402038</data>
+      <data key="v_betweenness_weight_norm">0.133103843947217</data>
+      <data key="v_eigen">0.398119424482458</data>
+      <data key="v_eigen_weight">0.117736179189157</data>
+      <data key="v_hub_rank">70.5</data>
+      <data key="v_hub_weight_rank">65.5</data>
+      <data key="v_hub_norm">0.562209347814007</data>
+      <data key="v_hub_weight_norm">0.529472311244841</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">18.30985915</data>
+    </node>
+    <node id="n59">
+      <data key="v_name">AngeloEnr2023_xylanedit_73_MCB_GL30_TRA_idba_concoct_15</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.0025974025974026</data>
+      <data key="v_closeness_norm">0.218181818181818</data>
+      <data key="v_closeness_weight_norm">0.353016851584079</data>
+      <data key="v_betweenness">87.440293040293</data>
+      <data key="v_betweenness_norm">0.0250832739645132</data>
+      <data key="v_betweenness_weight_norm">0.0177854274239816</data>
+      <data key="v_eigen">0.0755911326266068</data>
+      <data key="v_eigen_weight">0.0807141175719801</data>
+      <data key="v_hub_rank">30</data>
+      <data key="v_hub_weight_rank">29.75</data>
+      <data key="v_hub_norm">0.249646581840412</data>
+      <data key="v_hub_weight_norm">0.217713361171761</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">30.98591549</data>
+    </node>
+    <node id="n60">
+      <data key="v_name">AngeloEnr2023_xylanedit_73_MCB_GL30_TRA_idba_concoct_24</data>
+      <data key="v_louv_cluster">5</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">6</data>
+      <data key="v_degree_norm">0.0714285714285714</data>
+      <data key="v_closeness">0.00271739130434783</data>
+      <data key="v_closeness_norm">0.228260869565217</data>
+      <data key="v_closeness_weight_norm">0.39146587787868</data>
+      <data key="v_betweenness">351.154365079365</data>
+      <data key="v_betweenness_norm">0.100732749592474</data>
+      <data key="v_betweenness_weight_norm">0.093516924842226</data>
+      <data key="v_eigen">0.161532995090575</data>
+      <data key="v_eigen_weight">0.357717441615608</data>
+      <data key="v_hub_rank">62.125</data>
+      <data key="v_hub_weight_rank">67.375</data>
+      <data key="v_hub_norm">0.512251929856386</data>
+      <data key="v_hub_weight_norm">0.538477242267686</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">16.90140845</data>
+    </node>
+    <node id="n61">
+      <data key="v_name">AngeloEnr2023_xylan_39_C09_OT19_TP14_spades_vamb_16</data>
+      <data key="v_louv_cluster">1</data>
+      <data key="v_leid_cluster">7</data>
+      <data key="v_degree">6</data>
+      <data key="v_degree_norm">0.0714285714285714</data>
+      <data key="v_closeness">0.00340136054421769</data>
+      <data key="v_closeness_norm">0.285714285714286</data>
+      <data key="v_closeness_weight_norm">0.498698982142643</data>
+      <data key="v_betweenness">599.54652014652</data>
+      <data key="v_betweenness_norm">0.17198695357043</data>
+      <data key="v_betweenness_weight_norm">0.186460126219162</data>
+      <data key="v_eigen">0.544508209262136</data>
+      <data key="v_eigen_weight">0.204745821368866</data>
+      <data key="v_hub_rank">80.375</data>
+      <data key="v_hub_weight_rank">77.875</data>
+      <data key="v_hub_norm">0.798545194901334</data>
+      <data key="v_hub_weight_norm">0.707026976718721</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">16.90140845</data>
+    </node>
+    <node id="n62">
+      <data key="v_name">AngeloEnr2023_xylanedit_77_MCA_GL30_TRB_concoct_27</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00298507462686567</data>
+      <data key="v_closeness_norm">0.250746268656716</data>
+      <data key="v_closeness_weight_norm">0.440322026204318</data>
+      <data key="v_betweenness">289.715231990232</data>
+      <data key="v_betweenness_norm">0.083108213422327</data>
+      <data key="v_betweenness_weight_norm">0.0763052208835341</data>
+      <data key="v_eigen">0.155607820601262</data>
+      <data key="v_eigen_weight">0.107673298371663</data>
+      <data key="v_hub_rank">62.25</data>
+      <data key="v_hub_weight_rank">58.75</data>
+      <data key="v_hub_norm">0.442235877001522</data>
+      <data key="v_hub_weight_norm">0.413573779597046</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">true</data>
+      <data key="v_Occupancy">100</data>
+    </node>
+    <node id="n63">
+      <data key="v_name">AngeloEnr2023_xylan_65_C05_OT13_TP21_spades_concoct_29</data>
+      <data key="v_louv_cluster">6</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00266666666666667</data>
+      <data key="v_closeness_norm">0.224</data>
+      <data key="v_closeness_weight_norm">0.378455681316792</data>
+      <data key="v_betweenness">146.497619047619</data>
+      <data key="v_betweenness_norm">0.0420245608283474</data>
+      <data key="v_betweenness_weight_norm">0.0329890992541595</data>
+      <data key="v_eigen">0.0643951223096473</data>
+      <data key="v_eigen_weight">0.0519870311588086</data>
+      <data key="v_hub_rank">34.625</data>
+      <data key="v_hub_weight_rank">33.5</data>
+      <data key="v_hub_norm">0.278812038207699</data>
+      <data key="v_hub_weight_norm">0.251193804831815</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">true</data>
+      <data key="v_Occupancy">100</data>
+    </node>
+    <node id="n64">
+      <data key="v_name">AngeloEnr2023_xylanedit_73_MCB_GL30_TRA_idba_concoct_10</data>
+      <data key="v_louv_cluster">5</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00268817204301075</data>
+      <data key="v_closeness_norm">0.225806451612903</data>
+      <data key="v_closeness_weight_norm">0.350578258859432</data>
+      <data key="v_betweenness">77.4218253968254</data>
+      <data key="v_betweenness_norm">0.0222093589778616</data>
+      <data key="v_betweenness_weight_norm">0.00545037292025244</data>
+      <data key="v_eigen">0.0868373655444364</data>
+      <data key="v_eigen_weight">0.133668295650904</data>
+      <data key="v_hub_rank">27.875</data>
+      <data key="v_hub_weight_rank">24.375</data>
+      <data key="v_hub_norm">0.219887788734421</data>
+      <data key="v_hub_weight_norm">0.172082970893716</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">29.57746479</data>
+    </node>
+    <node id="n65">
+      <data key="v_name">AngeloEnr2023_xylanedit_79_MCA_4C_TRA_concoct_16</data>
+      <data key="v_louv_cluster">5</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">1</data>
+      <data key="v_degree_norm">0.0119047619047619</data>
+      <data key="v_closeness">0.00188323917137476</data>
+      <data key="v_closeness_norm">0.15819209039548</data>
+      <data key="v_closeness_weight_norm">0.263175133098387</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.0148721006488794</data>
+      <data key="v_eigen_weight">0.032145748086209</data>
+      <data key="v_hub_rank">4.25</data>
+      <data key="v_hub_weight_rank">6.75</data>
+      <data key="v_hub_norm">0.0171633659779823</data>
+      <data key="v_hub_weight_norm">0.0225671234506473</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">38.02816901</data>
+    </node>
+    <node id="n66">
+      <data key="v_name">AngeloEnr2023_xylanedit_80_MCA_4C_TRB_concoct_0</data>
+      <data key="v_louv_cluster">6</data>
+      <data key="v_leid_cluster">4</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00208768267223382</data>
+      <data key="v_closeness_norm">0.175365344467641</data>
+      <data key="v_closeness_weight_norm">0.310975744457638</data>
+      <data key="v_betweenness">83</data>
+      <data key="v_betweenness_norm">0.0238095238095238</data>
+      <data key="v_betweenness_weight_norm">0.0238095238095238</data>
+      <data key="v_eigen">0.0200157772304405</data>
+      <data key="v_eigen_weight">0.0107514257547429</data>
+      <data key="v_hub_rank">15.625</data>
+      <data key="v_hub_weight_rank">16.875</data>
+      <data key="v_hub_norm">0.120220693910295</data>
+      <data key="v_hub_weight_norm">0.129480787668522</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">98.5915493</data>
+    </node>
+    <node id="n67">
+      <data key="v_name">AngeloEnr2023_xylanedit_76_MCA_GL30_TRA_vamb_166</data>
+      <data key="v_louv_cluster">5</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00254452926208651</data>
+      <data key="v_closeness_norm">0.213740458015267</data>
+      <data key="v_closeness_weight_norm">0.369106842422701</data>
+      <data key="v_betweenness">72.3333333333333</data>
+      <data key="v_betweenness_norm">0.0207496653279786</data>
+      <data key="v_betweenness_weight_norm">0.01061388410786</data>
+      <data key="v_eigen">0.124206273767735</data>
+      <data key="v_eigen_weight">0.256020046455647</data>
+      <data key="v_hub_rank">36.625</data>
+      <data key="v_hub_weight_rank">44.75</data>
+      <data key="v_hub_norm">0.290374086976887</data>
+      <data key="v_hub_weight_norm">0.308502022293073</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">21.12676056</data>
+    </node>
+    <node id="n68">
+      <data key="v_name">AngeloEnr2023_xylanedit_75_MCB_GL30_TRC_idba_concoct_2</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00254452926208651</data>
+      <data key="v_closeness_norm">0.213740458015267</data>
+      <data key="v_closeness_weight_norm">0.354275137045426</data>
+      <data key="v_betweenness">62.3948412698413</data>
+      <data key="v_betweenness_norm">0.017898692274768</data>
+      <data key="v_betweenness_weight_norm">0.0180722891566265</data>
+      <data key="v_eigen">0.0790615492058785</data>
+      <data key="v_eigen_weight">0.0796319597872386</data>
+      <data key="v_hub_rank">26.625</data>
+      <data key="v_hub_weight_rank">30</data>
+      <data key="v_hub_norm">0.233631604149757</data>
+      <data key="v_hub_weight_norm">0.21888345728696</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">94.36619718</data>
+    </node>
+    <node id="n69">
+      <data key="v_name">AngeloEnr2023_xylan_55_C11_OT07_TP21_metabat.15</data>
+      <data key="v_louv_cluster">9</data>
+      <data key="v_leid_cluster">9</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00291545189504373</data>
+      <data key="v_closeness_norm">0.244897959183673</data>
+      <data key="v_closeness_weight_norm">0.436211280251782</data>
+      <data key="v_betweenness">192.695238095238</data>
+      <data key="v_betweenness_norm">0.0552768898724148</data>
+      <data key="v_betweenness_weight_norm">0.0671256454388985</data>
+      <data key="v_eigen">0.122011783997059</data>
+      <data key="v_eigen_weight">0.05682500315269</data>
+      <data key="v_hub_rank">44.125</data>
+      <data key="v_hub_weight_rank">43.625</data>
+      <data key="v_hub_norm">0.304175313594591</data>
+      <data key="v_hub_weight_norm">0.302653120362105</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">18.30985915</data>
+    </node>
+    <node id="n70">
+      <data key="v_name">AngeloEnr2023_xylanedit_80_MCA_4C_TRB_metabat.25</data>
+      <data key="v_louv_cluster">5</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00271739130434783</data>
+      <data key="v_closeness_norm">0.228260869565217</data>
+      <data key="v_closeness_weight_norm">0.388698955839684</data>
+      <data key="v_betweenness">121.957142857143</data>
+      <data key="v_betweenness_norm">0.0349848373084174</data>
+      <data key="v_betweenness_weight_norm">0.0398737808376363</data>
+      <data key="v_eigen">0.0967637348842238</data>
+      <data key="v_eigen_weight">0.154626991913662</data>
+      <data key="v_hub_rank">38.25</data>
+      <data key="v_hub_weight_rank">43.5</data>
+      <data key="v_hub_norm">0.284907510267772</data>
+      <data key="v_hub_weight_norm">0.294271344577667</data>
+      <data key="v_Phylum">p__Armatimonadota</data>
+      <data key="v_Class">c__Armatimonadia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">21.12676056</data>
+    </node>
+    <node id="n71">
+      <data key="v_name">AngeloEnr2023_xylan_66_C05_OT19_TP21_vamb_16</data>
+      <data key="v_louv_cluster">3</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00268817204301075</data>
+      <data key="v_closeness_norm">0.225806451612903</data>
+      <data key="v_closeness_weight_norm">0.399131677810019</data>
+      <data key="v_betweenness">101.242857142857</data>
+      <data key="v_betweenness_norm">0.0290427014179166</data>
+      <data key="v_betweenness_weight_norm">0.0252438324727481</data>
+      <data key="v_eigen">0.18912590560049</data>
+      <data key="v_eigen_weight">0.0576311484043926</data>
+      <data key="v_hub_rank">41</data>
+      <data key="v_hub_weight_rank">37.75</data>
+      <data key="v_hub_norm">0.296202229484833</data>
+      <data key="v_hub_weight_norm">0.261006456034818</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">25.35211268</data>
+    </node>
+    <node id="n72">
+      <data key="v_name">AngeloEnr2023_xylan_12_C02_OT19_TP07_metabat.21</data>
+      <data key="v_louv_cluster">1</data>
+      <data key="v_leid_cluster">7</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00274725274725275</data>
+      <data key="v_closeness_norm">0.230769230769231</data>
+      <data key="v_closeness_weight_norm">0.376601250261396</data>
+      <data key="v_betweenness">91.206746031746</data>
+      <data key="v_betweenness_norm">0.0261637251955668</data>
+      <data key="v_betweenness_weight_norm">0.00745840504876649</data>
+      <data key="v_eigen">0.465442267228441</data>
+      <data key="v_eigen_weight">0.461600574935532</data>
+      <data key="v_hub_rank">48.625</data>
+      <data key="v_hub_weight_rank">42.25</data>
+      <data key="v_hub_norm">0.370224359213564</data>
+      <data key="v_hub_weight_norm">0.321041345302769</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Actinomycetia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">33.8028169</data>
+    </node>
+    <node id="n73">
+      <data key="v_name">AngeloEnr2023_xylan_18_C05_OT19_TP07_spades_maxbin.017</data>
+      <data key="v_louv_cluster">1</data>
+      <data key="v_leid_cluster">7</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00263157894736842</data>
+      <data key="v_closeness_norm">0.221052631578947</data>
+      <data key="v_closeness_weight_norm">0.390163871442503</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.254546427543298</data>
+      <data key="v_eigen_weight">0.147445539566072</data>
+      <data key="v_hub_rank">27.5</data>
+      <data key="v_hub_weight_rank">28.125</data>
+      <data key="v_hub_norm">0.224946457517444</data>
+      <data key="v_hub_weight_norm">0.203127320060502</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Gammaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">23.94366197</data>
+    </node>
+    <node id="n74">
+      <data key="v_name">AngeloEnr2023_xylan_44_C08_OT13_TP14_metabat.21_sub</data>
+      <data key="v_louv_cluster">8</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">5</data>
+      <data key="v_degree_norm">0.0595238095238095</data>
+      <data key="v_closeness">0.00260416666666667</data>
+      <data key="v_closeness_norm">0.21875</data>
+      <data key="v_closeness_weight_norm">0.392781662184107</data>
+      <data key="v_betweenness">149.540873015873</data>
+      <data key="v_betweenness_norm">0.0428975539345591</data>
+      <data key="v_betweenness_weight_norm">0.0407343660355709</data>
+      <data key="v_eigen">0.831518295689206</data>
+      <data key="v_eigen_weight">0.562207410628859</data>
+      <data key="v_hub_rank">59</data>
+      <data key="v_hub_weight_rank">61.25</data>
+      <data key="v_hub_norm">0.547201520035871</data>
+      <data key="v_hub_weight_norm">0.484477337445227</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">56.33802817</data>
+    </node>
+    <node id="n75">
+      <data key="v_name">AngeloEnr2023_xylan_48_C06_OT19_TP14_concoct_26</data>
+      <data key="v_louv_cluster">2</data>
+      <data key="v_leid_cluster">8</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.0026246719160105</data>
+      <data key="v_closeness_norm">0.220472440944882</data>
+      <data key="v_closeness_weight_norm">0.348122920526216</data>
+      <data key="v_betweenness">107.943070818071</data>
+      <data key="v_betweenness_norm">0.0309647363218792</data>
+      <data key="v_betweenness_weight_norm">0.0218014916810098</data>
+      <data key="v_eigen">0.194938619388472</data>
+      <data key="v_eigen_weight">0.258128055559977</data>
+      <data key="v_hub_rank">34.25</data>
+      <data key="v_hub_weight_rank">33.875</data>
+      <data key="v_hub_norm">0.249526754328346</data>
+      <data key="v_hub_weight_norm">0.221260131042273</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">38.02816901</data>
+    </node>
+    <node id="n76">
+      <data key="v_name">AngeloEnr2023_xylan_15_C09_OT19_TP07_spades_concoct_4</data>
+      <data key="v_louv_cluster">6</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">1</data>
+      <data key="v_degree_norm">0.0119047619047619</data>
+      <data key="v_closeness">0.00232018561484919</data>
+      <data key="v_closeness_norm">0.194895591647332</data>
+      <data key="v_closeness_weight_norm">0.394035846263419</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.0454889011242363</data>
+      <data key="v_eigen_weight">0.0044965728206162</data>
+      <data key="v_hub_rank">8</data>
+      <data key="v_hub_weight_rank">14.5</data>
+      <data key="v_hub_norm">0.0866860218704558</data>
+      <data key="v_hub_weight_norm">0.128940767235691</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">60.56338028</data>
+    </node>
+    <node id="n77">
+      <data key="v_name">AngeloEnr2023_xylan_62_C09_OT13_TP21_spades_maxbin.006</data>
+      <data key="v_louv_cluster">9</data>
+      <data key="v_leid_cluster">9</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.00280112044817927</data>
+      <data key="v_closeness_norm">0.235294117647059</data>
+      <data key="v_closeness_weight_norm">0.398866968626619</data>
+      <data key="v_betweenness">121.633333333333</data>
+      <data key="v_betweenness_norm">0.0348919487473704</data>
+      <data key="v_betweenness_weight_norm">0.0137693631669535</data>
+      <data key="v_eigen">0.222112939767603</data>
+      <data key="v_eigen_weight">0.178916952908789</data>
+      <data key="v_hub_rank">46.5</data>
+      <data key="v_hub_weight_rank">43.5</data>
+      <data key="v_hub_norm">0.328130747906173</data>
+      <data key="v_hub_weight_norm">0.277129054765085</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">61.97183099</data>
+    </node>
+    <node id="n78">
+      <data key="v_name">AngeloEnr2023_xylan_63_C09_OT19_TP21_spades_maxbin.017</data>
+      <data key="v_louv_cluster">9</data>
+      <data key="v_leid_cluster">9</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00263157894736842</data>
+      <data key="v_closeness_norm">0.221052631578947</data>
+      <data key="v_closeness_weight_norm">0.406654470203076</data>
+      <data key="v_betweenness">32.2611111111111</data>
+      <data key="v_betweenness_norm">0.00925447823038185</data>
+      <data key="v_betweenness_weight_norm">0.0215146299483649</data>
+      <data key="v_eigen">0.143825128128516</data>
+      <data key="v_eigen_weight">0.040866743826078</data>
+      <data key="v_hub_rank">27.5</data>
+      <data key="v_hub_weight_rank">30.375</data>
+      <data key="v_hub_norm">0.20924009637918</data>
+      <data key="v_hub_weight_norm">0.217069322652546</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">76.05633803</data>
+    </node>
+    <node id="n79">
+      <data key="v_name">AngeloEnr2023_xylan_42_C05_OT19_TP14_spades_concoct_25_sub</data>
+      <data key="v_louv_cluster">6</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00251256281407035</data>
+      <data key="v_closeness_norm">0.21105527638191</data>
+      <data key="v_closeness_weight_norm">0.363062239033712</data>
+      <data key="v_betweenness">41.5190476190476</data>
+      <data key="v_betweenness_norm">0.0119102259377647</data>
+      <data key="v_betweenness_weight_norm">0.00803212851405622</data>
+      <data key="v_eigen">0.0599656608634539</data>
+      <data key="v_eigen_weight">0.0317981108741069</data>
+      <data key="v_hub_rank">18</data>
+      <data key="v_hub_weight_rank">19.625</data>
+      <data key="v_hub_norm">0.174803874716349</data>
+      <data key="v_hub_weight_norm">0.160497823102669</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">83.09859155</data>
+    </node>
+    <node id="n80">
+      <data key="v_name">AngeloEnr2023_xylan_72_C06_OT19_TP21_maxbin.014</data>
+      <data key="v_louv_cluster">3</data>
+      <data key="v_leid_cluster">3</data>
+      <data key="v_degree">2</data>
+      <data key="v_degree_norm">0.0238095238095238</data>
+      <data key="v_closeness">0.00268096514745308</data>
+      <data key="v_closeness_norm">0.225201072386059</data>
+      <data key="v_closeness_weight_norm">0.399987380243047</data>
+      <data key="v_betweenness">43.4261904761905</data>
+      <data key="v_betweenness_norm">0.0124573122421659</data>
+      <data key="v_betweenness_weight_norm">0.00717154331612163</data>
+      <data key="v_eigen">0.122695063204225</data>
+      <data key="v_eigen_weight">0.0316323102262052</data>
+      <data key="v_hub_rank">28.125</data>
+      <data key="v_hub_weight_rank">25.125</data>
+      <data key="v_hub_norm">0.215111790882679</data>
+      <data key="v_hub_weight_norm">0.191373310182947</data>
+      <data key="v_Phylum">p__Actinobacteriota</data>
+      <data key="v_Class">c__Actinomycetia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">80.28169014</data>
+    </node>
+    <node id="n81">
+      <data key="v_name">AngeloEnr2023_xylan_70_C06_OT07_TP21_spades_concoct_34</data>
+      <data key="v_louv_cluster">4</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">6</data>
+      <data key="v_degree_norm">0.0714285714285714</data>
+      <data key="v_closeness">0.00269541778975741</data>
+      <data key="v_closeness_norm">0.226415094339623</data>
+      <data key="v_closeness_weight_norm">0.385433151473876</data>
+      <data key="v_betweenness">279.580158730159</data>
+      <data key="v_betweenness_norm">0.0802008487464597</data>
+      <data key="v_betweenness_weight_norm">0.0585197934595525</data>
+      <data key="v_eigen">1</data>
+      <data key="v_eigen_weight">1</data>
+      <data key="v_hub_rank">70.75</data>
+      <data key="v_hub_weight_rank">66.125</data>
+      <data key="v_hub_norm">0.692948653189234</data>
+      <data key="v_hub_weight_norm">0.651474691048885</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">38.02816901</data>
+    </node>
+    <node id="n82">
+      <data key="v_name">AngeloEnr2023_xylan_66_C05_OT19_TP21_metabat.15</data>
+      <data key="v_louv_cluster">7</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">4</data>
+      <data key="v_degree_norm">0.0476190476190476</data>
+      <data key="v_closeness">0.00293255131964809</data>
+      <data key="v_closeness_norm">0.24633431085044</data>
+      <data key="v_closeness_weight_norm">0.435792445293757</data>
+      <data key="v_betweenness">264.930158730159</data>
+      <data key="v_betweenness_norm">0.0759983243632125</data>
+      <data key="v_betweenness_weight_norm">0.0926563396442915</data>
+      <data key="v_eigen">0.424859174012417</data>
+      <data key="v_eigen_weight">0.200430850863989</data>
+      <data key="v_hub_rank">65.5</data>
+      <data key="v_hub_weight_rank">65.25</data>
+      <data key="v_hub_norm">0.493151767284412</data>
+      <data key="v_hub_weight_norm">0.4529992797427</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">38.02816901</data>
+    </node>
+    <node id="n83">
+      <data key="v_name">AngeloEnr2023_xylan_70_C06_OT07_TP21_spades_metabat.28</data>
+      <data key="v_louv_cluster">4</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">3</data>
+      <data key="v_degree_norm">0.0357142857142857</data>
+      <data key="v_closeness">0.0028328611898017</data>
+      <data key="v_closeness_norm">0.237960339943343</data>
+      <data key="v_closeness_weight_norm">0.447793145390765</data>
+      <data key="v_betweenness">133.58137973138</data>
+      <data key="v_betweenness_norm">0.0383193860388353</data>
+      <data key="v_betweenness_weight_norm">0.0547905909351692</data>
+      <data key="v_eigen">0.51032027698396</data>
+      <data key="v_eigen_weight">0.406952579979446</data>
+      <data key="v_hub_rank">54.125</data>
+      <data key="v_hub_weight_rank">60.75</data>
+      <data key="v_hub_norm">0.409527691969879</data>
+      <data key="v_hub_weight_norm">0.427071153162441</data>
+      <data key="v_Phylum">p__Proteobacteria</data>
+      <data key="v_Class">c__Alphaproteobacteria</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">15.49295775</data>
+    </node>
+    <node id="n84">
+      <data key="v_name">AngeloEnr2023_xylanedit_80_MCA_4C_TRB_metabat.6</data>
+      <data key="v_louv_cluster">8</data>
+      <data key="v_leid_cluster">10</data>
+      <data key="v_degree">1</data>
+      <data key="v_degree_norm">0.0119047619047619</data>
+      <data key="v_closeness">0.00200803212851406</data>
+      <data key="v_closeness_norm">0.168674698795181</data>
+      <data key="v_closeness_weight_norm">0.290004293602039</data>
+      <data key="v_betweenness">0</data>
+      <data key="v_betweenness_norm">0</data>
+      <data key="v_betweenness_weight_norm">0</data>
+      <data key="v_eigen">0.0304496667152543</data>
+      <data key="v_eigen_weight">0.0116113064277933</data>
+      <data key="v_hub_rank">5.5</data>
+      <data key="v_hub_weight_rank">5.5</data>
+      <data key="v_hub_norm">0.0387362360016738</data>
+      <data key="v_hub_weight_norm">0.0406454010926146</data>
+      <data key="v_Phylum">p__Bacteroidota</data>
+      <data key="v_Class">c__Bacteroidia</data>
+      <data key="v_Core_MB">false</data>
+      <data key="v_Occupancy">69.01408451</data>
+    </node>
+    <edge source="n0" target="n61">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.719954590418432</data>
+      <data key="e_Asso">0.343623997943872</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n1" target="n2">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.828816511032379</data>
+      <data key="e_Asso">0.35760614015329</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n1" target="n43">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.635595622206769</data>
+      <data key="e_Asso">0.079149670628494</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n1" target="n58">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.395893544768606</data>
+      <data key="e_Asso">0.00474934504484489</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n1" target="n62">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.641259707253541</data>
+      <data key="e_Asso">0.0556415873695735</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n2" target="n43">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.755846335765648</data>
+      <data key="e_Asso">0.0875896254975389</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n2" target="n52">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.807963501232396</data>
+      <data key="e_Asso">0.208397609798684</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n2" target="n63">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.821926466401271</data>
+      <data key="e_Asso">0.353147216499024</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n3" target="n7">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.549816340525354</data>
+      <data key="e_Asso">0.0631454832837293</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n4" target="n23">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.632605234191804</data>
+      <data key="e_Asso">0.179292114713078</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n4" target="n58">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.43222033833084</data>
+      <data key="e_Asso">0.000547624971751315</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n5" target="n22">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.611186894273352</data>
+      <data key="e_Asso">0.0392713963194776</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n5" target="n26">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.592268355600575</data>
+      <data key="e_Asso">0.0892193826552012</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n5" target="n38">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.677727397843485</data>
+      <data key="e_Asso">0.102339497370214</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n6" target="n16">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.601305133138721</data>
+      <data key="e_Asso">0.151015928385532</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n6" target="n36">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.589020317072022</data>
+      <data key="e_Asso">0.108980563358506</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n7" target="n9">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.568907277083579</data>
+      <data key="e_Asso">0.0995809449824269</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n7" target="n40">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.555475181451399</data>
+      <data key="e_Asso">0.0162073321773828</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n8" target="n10">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.756185460670391</data>
+      <data key="e_Asso">0.114892402270515</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n8" target="n60">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.680194260245414</data>
+      <data key="e_Asso">0.0100211335649724</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n9" target="n61">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.60684831225102</data>
+      <data key="e_Asso">0.0250321077706182</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n9" target="n64">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.89509917</data>
+      <data key="e_Asso">0.590692889133435</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n9" target="n62">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.585176474233878</data>
+      <data key="e_Asso">0.0232834491896557</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n10" target="n60">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.820006653583123</data>
+      <data key="e_Asso">0.2043138761859</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n10" target="n65">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.468969631306209</data>
+      <data key="e_Asso">0.0216455716728246</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n11" target="n43">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.496307229425664</data>
+      <data key="e_Asso">0.0394244264140003</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n11" target="n62">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.546766990818971</data>
+      <data key="e_Asso">0.0316896044948137</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n11" target="n66">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.554705279730122</data>
+      <data key="e_Asso">0.0945721929870706</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n12" target="n40">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.624590053857081</data>
+      <data key="e_Asso">0.12313534531007</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n12" target="n67">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.623825775563745</data>
+      <data key="e_Asso">0.0104123234497986</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n13" target="n24">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.678093351198853</data>
+      <data key="e_Asso">0.109700920315631</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n13" target="n60">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.583925836400358</data>
+      <data key="e_Asso">0.00210728453645226</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n13" target="n68">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.618408814588917</data>
+      <data key="e_Asso">0.107646086312888</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n14" target="n66">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.870731846644412</data>
+      <data key="e_Asso">0.493765640414853</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n15" target="n23">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.558730658628837</data>
+      <data key="e_Asso">0.0389101305110857</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n15" target="n28">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.53000557009616</data>
+      <data key="e_Asso">0.083146592768889</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n15" target="n42">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.554058040383574</data>
+      <data key="e_Asso">0.0958253484429488</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n15" target="n46">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.545533814415298</data>
+      <data key="e_Asso">0.0485442566082393</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n15" target="n53">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.44732287851072</data>
+      <data key="e_Asso">0.0259698165759658</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n15" target="n58">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.511981268430408</data>
+      <data key="e_Asso">0.124067297906907</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n16" target="n40">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.48065027142331</data>
+      <data key="e_Asso">0.00623735572001949</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n16" target="n69">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.491577300826934</data>
+      <data key="e_Asso">0.14597630864456</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n16" target="n60">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.557511028851465</data>
+      <data key="e_Asso">0.00323352752469558</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n16" target="n70">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.631384931002405</data>
+      <data key="e_Asso">0.107007096439184</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n17" target="n18">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.391671405527237</data>
+      <data key="e_Asso">0.0640601476664615</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n17" target="n45">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.688558581499653</data>
+      <data key="e_Asso">0.185119520400835</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n17" target="n56">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.670421975676096</data>
+      <data key="e_Asso">0.156186754840298</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n17" target="n71">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.545431421431666</data>
+      <data key="e_Asso">0.00159327935720346</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n18" target="n19">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.500839016635148</data>
+      <data key="e_Asso">0.0300039518641065</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n18" target="n20">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.83336986838909</data>
+      <data key="e_Asso">0.528122229560737</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n18" target="n23">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.558507215896562</data>
+      <data key="e_Asso">0.00713045991694222</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n18" target="n24">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.596168256107613</data>
+      <data key="e_Asso">0.0725664248105129</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n18" target="n72">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.758368907144037</data>
+      <data key="e_Asso">0.0250252174730269</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n18" target="n73">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.549478654315421</data>
+      <data key="e_Asso">0.0251256743628105</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n19" target="n20">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.518876978086598</data>
+      <data key="e_Asso">0.0733225635630425</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n19" target="n25">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.363562899817681</data>
+      <data key="e_Asso">0.0152227344585008</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n19" target="n26">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.484277985524828</data>
+      <data key="e_Asso">0.0510781588829753</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n20" target="n72">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.795936473164927</data>
+      <data key="e_Asso">0.252829292901451</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n21" target="n35">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.621854582496838</data>
+      <data key="e_Asso">0.067302926288949</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n21" target="n74">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.691187071935478</data>
+      <data key="e_Asso">0.303430623038355</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n22" target="n72">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.767295692232016</data>
+      <data key="e_Asso">0.172160914353355</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n22" target="n37">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.618052581428083</data>
+      <data key="e_Asso">0.0825121352356944</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n22" target="n38">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.629188569124333</data>
+      <data key="e_Asso">0.0559434222974792</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n22" target="n75">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.847598280606146</data>
+      <data key="e_Asso">0.483844685822049</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n23" target="n46">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.593691869517057</data>
+      <data key="e_Asso">0.0123801914988566</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n24" target="n73">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.625780842506851</data>
+      <data key="e_Asso">0.10855653062431</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n25" target="n26">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.578200899807368</data>
+      <data key="e_Asso">0.142208445290334</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n25" target="n61">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.53207830155002</data>
+      <data key="e_Asso">0.0690387954812308</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n26" target="n37">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.544654857168711</data>
+      <data key="e_Asso">0.0715840884942613</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n26" target="n61">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.516880458912036</data>
+      <data key="e_Asso">0.0544152610795432</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n27" target="n76">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.326610270135225</data>
+      <data key="e_Asso">0.040055197245004</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n27" target="n31">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.350198844807327</data>
+      <data key="e_Asso">0.0263404134399132</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n27" target="n61">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.349611189146421</data>
+      <data key="e_Asso">0.00329166093129502</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n28" target="n61">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.693363362493853</data>
+      <data key="e_Asso">0.234865018829903</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n28" target="n53">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.460805946060273</data>
+      <data key="e_Asso">0.0572719834315556</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n28" target="n77">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.581453219207386</data>
+      <data key="e_Asso">0.00361520614256156</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n28" target="n78">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.454776864894447</data>
+      <data key="e_Asso">0.00874601335126132</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n29" target="n40">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.510680321454935</data>
+      <data key="e_Asso">0.0107071381246969</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n29" target="n44">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.604502222675079</data>
+      <data key="e_Asso">0.0828436293248686</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n30" target="n31">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.648316671910298</data>
+      <data key="e_Asso">0.186831849757864</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n30" target="n56">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.504905053211891</data>
+      <data key="e_Asso">0.0176821440508061</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n30" target="n63">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.527713339592428</data>
+      <data key="e_Asso">0.0298952599368145</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n31" target="n79">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.682979996882743</data>
+      <data key="e_Asso">0.168170015178878</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n31" target="n80">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.651625294446164</data>
+      <data key="e_Asso">0.0310756650129455</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n32" target="n35">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.617155614362691</data>
+      <data key="e_Asso">0.0168539020071576</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n32" target="n47">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.585898822654709</data>
+      <data key="e_Asso">0.054291379889002</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n32" target="n81">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.657705478966795</data>
+      <data key="e_Asso">0.0285334626879412</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n33" target="n34">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.598056243626007</data>
+      <data key="e_Asso">0.173922323383</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n33" target="n42">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.501708050927197</data>
+      <data key="e_Asso">0.000542401584548685</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n33" target="n47">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.758222209207689</data>
+      <data key="e_Asso">0.472502256222392</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n33" target="n74">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.530441103026635</data>
+      <data key="e_Asso">0.0039334864943624</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n33" target="n82">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.41366755941083</data>
+      <data key="e_Asso">0.00794953615255353</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n34" target="n42">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.583555115044118</data>
+      <data key="e_Asso">0.145560007223161</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n35" target="n47">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.642892510616844</data>
+      <data key="e_Asso">0.148191927603873</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n35" target="n74">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.591360941229086</data>
+      <data key="e_Asso">0.00974813911779962</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n35" target="n81">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.650778689691433</data>
+      <data key="e_Asso">0.149342966173067</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n36" target="n75">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.547667836307602</data>
+      <data key="e_Asso">0.0243441721750919</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n36" target="n59">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.77970632987805</data>
+      <data key="e_Asso">0.334925313021837</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n36" target="n68">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.540534346247072</data>
+      <data key="e_Asso">0.00279240778576365</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n37" target="n49">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.545221971462893</data>
+      <data key="e_Asso">0.044495004146952</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n38" target="n49">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.760935945238471</data>
+      <data key="e_Asso">0.379178724997705</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n38" target="n81">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.652209142174489</data>
+      <data key="e_Asso">0.0199499241435734</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n38" target="n83">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.58391296725751</data>
+      <data key="e_Asso">0.0525331605470714</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n39" target="n77">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.660014435421711</data>
+      <data key="e_Asso">0.104821350118869</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n39" target="n78">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.520800657342953</data>
+      <data key="e_Asso">0.0629062557601425</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n40" target="n67">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.546905797453733</data>
+      <data key="e_Asso">0.0321640428210811</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n41" target="n53">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.608276807200695</data>
+      <data key="e_Asso">0.0778818640576897</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n42" target="n57">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.593781808190269</data>
+      <data key="e_Asso">0.162217552936379</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n43" target="n79">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.701142979673078</data>
+      <data key="e_Asso">0.112009286594521</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n44" target="n74">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.557299188415541</data>
+      <data key="e_Asso">0.0707977164981587</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n44" target="n82">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.593258824732385</data>
+      <data key="e_Asso">0.192472062937421</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n45" target="n56">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.745604056193269</data>
+      <data key="e_Asso">0.346464061642015</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n46" target="n71">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.612472183899457</data>
+      <data key="e_Asso">0.0688868072208937</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n46" target="n80">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.551889439763242</data>
+      <data key="e_Asso">0.0958134159650829</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n47" target="n74">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.59013254566491</data>
+      <data key="e_Asso">0.0839477909189723</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n48" target="n77">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.910974592452657</data>
+      <data key="e_Asso">0.55762739500273</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n48" target="n81">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.693484027928633</data>
+      <data key="e_Asso">0.102630101241475</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n49" target="n81">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.695612632598793</data>
+      <data key="e_Asso">0.133936918744352</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n49" target="n83">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.604581939391765</data>
+      <data key="e_Asso">0.132700380583512</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n50" target="n82">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.444505080191484</data>
+      <data key="e_Asso">0.0228159232065492</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n50" target="n81">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.706867607501303</data>
+      <data key="e_Asso">0.185798837836162</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n51" target="n64">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.707038914190065</data>
+      <data key="e_Asso">0.00806107953606669</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n51" target="n60">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.903289475569192</data>
+      <data key="e_Asso">0.63898195844984</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n51" target="n67">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.759684441701689</data>
+      <data key="e_Asso">0.0138431706473489</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n51" target="n70">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.733347564428086</data>
+      <data key="e_Asso">0.00667680507023735</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n52" target="n59">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.591963215950422</data>
+      <data key="e_Asso">0.0351410803791671</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n52" target="n62">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.782086739595925</data>
+      <data key="e_Asso">0.32765306118943</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n52" target="n70">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.47614802901398</data>
+      <data key="e_Asso">0.00301033171013801</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n53" target="n69">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.6696857140247</data>
+      <data key="e_Asso">0.299229542363073</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n54" target="n63">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.698759761545402</data>
+      <data key="e_Asso">0.227273646757754</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n55" target="n71">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.499047062632515</data>
+      <data key="e_Asso">0.0623823891309446</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n56" target="n82">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.618201095218939</data>
+      <data key="e_Asso">0.107731920788305</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n57" target="n84">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.684632681376349</data>
+      <data key="e_Asso">0.262331343162027</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n58" target="n83">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.326128972265457</data>
+      <data key="e_Asso">0.000597355635472058</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n59" target="n68">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.476078071907165</data>
+      <data key="e_Asso">0.00847660393144087</data>
+      <data key="e_Agree">true</data>
+    </edge>
+    <edge source="n60" target="n67">
+      <data key="e_Type">Undirected</data>
+      <data key="e_Cor">0.751671209639704</data>
+      <data key="e_Asso">0.110887087202527</data>
+      <data key="e_Agree">true</data>
+    </edge>
+  </graph>
+</graphml>

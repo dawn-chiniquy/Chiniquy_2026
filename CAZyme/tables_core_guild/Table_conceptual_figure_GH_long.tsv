@@ -1,0 +1,73 @@
+Family	Genome	Phylum	Genus	Core_95	Frac_Pres_Exp	n_hits	Role	Polymer_step
+GH10	AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_metabat.16	p__Proteobacteria	g__BOG-938	TRUE	100	0	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH11	AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_metabat.16	p__Proteobacteria	g__BOG-938	TRUE	100	0	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH3	AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_metabat.16	p__Proteobacteria	g__BOG-938	TRUE	100	2	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH43	AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_metabat.16	p__Proteobacteria	g__BOG-938	TRUE	100	1	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH51	AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_metabat.16	p__Proteobacteria	g__BOG-938	TRUE	100	1	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_xylan_02_C01_OT13_TP07_spades_metabat.16	p__Proteobacteria	g__BOG-938	TRUE	100	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH10	AngeloEnr2023_lbgedit_82_MCC_GL30_TRA_spades_metabat.6	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	1	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH10	AngeloEnr2023_lbgedit_85_MCD_GL30_TRA_spades_concoct_13	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	1	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH10	AngeloEnr2023_xylan_51_C01_OT19_TP21_metabat.18	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	1	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH10	AngeloEnr2023_xylan_65_C05_OT13_TP21_spades_concoct_29	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	1	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH10	AngeloEnr2023_xylanedit_77_MCA_GL30_TRB_concoct_27	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	1	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH11	AngeloEnr2023_lbgedit_82_MCC_GL30_TRA_spades_metabat.6	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH11	AngeloEnr2023_lbgedit_85_MCD_GL30_TRA_spades_concoct_13	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH11	AngeloEnr2023_xylan_51_C01_OT19_TP21_metabat.18	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH11	AngeloEnr2023_xylan_65_C05_OT13_TP21_spades_concoct_29	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH11	AngeloEnr2023_xylanedit_77_MCA_GL30_TRB_concoct_27	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH3	AngeloEnr2023_lbgedit_82_MCC_GL30_TRA_spades_metabat.6	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	2	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH3	AngeloEnr2023_lbgedit_85_MCD_GL30_TRA_spades_concoct_13	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	2	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH3	AngeloEnr2023_xylan_51_C01_OT19_TP21_metabat.18	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	1	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH3	AngeloEnr2023_xylan_65_C05_OT13_TP21_spades_concoct_29	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	2	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH3	AngeloEnr2023_xylanedit_77_MCA_GL30_TRB_concoct_27	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	1	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH43	AngeloEnr2023_lbgedit_82_MCC_GL30_TRA_spades_metabat.6	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH43	AngeloEnr2023_lbgedit_85_MCD_GL30_TRA_spades_concoct_13	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH43	AngeloEnr2023_xylan_51_C01_OT19_TP21_metabat.18	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH43	AngeloEnr2023_xylan_65_C05_OT13_TP21_spades_concoct_29	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH43	AngeloEnr2023_xylanedit_77_MCA_GL30_TRB_concoct_27	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH51	AngeloEnr2023_lbgedit_82_MCC_GL30_TRA_spades_metabat.6	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH51	AngeloEnr2023_lbgedit_85_MCD_GL30_TRA_spades_concoct_13	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH51	AngeloEnr2023_xylan_51_C01_OT19_TP21_metabat.18	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	1	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH51	AngeloEnr2023_xylan_65_C05_OT13_TP21_spades_concoct_29	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH51	AngeloEnr2023_xylanedit_77_MCA_GL30_TRB_concoct_27	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_lbgedit_82_MCC_GL30_TRA_spades_metabat.6	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_lbgedit_85_MCD_GL30_TRA_spades_concoct_13	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_xylan_51_C01_OT19_TP21_metabat.18	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_xylan_65_C05_OT13_TP21_spades_concoct_29	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_xylanedit_77_MCA_GL30_TRB_concoct_27	p__Proteobacteria	g__Bradyrhizobium	TRUE	100	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH10	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_concoct_0	p__Proteobacteria	g__Mesorhizobium	TRUE	98.5915493	0	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH10	AngeloEnr2023_xylan_03_C01_OT19_TP07_spades_metabat.3	p__Proteobacteria	g__Mesorhizobium	TRUE	97.18309859	0	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH11	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_concoct_0	p__Proteobacteria	g__Mesorhizobium	TRUE	98.5915493	0	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH11	AngeloEnr2023_xylan_03_C01_OT19_TP07_spades_metabat.3	p__Proteobacteria	g__Mesorhizobium	TRUE	97.18309859	0	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH3	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_concoct_0	p__Proteobacteria	g__Mesorhizobium	TRUE	98.5915493	1	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH3	AngeloEnr2023_xylan_03_C01_OT19_TP07_spades_metabat.3	p__Proteobacteria	g__Mesorhizobium	TRUE	97.18309859	1	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH43	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_concoct_0	p__Proteobacteria	g__Mesorhizobium	TRUE	98.5915493	0	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH43	AngeloEnr2023_xylan_03_C01_OT19_TP07_spades_metabat.3	p__Proteobacteria	g__Mesorhizobium	TRUE	97.18309859	0	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH51	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_concoct_0	p__Proteobacteria	g__Mesorhizobium	TRUE	98.5915493	1	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH51	AngeloEnr2023_xylan_03_C01_OT19_TP07_spades_metabat.3	p__Proteobacteria	g__Mesorhizobium	TRUE	97.18309859	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_concoct_0	p__Proteobacteria	g__Mesorhizobium	TRUE	98.5915493	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_xylan_03_C01_OT19_TP07_spades_metabat.3	p__Proteobacteria	g__Mesorhizobium	TRUE	97.18309859	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH10	AngeloEnr2023_xylan_30_C12_OT19_TP14_concoct_5	p__Acidobacteriota	g__Terriglobus_A	TRUE	100	1	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH11	AngeloEnr2023_xylan_30_C12_OT19_TP14_concoct_5	p__Acidobacteriota	g__Terriglobus_A	TRUE	100	0	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH3	AngeloEnr2023_xylan_30_C12_OT19_TP14_concoct_5	p__Acidobacteriota	g__Terriglobus_A	TRUE	100	6	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH43	AngeloEnr2023_xylan_30_C12_OT19_TP14_concoct_5	p__Acidobacteriota	g__Terriglobus_A	TRUE	100	13	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH51	AngeloEnr2023_xylan_30_C12_OT19_TP14_concoct_5	p__Acidobacteriota	g__Terriglobus_A	TRUE	100	2	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_xylan_30_C12_OT19_TP14_concoct_5	p__Acidobacteriota	g__Terriglobus_A	TRUE	100	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH10	AngeloEnr2023_xylan_42_C05_OT19_TP14_spades_concoct_25_sub	p__Bacteroidota	g__Niastella	FALSE	83.09859155	1	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH10	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_metabat.6	p__Bacteroidota	g__Niastella	FALSE	69.01408451	2	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH10	AngeloEnr2023_xylan_68_C08_OT13_TP21_concoct_22	p__Bacteroidota	g__Niastella	FALSE	46.47887324	3	endo-β-1,4-xylanase (xylan backbone cleavage)	backbone endo-cleavage
+GH11	AngeloEnr2023_xylan_42_C05_OT19_TP14_spades_concoct_25_sub	p__Bacteroidota	g__Niastella	FALSE	83.09859155	1	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH11	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_metabat.6	p__Bacteroidota	g__Niastella	FALSE	69.01408451	0	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH11	AngeloEnr2023_xylan_68_C08_OT13_TP21_concoct_22	p__Bacteroidota	g__Niastella	FALSE	46.47887324	0	endo-β-1,4-xylanase (xylan backbone; GH11)	backbone endo-cleavage
+GH3	AngeloEnr2023_xylan_42_C05_OT19_TP14_spades_concoct_25_sub	p__Bacteroidota	g__Niastella	FALSE	83.09859155	12	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH3	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_metabat.6	p__Bacteroidota	g__Niastella	FALSE	69.01408451	12	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH3	AngeloEnr2023_xylan_68_C08_OT13_TP21_concoct_22	p__Bacteroidota	g__Niastella	FALSE	46.47887324	9	β-glucosidase / β-xylosidase (oligosaccharide cleanup)	oligosaccharide → monomers
+GH43	AngeloEnr2023_xylan_42_C05_OT19_TP14_spades_concoct_25_sub	p__Bacteroidota	g__Niastella	FALSE	83.09859155	13	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH43	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_metabat.6	p__Bacteroidota	g__Niastella	FALSE	69.01408451	11	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH43	AngeloEnr2023_xylan_68_C08_OT13_TP21_concoct_22	p__Bacteroidota	g__Niastella	FALSE	46.47887324	15	β-xylosidase / α-L-arabinofuranosidase (xylan debranching/exoglycosidase)	debranching / oligosaccharide
+GH51	AngeloEnr2023_xylan_42_C05_OT19_TP14_spades_concoct_25_sub	p__Bacteroidota	g__Niastella	FALSE	83.09859155	4	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH51	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_metabat.6	p__Bacteroidota	g__Niastella	FALSE	69.01408451	4	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH51	AngeloEnr2023_xylan_68_C08_OT13_TP21_concoct_22	p__Bacteroidota	g__Niastella	FALSE	46.47887324	4	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_xylan_42_C05_OT19_TP14_spades_concoct_25_sub	p__Bacteroidota	g__Niastella	FALSE	83.09859155	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_xylanedit_80_MCA_4C_TRB_metabat.6	p__Bacteroidota	g__Niastella	FALSE	69.01408451	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching
+GH62	AngeloEnr2023_xylan_68_C08_OT13_TP21_concoct_22	p__Bacteroidota	g__Niastella	FALSE	46.47887324	0	α-L-arabinofuranosidase (arabinoxylan debranching)	debranching

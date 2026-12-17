@@ -1,0 +1,248 @@
+---
+title: "new Enrichment Data Analysis Scripts "
+output: html_notebook
+---
+
+#####################
+#### iTagger Analyses
+#####################
+
+#### Raw data from 16S rRNA v4 amplicon datasets sequenced on the Illumina MiSeq platform
+#### with v3 chemistry were clustered using the iTagger pipeline (Tremblay et al2015) with default settings, 
+#### with the following exceptions: 1) samples with less than 500 reads were discarded, 2) a custom
+####  database comprised of dereplicated  Silva databases was used for taxonomic classification. 
+#### The resulting OTU table was processed with the bash script "cleanup_otu_table.sh" to remove chloroplast 
+#### and mitochondiral contaminants, and to reformat incomplete taxonomic assignments for use downstream use in 
+#### R. 
+
+
+```{r}
+#clears current global environment
+rm(list = ls())
+
+# Sets the main working directory containing your OTU table and mapping file.
+root_directory<-"./"
+setwd(root_directory)
+
+# Sources functions used in analysis 
+source("itag_diversity.R")
+library(plyr)
+
+farrowAndBall_palette <- c(
+  "#4d5b6a" #Stiffkey Blue
+  ,"#6a90b4" #Cook's Blue
+  ,"#599ec4" #ST Giles Blue
+  ,"#a1c5c8" #Blue Ground
+  ,"#7997a1" #Stone Blue
+  ,"#427e83" #Vardo
+  ,"#84b59c" #Arsenic
+  ,"#919f70" #Yeabridge Green
+  ,"#686a47" #Bancha
+  ,"#c8bd83" #Churlish Green
+  ,"#cb9e59" #India Yellow
+  ,"#ecc363" #Babouche
+  ,"#c57b67" #Red Earth
+  ,"#d65f3d" #Charlotte's Locks
+  ,"#a04344" #Incarnadine
+  ,"#bf7a8f" #Rangwali
+  ,"#8d8089" #Brassica
+  ,"#50414c" #Pelt
+  ,"#e5e0db" #Strong White
+  ,"#444546" #Off-Black
+)
+
+
+# Sets the RNG seed for rarifaction commands
+set.seed(42)
+
+get_OTU_tables("./20220916ASVtable.txt",minreadspersample=2000,
+               rarifycount=2000,threshold_sample=1,threshold_readcount=1)
+#This OTU table had some empty wells removed. 
+# Gets the OTU tables used in the remainder of the analyses. 
+  # The first argument is the name of the otu table file.
+  # minreadspersample   = minimum number of reads that a sample must have to be 
+  #                       included in the analysis.
+  # rarifycount         = the read depth to which all samples will be randomly sampled
+  #                       in the rarefied tables.
+  # threshold_sample,   = OTUs without at least threshold_readcount number of reads in
+  # threshold_readcount   at least threshold_sample number of samples are excluded in 
+  #                       the measureable OTU tables.jgi
+
+
+get_mapping_file("20220916Metadata6.txt","Experiment:Innoculum_stock:Carbon_source")
+
+raw_env<- env
+raw_env<- test_samplenames(OTU_table_full,raw_env)
+rm(env)
+
+raw_env$Time_regrowth<-factor(raw_env$Time_regrowth,levels=c("7","10","14","21","empty"))
+raw_env$Time_historical<-factor(raw_env$Time_historical,levels=c("7","10","13","14","19","21","empty","n_a"))
+
+subset_OTU_table("OTU_table_measureable_rare")
+make_Rank_readcounts_tables("measureable_rare")
+
+save.image(paste(root_directory,"measureable_rare.RData",sep=""))
+load("measureable_rare.RData")
+```
+
+
+
+```{r}
+##### Fig.Alpha Diversity 
+
+Fig1a<-get_Shannon(measureable_rare_Figure2_figure2_OTU_readcounts)
+Fig1a<-cbind(Fig1a,get_env(Fig1a))
+ggplot(data=Fig1a,aes(x =Time_regrowth,y=ShanDiv))+
+      facet_grid(.~repfigure2+Time_historical,scales="free_x")+
+      geom_boxplot()+
+      scale_y_continuous(name="Observed ASVs",limits = c(0,15),)+
+      #scale_fill_manual(values=c(brewer.pal(9,"YlOrBr")[c(9,7,5)]),name="Sample Type")+
+      #geom_point(position=position_jitterdodge(dodge.width=0.9))+
+      scale_x_discrete(name="Time Point")+
+      theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8), axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename = "Figures/ShannonsDiversitysbyTimepoint.pdf",width = 40,height = 8)
+
+
+#### NOT USED YET
+#### Fig 1a Anova
+#env_current<-get_env(Fig1a)
+#Fig1a_reg_salt<-Fig1a[env_current$treatment %in% c("shaking"),]
+#Fig1a_anova<-aov(ShanEnt~treatment,data = Fig1a_reg_salt)
+#summary(Fig1a_anova)
+
+```
+
+```{r}
+#### all samples individual Acido rel abunds
+#fixing an error where there are duplicate counts for two genera
+
+Fig<-measureable_rare_Figure2_figure2_phylum_readcounts
+Fig<-Fig[,order(colSums(-Fig))]
+Fig<-cbind(Fig[,c(1,2,3,4,5)],get_env(Fig))
+Fig<-Fig[-c(1,2,3,5)]
+#Fig1b<-Fig1b[!(c(Fig1b$Plot1=="not_used")),]
+Fig_melt<-melt(Fig)
+ggplot(Fig_melt,aes(x=Time_regrowth,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_boxplot()+
+  facet_grid(.~repfigure2+Time_historical,scales="free_x")+
+  #scale_fill_manual(values=c(farrowAndBall_palette[1-15]),name="Genera")+
+  scale_y_continuous(name="Acidobacteria Abundance")+
+  scale_x_discrete(name="Timepoint")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/AcidoAbund_Figure8.pdf",height=8,width=40) 
+
+```
+
+```{r}
+#### all samples individual Acido rel abunds biorep1
+#fixing an error where there are duplicate counts for two genera
+
+Fig<-measureable_rare_Figure2_figure2_phylum_readcounts
+Fig<-Fig[,order(colSums(-Fig))]
+Fig<-cbind(Fig[,c(1,2,3,4,5)],get_env(Fig))
+Fig<-Fig[-c(1,2,3,5)]
+Fig<-Fig[(c(Fig$biorep=="biorep2")),]
+Fig_melt<-melt(Fig)
+ggplot(Fig_melt,aes(x=Time_regrowth,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_boxplot()+
+  facet_grid(.~repfigure2+Time_historical,scales="free_x")+
+  #scale_fill_manual(values=c(farrowAndBall_palette[1-15]),name="Genera")+
+  scale_y_continuous(name="Acidobacteria Abundance")+
+  scale_x_discrete(name="Timepoint")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/AcidoAbund_Figure8biorep2.pdf",height=8,width=40) 
+```
+
+
+```{r}
+#### all samples individual Acido rel abunds
+#fixing an error where there are duplicate counts for two genera
+
+Fig<-measureable_rare_Figure_figure1_phylum_readcounts
+Fig<-Fig[,order(colSums(-Fig))]
+Fig<-cbind(Fig[,c(1,2,3,4,5)],get_env(Fig))
+Fig<-Fig[-c(1,2,3,5)] #keep only Acidobacteria
+Fig_melt<-melt(Fig)
+ggplot(Fig_melt,aes(x=Innoculum_stock,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_boxplot()+
+  facet_grid(.~Media_Type+Carbon_source)+
+  scale_y_continuous(name="Acidobacteria Abundance")+
+  scale_x_discrete(name="Innoculum")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/AcidoLevelRelAbund_Figure9_notscaled.pdf",height=8,width=40)  
+
+```
+
+
+
+```{r}
+#### all samples individual phylum rel abunds
+#fixing an error where there are duplicate counts for two genera
+
+Fig1b<-measureable_rare_Figure2_figure2_genus_readcounts
+Fig1b<-Fig1b[,order(colSums(-Fig1b))]
+Fig1b<-cbind(Fig1b[,c(1,2,3,4,5,6,7,8,9,10,11,12,13,14,15)],get_env(Fig1b))
+#Fig1b<-Fig1b[!(c(Fig1b$Plot1=="not_used")),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=Time_regrowth,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  facet_grid(.~repfigure2+Time_historical,scales="free_x")+
+  scale_fill_manual(values=c(farrowAndBall_palette[1-15]),name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="Shaking or static")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/GenusLevelRelAbund_Figure5.pdf",height=8,width=40) 
+
+```
+
+```{r}
+#### all samples individual phylum rel abunds biorep2
+#fixing an error where there are duplicate counts for two genera
+
+Fig1b<-measureable_rare_Figure2_figure2_genus_readcounts
+Fig1b<-Fig1b[,order(colSums(-Fig1b))]
+Fig1b<-cbind(Fig1b[,c(1,2,3,4,5,6,7,8,9,10,11,12,13,14,15)],get_env(Fig1b))
+Fig1b<-Fig1b[(c(Fig1b$biorep=="biorep2")),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=Time_regrowth,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  facet_grid(.~repfigure2+Time_historical,scales="free_x")+
+  scale_fill_manual(values=c(farrowAndBall_palette[1-15]),name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="Shaking or static")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/GenusLevelRelAbund_Figure5biorep2.pdf",height=8,width=40) 
+```
+
+
+
+```{r}
+#### all samples individual genus rel abunds
+#fixing an error where there are duplicate counts for two genera
+
+Fig1b<-measureable_rare_Figure_figure1_genus_readcounts
+Fig1b<-Fig1b[,order(colSums(-Fig1b))]
+Fig1b<-cbind(Fig1b[,c(1,2,3,4,5,6,7,8,9,10,11,12,13,14,15)],get_env(Fig1b))
+#Fig1b<-Fig1b[!(c(Fig1b$Plot1=="not_used")),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=Innoculum_stock,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  facet_grid(.~Media_Type+Carbon_source)+
+  scale_fill_manual(values=c(farrowAndBall_palette[1-15]),name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="Shaking or static")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/GenusLevelRelAbund_Figure7.pdf",height=8,width=40) 
+```
+
+
+
+
+
+
+Add a new chunk by clicking the *Insert Chunk* button on the toolbar or by pressing *Cmd+Option+I*.
+
+When you save the notebook, an HTML file containing the code and output will be saved alongside it (click the *Preview* button or press *Cmd+Shift+K* to preview the HTML file). 
+
+The preview shows you a rendered HTML copy of the contents of the editor. Consequently, unlike *Knit*, *Preview* does not run any R code chunks. Instead, the output of the chunk when it was last run in the editor is displayed.
+

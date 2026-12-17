@@ -1,0 +1,11 @@
+SparCC vs SPIEC-EASI edge merge
+Source script (not modified): 04_Network_Analysis.R lines 79-155
+Data prep matches lines 54-67: xylantimecourse samples, Genome != Unmapped
+SparCC edges before merge: 1899
+SPIEC-EASI edges before merge: 232
+Inner-join edges before sign filter: 232
+Edges removed for disagreeing signs: 0
+Merged edges after sign agreement: 232
+Spearman rho: 0.91593999
+Spearman P: 0
+cor.test method: Spearman's rank correlation rho

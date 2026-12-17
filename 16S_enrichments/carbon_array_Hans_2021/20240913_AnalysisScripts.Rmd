@@ -1,0 +1,404 @@
+---
+title: "new Hans Compound Screen Analysis Data from March 2022, Analysis on Sept 2024 "
+output: html_notebook
+---
+
+#####################
+#### iTagger Analyses
+#####################
+
+#### Raw data from 16S rRNA v4 amplicon datasets sequenced on the Illumina MiSeq platform
+#### with v3 chemistry were clustered using the iTagger pipeline (Tremblay et al2015) with default settings, 
+#### with the following exceptions: 1) samples with less than 500 reads were discarded, 2) a custom
+####  database comprised of dereplicated  Silva databases was used for taxonomic classification. 
+#### The resulting OTU table was processed with the bash script "cleanup_otu_table.sh" to remove chloroplast 
+#### and mitochondiral contaminants, and to reformat incomplete taxonomic assignments for use downstream use in 
+#### R. 
+
+
+```{r}
+#clears current global environment
+rm(list = ls())
+
+# Sets the main working directory containing your OTU table and mapping file.
+root_directory<-"./"
+setwd(".")
+
+
+# Sources functions used in analysis 
+source("itag_diversity.R")
+library(plyr)
+
+farrowAndBall_palette <- c(
+  "#4d5b6a" #Stiffkey Blue
+  ,"#6a90b4" #Cook's Blue
+  ,"#599ec4" #ST Giles Blue
+  ,"#a1c5c8" #Blue Ground
+  ,"#7997a1" #Stone Blue
+  ,"#427e83" #Vardo
+  ,"#84b59c" #Arsenic
+  ,"#919f70" #Yeabridge Green
+  ,"#686a47" #Bancha
+  ,"#c8bd83" #Churlish Green
+  ,"#cb9e59" #India Yellow
+  ,"#ecc363" #Babouche
+  ,"#c57b67" #Red Earth
+  ,"#d65f3d" #Charlotte's Locks
+  ,"#a04344" #Incarnadine
+  ,"#bf7a8f" #Rangwali
+  ,"#8d8089" #Brassica
+  ,"#50414c" #Pelt
+  ,"#e5e0db" #Strong White
+  ,"#444546" #Off-Black
+)
+
+
+# Sets the RNG seed for rarifaction commands
+set.seed(42)
+
+get_OTU_tables("./otu_table_fixed.txt",minreadspersample=1000,
+               rarifycount=1000,threshold_sample=1,threshold_readcount=1)
+#returns 826 samples
+#This OTU table had some empty wells removed. 
+# Gets the OTU tables used in the remainder of the analyses. 
+  # The first argument is the name of the otu table file.
+  # minreadspersample   = minimum number of reads that a sample must have to be 
+  #                       included in the analysis.
+  # rarifycount         = the read depth to which all samples will be randomly sampled
+  #                       in the rarefied tables.
+  # threshold_sample,   = OTUs without at least threshold_readcount number of reads in
+  # threshold_readcount   at least threshold_sample number of samples are excluded in 
+  #                       the measureable OTU tables.jgi
+
+
+get_mapping_file("./metadata.txt","Compound")
+
+#env$SampleType<-factor(env$Sample,levels=c("soil","rhizosphere","root"))
+#env$Month<-factor(env$Month,levels=c("July","September"))
+
+raw_env<- env
+raw_env<- test_samplenames(OTU_table_full,raw_env)
+rm(env)
+
+#raw_env$treatment<-factor(raw_env$treatment,levels=c("T0_soil_tea","shaking","static"))
+#raw_env$compound<-factor(raw_env$compound,levels=c("T0_soil_tea","no_compound","arabinoxylan","glucoranoxylan","mannan","locust_bean_gum","cellobiose","cellopentose","megamix"))
+#raw_env$Timepoint<-factor(raw_env$Timepoint,levels=c("7d","14d","empty"))
+#raw_env$time<-revalue(raw_env$time,c("Defrosted_T19_plate5_same_well"="Defrosted_T19"))
+
+subset_OTU_table("OTU_table_measureable_rare")
+make_Rank_readcounts_tables("measureable_rare")
+
+save.image("measureable_rare_1000.RData")
+load("measureable_rare.RData")
+```
+
+
+
+```{r}
+##### Fig.Alpha Diversity 
+
+Fig1a<-get_Shannon(measureable_rare_AllSamples_AllSamples_OTU_readcounts)
+Fig1a<-cbind(Fig1a,get_env(Fig1a))
+ggplot(data=Fig1a,aes(x =Compound,y=SpecRich))+
+      geom_boxplot()+
+      scale_y_continuous(name="Observed ASVs",limits = c(0,30),)+
+      #geom_point(position=position_jitterdodge(dodge.width=0.9))+
+      scale_x_discrete(name="Compound")+
+      theme(axis.text.x=element_text(angle=90,hjust=1,vjust=0.5,size=6,color="black"), axis.text.y=element_text(size=8), axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename = "./ObservedASVs.pdf",width = 20,height = 4)
+
+
+#### NOT USED YET
+#### Fig 1a Anova
+#env_current<-get_env(Fig1a)
+#Fig1a_reg_salt<-Fig1a[env_current$treatment %in% c("shaking"),]
+#Fig1a_anova<-aov(ShanEnt~treatment,data = Fig1a_reg_salt)
+#summary(Fig1a_anova)
+
+```
+
+```{r}
+#### all samples individual phylum rel abunds
+#fixing an error where there are duplicate counts for two genera
+
+Fig1b<-measureable_rare_AllSamples_AllSamples_phylum_readcounts
+Fig1b<-Fig1b[,order(colSums(-Fig1b))]
+Fig1b<-cbind(Fig1b[,c(1,2,3,4,5,6,7,8)],get_env(Fig1b))
+#Fig1b<-Fig1b[!(c(Fig1b$Plot1=="not_used")),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=Compound,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  scale_fill_manual(values=c(farrowAndBall_palette[1-8]),name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="Compound")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=6,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./PhylumLevelRelAbund_byCompound.pdf",height=4,width=20) 
+
+```
+
+```{r}
+Fig1b<-measureable_rare_AllSamples_AllSamples_phylum_readcounts
+Fig1b<-Fig1b[,order(colSums(-Fig1b))]
+Fig1b<-cbind(Fig1b[,c(4,5,6,7,8)],get_env(Fig1b))
+#Fig1b<-Fig1b[!(c(Fig1b$Plot1=="not_used")),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=Compound,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  scale_fill_manual(values=c(farrowAndBall_palette[4-8]),name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="Compound")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=6,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./PhylumLevelRelAbund_byCompound_No ActProtBact.pdf",height=4,width=20) 
+```
+
+
+```{r}
+Fig1b<-measureable_rare_AllSamples_AllSamples_phylum_readcounts
+Fig1b<-Fig1b[,order(colSums(-Fig1b))]
+Fig1b<-cbind(Fig1b[,c(4,5,6,7,8)],get_env(Fig1b))
+#Fig1b<-Fig1b[!(c(Fig1b$Plot1=="not_used")),]
+ggplot(data=Fig1b,aes(x =Compound,y=Acidobacteria))+
+      geom_boxplot()+
+      scale_y_continuous(name="Acidobacteria",limits = c(0,50),)+
+      #geom_point(position=position_jitterdodge(dodge.width=0.9))+
+      scale_x_discrete(name="Compound")+
+      theme(axis.text.x=element_text(angle=90,hjust=1,vjust=0.5,size=6,color="black"), axis.text.y=element_text(size=8), axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./PhylumLevelRelAbund_byCompound_Acidobacteria.pdf",height=4,width=20) 
+```
+```{r}
+Fig1b<-measureable_rare_AllSamples_AllSamples_phylum_readcounts
+Fig1b<-Fig1b[,order(colSums(-Fig1b))]
+Fig1b<-cbind(Fig1b[,c(4,5,6,7,8)],get_env(Fig1b))
+#Fig1b<-Fig1b[!(c(Fig1b$Plot1=="not_used")),]
+ggplot(data=Fig1b,aes(x =Compound,y=Gemmatimonadetes))+
+      geom_boxplot()+
+      scale_y_continuous(name="Acidobacteria",limits = c(0,50),)+
+      #geom_point(position=position_jitterdodge(dodge.width=0.9))+
+      scale_x_discrete(name="Compound")+
+      theme(axis.text.x=element_text(angle=90,hjust=1,vjust=0.5,size=6,color="black"), axis.text.y=element_text(size=8), axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./PhylumLevelRelAbund_byCompound_Gemmatimonadetes.pdf",height=4,width=20) 
+```
+
+```{r}
+
+#### Fig Genus for 15ml first (ordered by time) then 96 well, 
+#in the first step, I guessed at some genera names based on their Taxa IDs; this would need to be verified before official use. 
+
+#measureable_rare_AllSamples_AllSamples_genus_readcounts<-measureable_rare_AllSamples_AllSamples_genus_readcounts[,!c(colnames(measureable_rare_AllSamples_AllSamples_genus_readcounts)%in%c("Burkholderia.1","Paenibacillaceae.1"))]
+measureable_rare_AllSamples_AllSamples_genus_readcounts_newnames<-measureable_rare_AllSamples_AllSamples_genus_readcounts
+colnames(measureable_rare_AllSamples_AllSamples_genus_readcounts_newnames)<-c("Nocardia", "AlphaproteobacteriaCL", "Armatimonas", "Arthrobacter", "BetaproteobacteriaCL", "BradyrhizobiaceaeFA", "Bradyrhizobium", "Burkholderiales", "Sphaerotilus", "Caulobacter", "ChitinophagaceaeFA", "Cohnella", "Variovorax", "Curtobacterium", "Inquilinus", "Leifsonia", "Massilia", "Mesorhizobium", "Methylobacterium", "MicrobacteriaceaeFA", "Microbacterium", "MicrococcaceaeFA", "Mucilaginibacter", "Niastella", "OpitutaceaeFA", "Paenibacillus", "ProteobacteriaPH", "Pseudomonas", "RhizobialesOR", "Rhizobium", "Segetibacter", "SphingobacteriaceaeFA", "Sphingomonas", "AcidobacteriaPH")
+Fig1b<-cbind(measureable_rare_AllSamples_AllSamples_genus_readcounts_newnames[,c( "AcidobacteriaPH","Variovorax", "Caulobacter", "Leifsonia", "Pseudomonas", "Burkholderiales", "Microbacterium", "Sphingomonas", "Sphaerotilus", "Rhizobium", "Nocardia", "Massilia", "Paenibacillus", "Arthrobacter", "Mucilaginibacter", "Burkholderiales")],rowSums(measureable_rare_AllSamples_AllSamples_genus_readcounts_newnames[,!(c(colnames(measureable_rare_AllSamples_AllSamples_genus_readcounts_newnames) %in% c("AcidobacteriaPH","Variovorax", "Caulobacter", "Leifsonia", "Pseudomonas", "Burkholderiales", "Microbacterium", "Sphingomonas", "Sphaerotilus", "Rhizobium", "Nocardia", "Massilia", "Paenibacillus", "Arthrobacter", "Mucilaginibacter", "Burkholderiales")))]),get_env(measureable_rare_AllSamples_AllSamples_genus_readcounts_newnames))
+names(Fig1b)[17]<-"Other"
+#Fig1b<-Fig1b[Fig1b$treatment %in% c("shaking","T0_soil_tea"),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=newVar3,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  #facet_grid(.~treatment+time)+
+  scale_fill_manual(values=c(farrowAndBall_palette[1-16]),name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="treatment")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+
+ggsave(last_plot(),filename="./Figures/GenusLevelRelAbund_bySampleID_newOrder.pdf",height=8,width=8)
+```
+
+
+```{r}
+#### Fig Class for 15ml first (ordered by time) then 96 well, 
+#in the first step, I guessed at some genera names based on their Taxa IDs; this would need to be verified before official use. 
+
+#measureable_rare_AllSamples_AllSamples_genus_readcounts<-measureable_rare_AllSamples_AllSamples_genus_readcounts[,!c(colnames(measureable_rare_AllSamples_AllSamples_genus_readcounts)%in%c("Burkholderia.1","Paenibacillaceae.1"))]
+Fig1b<-measureable_rare_AllSamples_AllSamples_class_readcounts
+colnames(measureable_rare_AllSamples_AllSamples_genus_readcounts_newnames)<-c("Nocardia", "AlphaproteobacteriaCL", "Armatimonas", "Arthrobacter", "BetaproteobacteriaCL", "BradyrhizobiaceaeFA", "Bradyrhizobium", "Burkholderiales", "Sphaerotilus", "Caulobacter", "ChitinophagaceaeFA", "Cohnella", "Variovorax", "Curtobacterium", "Inquilinus", "Leifsonia", "Massilia", "Mesorhizobium", "Methylobacterium", "MicrobacteriaceaeFA", "Microbacterium", "MicrococcaceaeFA", "Mucilaginibacter", "Niastella", "OpitutaceaeFA", "Paenibacillus", "ProteobacteriaPH", "Pseudomonas", "RhizobialesOR", "Rhizobium", "Segetibacter", "SphingobacteriaceaeFA", "Sphingomonas", "AcidobacteriaPH")
+Fig1b<-cbind(measureable_rare_AllSamples_AllSamples_class_readcounts,get_env(measureable_rare_AllSamples_AllSamples_class_readcounts))
+#names(Fig1b)[17]<-"Other"
+#Fig1b<-Fig1b[Fig1b$treatment %in% c("shaking","T0_soil_tea"),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=newVar3,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  #facet_grid(.~treatment+time)+
+  scale_fill_manual(values=c(
+  "#4d5b6a" #Stiffkey Blue
+  ,"#6a90b4" #Cook's Blue
+  ,"#599ec4" #ST Giles Blue
+  ,"#a1c5c8" #Blue Ground
+  ,"#7997a1" #Stone Blue
+  ,"#427e83" #Vardo
+  ,"#84b59c" #Arsenic
+  ,"#919f70" #Yeabridge Green
+  ,"#686a47" #Bancha
+  ,"#444546" #Off-Black
+),name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="treatment")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+
+ggsave(last_plot(),filename="Figures/ClassLevelRelAbund_bySampleID_newOrder.pdf",height=8,width=8)
+```
+```
+
+```{r}
+```{r}
+#### Fig Phylum for 15ml first (ordered by time) then 96 well, 
+#in the first step, I guessed at some genera names based on their Taxa IDs; this would need to be verified before official use. 
+
+#measureable_rare_AllSamples_AllSamples_genus_readcounts<-measureable_rare_AllSamples_AllSamples_genus_readcounts[,!c(colnames(measureable_rare_AllSamples_AllSamples_genus_readcounts)%in%c("Burkholderia.1","Paenibacillaceae.1"))]
+
+
+Fig1b<-cbind(measureable_rare_AllSamples_AllSamples_phylum_readcounts,get_env(measureable_rare_AllSamples_AllSamples_phylum_readcounts))
+#names(Fig1b)[17]<-"Other"
+#Fig1b<-Fig1b[Fig1b$treatment %in% c("shaking","T0_soil_tea"),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=newVar3,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  #facet_grid(.~treatment+time)+
+  scale_fill_manual(values=c(
+  "#4d5b6a" #Stiffkey Blue
+  ,"#6a90b4" #Cook's Blue
+  ,"#599ec4" #ST Giles Blue
+  ,"#a1c5c8" #Blue Ground
+  ,"#7997a1" #Stone Blue
+  ,"#427e83" #Vardo
+  ,"#444546" #Off-Black
+),name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="treatment")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+
+ggsave(last_plot(),filename="Figures/PhylumLevelRelAbund_bySampleID_newOrder3.pdf",height=8,width=8)
+```
+
+
+```{r message=FALSE}
+#### 
+#### Fig 1 Phylum for Plot1
+#fixing an error where there are duplicate counts for two genera
+
+Fig1b<-measureable_rare_AllSamples_AllSamples_phylum_readcounts
+Fig1b<-Fig1b[,order(colSums(-Fig1b))]
+Fig1b<-cbind(Fig1b[,c(1,2,3,4,5)],get_env(Fig1b))
+Fig1b<-Fig1b[!(c(Fig1b$Plot1=="not_used")),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=Plot1,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  scale_fill_manual(values=c(farrowAndBall_palette[1-5]),name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="Shaking or static")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/PhylumLevelRelAbund_LocustBeanGumOnly_byTreatmentandTime.pdf",height=4,width=8) 
+
+```
+
+
+```{r}
+#### NOT USED YET
+#### Fig 2 Genus for shaking and soil tea, by Compound,Treatment, and Time
+#fixing an error where there are duplicate counts for two genera
+measureable_rare_AllSamples_AllSamples_genus_readcounts<-measureable_rare_AllSamples_AllSamples_genus_readcounts[,!c(colnames(measureable_rare_AllSamples_AllSamples_genus_readcounts)%in%c("Burkholderia.1","Paenibacillaceae.1"))]
+Fig1b<-cbind(measureable_rare_AllSamples_AllSamples_genus_readcounts[,c( "AcidobacteriaPH","Variovorax", "Caulobacter", "Leifsonia", "Pseudomonas", "Burkholderiales", "Microbacterium", "Sphingomonas", "Sphaerotilus", "Rhizobium", "Nocardia", "Massilia", "Paenibacillus", "Arthrobacter", "Mucilaginibacter", "Burkholderia")],rowSums(measureable_rare_AllSamples_AllSamples_genus_readcounts[,!(c(colnames(measureable_rare_AllSamples_AllSamples_genus_readcounts) %in% c("AcidobacteriaPH","Variovorax", "Caulobacter", "Leifsonia", "Pseudomonas", "Burkholderiales", "Microbacterium", "Sphingomonas", "Sphaerotilus", "Rhizobium", "Nocardia", "Massilia", "Paenibacillus", "Arthrobacter", "Mucilaginibacter", "Burkholderia")))]),get_env(measureable_rare_AllSamples_AllSamples_genus_readcounts))
+names(Fig1b)[17]<-"Other"
+Fig1b<-Fig1b[Fig1b$treatment %in% c("shaking","T0_soil_tea"),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=compound,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  facet_grid(.~treatment+time)+
+  scale_fill_manual(values=c(farrowAndBall_palette[1-16]),name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="treatment")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/GenusLevelRelAbund_noStatic_byTreatentandTime.pdf",height=4,width=8)
+```
+
+
+
+
+```{r}
+#### NOT USED YET
+#### Fig 1 Phylum for Plot2
+#fixing an error where there are duplicate counts for two genera
+
+Fig1b<-measureable_rare_AllSamples_AllSamples_phylum_readcounts
+Fig1b<-Fig1b[,order(colSums(-Fig1b))]
+Fig1b<-cbind(Fig1b[,c(1,2,3,4,5)],get_env(Fig1b))
+Fig1b<-Fig1b[!(c(Fig1b$Plot2=="not_used")),]
+Fig1b_melt<-melt(Fig1b)
+ggplot(Fig1b_melt,aes(x=Plot2,y=value,fill=factor(variable,levels=rev(levels(variable)))))+
+  geom_bar(stat="identity",position="fill")+
+  scale_fill_manual(values=c(farrowAndBall_palette[1-5]),name="Genera")+
+  scale_y_continuous(name="Relative Abundance")+
+  scale_x_discrete(name="Shaking or static")+
+  theme(axis.text.x=element_text(hjust=1,vjust=0.5,size=8,color="black",angle=90), axis.text.y=element_text(size=8),axis.title=element_text(size=8,face="bold"),text=element_text(size=8))
+ggsave(last_plot(),filename="./Figures/PhylumLevelRelAbund_LocustBeanGumOnly_byTreatmentandTime.pdf",height=4,width=8) 
+
+```
+
+
+
+
+```{r}
+#### NOT USED YET
+#### Supplemental Table Indicator Analysis
+
+
+groupingfactor<-"treatment"
+Rank_readcounts_current<-measureable_rare_salinity_reg_salt_OTU_readcounts
+Rank_readcounts_current<- Rank_readcounts_current[,colSums(Rank_readcounts_current)>0]
+env_current<- get_env(Rank_readcounts_current)
+#source("itag_diversity.R")
+Rank_readcounts_current_matrix <- as.matrix(Rank_readcounts_current)
+storage.mode(Rank_readcounts_current_matrix) <- "integer"
+IndSpec_current <- indval(Rank_readcounts_current_matrix,env_current[,names(env_current)==groupingfactor],numitr=(dim(Rank_readcounts_current_matrix)[2]/0.005)*10)
+IndicatorSpecies_stats <- {}
+IndicatorSpecies_stats<-cbind(IndicatorSpecies_stats,c(IndSpec_current$pval))
+IndicatorSpecies_stats<-cbind(IndicatorSpecies_stats,c(IndSpec_current$maxcls))
+IndicatorSpecies_stats<-cbind(IndicatorSpecies_stats,c(IndSpec_current$indcls))
+IndicatorSpecies_stats <-as.data.frame(IndicatorSpecies_stats)
+# Adds pvalue,maxclass, and indclass
+rownames(IndicatorSpecies_stats) <- gsub("^X(\\d*)","\\1",rownames(IndicatorSpecies_stats),perl=T)
+# Adds consensus lineage
+colnames(IndicatorSpecies_stats)<-c("Pvalue","MaxClass",
+                                    "IndicatorValueforMaxClass")
+IndicatorSpecies_stats<-IndicatorSpecies_stats[IndicatorSpecies_stats$MaxClass>0,]
+IndicatorSpecies_stats$MaxClass<-as.factor(IndicatorSpecies_stats$MaxClass)
+#for (level in 1:length(levels(env_current[,colnames(env_current)==groupingfactor]))){
+#  levels(IndicatorSpecies_stats$MaxClass)[level]<-levels(env_current[,colnames(env_current)==groupingfactor])[level]
+#}
+write.table (IndicatorSpecies_stats, file="Supplemental Table Indicator Class 2.txt",col.names = NA,sep="\t")
+```
+
+
+
+```{r}
+#### NOT USED YET
+#### Figure 4a PCoA 
+
+distance_current<-vegdist(measureable_rare_AllSamples_AllSamples_OTU_readcounts,"bray")
+env_current<-get_env(distance_current)
+distance_current.pcoa <- pcoa(distance_current, correction = "none", rn = NULL)
+axes_to_plot<-c(1,2)
+percent_var_axes1 <- round(distance_current.pcoa$values[c(axes_to_plot[1]),2]*100,4)
+percent_var_axes2 <- round(distance_current.pcoa$values[c(axes_to_plot[2]),2]*100,4)
+allsampleordination<-as.data.frame(distance_current.pcoa$vectors[,c(1,2)])
+allsampleordination<-cbind(allsampleordination,env_current)
+
+allsampleordination_noSoil<-allsampleordination[allsampleordination$SampleType %in% c("R","Z"),]
+allsampleordination_noSoil$SampleType<-factor(allsampleordination_noSoil$SampleType,levels=c("Rhizo","Root"))
+
+ggplot(data=allsampleordination,aes(x=Axis.1,y=Axis.2,group=compound))+
+  geom_point(aes(colour=compound,shape=transfer,size =1)) + 
+  scale_color_manual(values=c("black",farrowAndBall_palette[c(1,3,5,7,9,11,13)]))+
+  theme(axis.text.x=element_text(size=20,color="black",angle=90), axis.text.y=element_text(size=20,color="black"), axis.title=element_text(size=20,face="bold"),text=element_text(size=16)) 
+
+ggsave(last_plot(),filename = "Figures/Fig4a.pdf",width=7,height=5)
+
+```
+
+
+
+
+Add a new chunk by clicking the *Insert Chunk* button on the toolbar or by pressing *Cmd+Option+I*.
+
+When you save the notebook, an HTML file containing the code and output will be saved alongside it (click the *Preview* button or press *Cmd+Shift+K* to preview the HTML file). 
+
+The preview shows you a rendered HTML copy of the contents of the editor. Consequently, unlike *Knit*, *Preview* does not run any R code chunks. Instead, the output of the chunk when it was last run in the editor is displayed.
+

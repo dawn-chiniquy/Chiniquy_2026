@@ -1,0 +1,39 @@
+Bin	Annotation	Count	Enzyme_Class	Substrate	Substrate_Class	Product	EC_Numb	Target_Bond	Catalytic location	Phylum	R226_Phylum	Recalcitrant
+14_0903_02_30cm_Bacteria_192_51_5	GH43_11	1	GH	Glucuronoxylan|Glucuronoarabinoxylan	Hemicellulose	Xylose	3.2.1.37	b-1,4-xylose-xylose	Terminal	Acidobacteria	Acidobacteriota	TRUE
+14_0903_02_30cm_Bacteria_192_51_5	GH5_41	1	GH	Unknown	Unknown		Unknown	Unknown	Unknown	Acidobacteria	Acidobacteriota	TRUE
+14_0903_02_30cm_Bacteria_192_51_5	PL26	1	PL	Rhamnogalacturan-I	Pectin		4.2.2.24	a-1,4-rhamnose-galacturonic acid	Internal	Acidobacteria	Acidobacteriota	TRUE
+14_0903_02_30cm_Bacteria_192_51_5	PL27	1	PL	ArabinogalactanProteins	Glycoprotein	Rhamnose	4.2.2.-		Terminal	Acidobacteria	Acidobacteriota	TRUE
+14_0903_02_30cm_Gemmatimonadetes_167_68_7	GH43_17	1	GH	Glucuronoarabinoxylan|Rhamnogalacturonan|Arabanogalactan-Glycoproteinoligosacharide	Pectin|Hemicellulose|Glycoprotein	Arabinose	Unknown	Unknown	Unknown	Gemmatimonadetes	Gemmatimonadota	TRUE
+14_0903_02_30cm_Rickettsiella_grylli_159_36_9	AA10	1	AA	Cellulose|Chitin	Cellulose|Chitin	AldonicAcids			Internal	Gammaproteobacteria	Pseudomonadota	FALSE
+14_0903_02_30cm_Sphingobacteriales_157_38_13	GH110	1	GH	Galactomannan|Galactoglucomannan	Hemicellulose	Galactose	3.2.1.22	R-a-linked-Gal	Terminal	Bacteroidetes	Bacteroidota	TRUE
+14_0903_02_30cm_Sphingobacteriales_157_38_13	GH30_8	1	GH	Glucuronoxylan|Glucuronoarabinoxylan	Hemicellulose	Xylose	3.2.1.8	b-1,4-xylose-xylose	Internal	Bacteroidetes	Bacteroidota	TRUE
+14_0903_02_30cm_Sphingobacteriales_165_43_8	GH43_4	1	GH	Rhamnogalacturonan|Arabanogalactan-Glycoproteinoligosacharide	Pectin|Glycoprotein	Arabinose	3.2.1.99	a-1,5-arabinose-R	Terminal	Bacteroidetes	Bacteroidota	TRUE
+14_0903_02_30cm_Sphingobacteriales_165_43_8	GH5_2	1	GH	Cellulose	Cellulose		3.2.1.4	b-1,4-glucose-glucose	Internal	Bacteroidetes	Bacteroidota	TRUE
+14_0903_02_30cm_Sphingobacteriales_165_43_8	PL20	1	PL	Glucuronan	OtherPolysaccharides|Pectin		4.2.2.14		Internal	Bacteroidetes	Bacteroidota	TRUE
+14_0903_02_30cm_Sphingobacteriales_165_43_8	PL6_1	1	PL	Alginate|Glucuronans|Chondroitin	OtherPolysaccharides|Pectin|AminoSugar		4.2.2.11; 4.2.2.19			Bacteroidetes	Bacteroidota	TRUE
+14_0903_02_30cm_Sphingomonadales_156_68_15	PL10_2	1	PL	Homogalacturonan	Pectin		4.2.2.2	a-1,4-galacturonic acid-galacturonic acid	Internal	Alphaproteobacteria	Pseudomonadota	FALSE
+14_0903_05_20cm_Bacteria_395_69_9	GH85	1	GH	GlycoproteinOligosacharide	Glycoprotein		3.2.1.96		Internal	Acidobacteria	Acidobacteriota	TRUE
+14_0903_05_20cm_Chloroflexi_387_50_7	AA1_3	1	AA	Lignin	Lignin		1.10.3.2		Internal	Chloroflexi	Chloroflexota	TRUE
+14_0903_05_20cm_Ktedonobacter_racemifer_407_54_6	GH5_12	1	GH				3.2.1.104			Chloroflexi	Chloroflexota	TRUE
+14_0903_09_40cm_Bacteria_746_68_10	GH5_26	1	GH	Cellulose	Cellulose		3.2.1.4	b-1,4-glucose-glucose	Internal	Rokubacteria	Methylomirabilota	TRUE
+14_0903_09_40cm_Ktedonobacter_racemifer_793_53_7	GH5_44	1	GH	Unknown	Unknown		Unknown	Unknown	Unknown	Chloroflexi	Chloroflexota	TRUE
+14_0903_12_30cm_Bacteria_1108_73_5	GH30_7	1	GH	Glucuronoxylan|Glucuronoarabinoxylan	Hemicellulose	Xylose	3.2.1.-	b-1,4-xylose-xylose	Terminal	Chloroflexi	Chloroflexota	TRUE
+14_0903_12_30cm_Bacteria_1108_73_5	GH48	1	GH	Cellulose|Cellobiose	Cellulose	Glucose	3.2.1.176; 3.2.1.4	b-1,4-glucose-glucose	Random	Chloroflexi	Chloroflexota	TRUE
+14_0903_12_30cm_Bacteria_1108_73_5	PL1	1	PL	Homogalacturonan	Pectin		4.2.2.2	a-1,4-galacturonic acid-galacturonic acid	Internal	Chloroflexi	Chloroflexota	TRUE
+14_0903_12_30cm_Bacteria_1108_73_5	PL1_9	1	PL	Homogalacturonan	Pectin		4.2.2.2	a-1,4-galacturonic acid-galacturonic acid	Internal	Chloroflexi	Chloroflexota	TRUE
+14_0903_12_30cm_Bacteria_1108_73_5	PL4_1	1	PL	Rhamnogalacturan-I	Pectin		4.2.2.23	a-1,4-rhamnose-galacturonic acid	Internal	Chloroflexi	Chloroflexota	TRUE
+14_0903_12_30cm_Bacteria_1108_73_5	PL4_4	1	PL	Rhamnogalacturan-I	Pectin		4.2.2.23	a-1,4-rhamnose-galacturonic acid	Internal	Chloroflexi	Chloroflexota	TRUE
+14_0903_13_30cm_Acidobacteria_4858_56_6	PL7_4	1	PL	Alginate|poly-guluronate	OtherPolysaccharides|Pectin		4.2.2.11; 4.2.2.3			Acidobacteria	Acidobacteriota	TRUE
+14_0903_13_30cm_Bacteria_4966_70_7	PL21	1	PL	heparin|heparinsulfate|Glycosaminoglycans	Aminosugar		4.2.2.7; 4.2.2.8			Acidobacteria	Acidobacteriota	TRUE
+14_0903_13_30cm_Deltaproteobacteria_5016_55_6	AA3_3	1	AA	AliphaticAlcohols	OtherPolysaccharides	Aldehyde_Monomer	1.1.3.13			Deltaproteobacteria	Desulfobacterota_B	TRUE
+14_0929_12_40cm_Bacteria_7540_55_11	GH5_37	1	GH	Cellulose	Cellulose		3.2.1.4	b-1,4-glucose-glucose	Internal	Verrucomicrobia	Verrucomicrobiota	TRUE
+14_1009_02_40cm_Chloroflexi_3845_53_8	GH30_2	1	GH	Glucuronoxylan|Glucuronoarabinoxylan	Hemicellulose	Xylose	3.2.1.37	b-1,4-xylose-xylose	Terminal	Chloroflexi	Chloroflexota	TRUE
+14_1009_12_20cm_Actinobacteria_8341_71_11	CE5	1	CE	Xylan	Hemicellulose	Acetate	3.1.1.72	Acetyl-R	Terminal	Actinobacteria	Actinomycetota	FALSE
+14_1009_12_40cm_Betaproteobacteria_8764_65_6	PL15	1	PL	Alginate	OtherPolysaccharides|Pectin		4.2.2.3		Internal	Betaproteobacteria	Pseudomonadota	FALSE
+14_1009_13_30cm_Bacteria_9148_70_6	PL1_12	1	PL	Homogalacturonan	Pectin		4.2.2.2	a-1,4-galacturonic acid-galacturonic acid	Internal	Deltaproteobacteria	Desulfobacterota_B	TRUE
+14_1009_16_30cm_Actinobacteria_9682_72_9	GH64	1	GH	laminarin|paramylon|pachyman|b-1,3-linkedglucans	OtherPolysaccharides		3.2.1.39	b-1,3-glucose-glucose	Internal	Actinobacteria	Actinomycetota	FALSE
+14_1009_16_30cm_Bacteria_9621_54_11	GH125	1	GH	FungalMannans|Mannooligosacharides	Chitin	Mannose	3.2.1.-	R-a-1,6,-mannose	Terminal	Acidobacteria	Acidobacteriota	TRUE
+14_1009_16_30cm_Bacteria_9669_68_9	GH13_1	1	GH	Glycogen|Starch	Starch	Glucose|Glucooligosacharide	3.2.1.1	a-1,4-glucose-glucose	Random	Chloroflexi	Chloroflexota	TRUE
+14_1009_16_30cm_Sphingobacteriales_9628_42_8	GH89	1	GH	Glycosaminoglycans;N-linkedoligosacharides	Aminosugar|Glycoprotein	N-acetylglucosamine	3.2.1.50	a-linked-NacGlu	Terminal	Bacteroidetes	Bacteroidota	TRUE
+14_1009_16_40cm_Bacteria_10195_66_6	PL17_1	1	PL	Alginate	OtherPolysaccharides|Pectin		4.2.2.3		Internal	Acidobacteria	Acidobacteriota	TRUE
+14_1009_16_40cm_Deltaproteobacteria_10053_55_6	PL5	1	PL	Alginate	OtherPolysaccharides|Pectin		4.2.2.3		Internal	Deltaproteobacteria	Desulfobacterota_B	TRUE

@@ -1,0 +1,406 @@
+SampleID	treatment	salinity	rep
+Dawn_1_IT001	Dextran	Minimal salt	1
+Dawn_1_IT002	Arabinogalactan	Minimal salt	1
+Dawn_1_IT003	Glucosamine	Minimal salt	1
+Dawn_1_IT004	Ethylene glycol	Minimal salt	1
+Dawn_1_IT005	Shikimic acid	Minimal salt	1
+Dawn_1_IT006	Laminarin	Minimal salt	1
+Dawn_1_IT007	Xylose	Minimal salt	1
+Dawn_1_IT008	Chondroitin	Minimal salt	1
+Dawn_1_IT009	Salicylic acid	Minimal salt	1
+Dawn_1_IT010	Glycogen	Minimal salt	1
+Dawn_1_IT011	Cellopentaose	Minimal salt	1
+Dawn_1_IT012	Cellobiose	Minimal salt	1
+Dawn_1_IT013	Dextran	Minimal salt	2
+Dawn_1_IT014	Arabinogalactan	Minimal salt	2
+Dawn_1_IT015	Glucosamine	Minimal salt	2
+Dawn_1_IT016	Ethylene glycol	Minimal salt	2
+Dawn_1_IT017	Shikimic acid	Minimal salt	2
+Dawn_1_IT018	Laminarin	Minimal salt	2
+Dawn_1_IT019	Xylose	Minimal salt	2
+Dawn_1_IT020	Chondroitin	Minimal salt	2
+Dawn_1_IT021	Salicylic acid	Minimal salt	2
+Dawn_1_IT022	Glycogen	Minimal salt	2
+Dawn_1_IT023	Cellopentaose	Minimal salt	2
+Dawn_1_IT024	Cellobiose	Minimal salt	2
+Dawn_1_IT025	Dextran	Minimal salt	3
+Dawn_1_IT026	Arabinogalactan	Minimal salt	3
+Dawn_1_IT027	Glucosamine	Minimal salt	3
+Dawn_1_IT028	Ethylene glycol	Minimal salt	3
+Dawn_1_IT029	Shikimic acid	Minimal salt	3
+Dawn_1_IT030	Laminarin	Minimal salt	3
+Dawn_1_IT031	Xylose	Minimal salt	3
+Dawn_1_IT032	Chondroitin	Minimal salt	3
+Dawn_1_IT033	Salicylic acid	Minimal salt	3
+Dawn_1_IT034	Glycogen	Minimal salt	3
+Dawn_1_IT035	Cellopentaose	Minimal salt	3
+Dawn_1_IT036	Cellobiose	Minimal salt	3
+Dawn_1_IT037	Dextran	Minimal salt	4
+Dawn_1_IT038	Arabinogalactan	Minimal salt	4
+Dawn_1_IT039	Glucosamine	Minimal salt	4
+Dawn_1_IT040	Ethylene glycol	Minimal salt	4
+Dawn_1_IT041	Shikimic acid	Minimal salt	4
+Dawn_1_IT042	Laminarin	Minimal salt	4
+Dawn_1_IT043	Xylose	Minimal salt	4
+Dawn_1_IT044	Chondroitin	Minimal salt	4
+Dawn_1_IT045	Salicylic acid	Minimal salt	4
+Dawn_1_IT046	Glycogen	Minimal salt	4
+Dawn_1_IT047	Cellopentaose	Minimal salt	4
+Dawn_1_IT048	Cellobiose	Minimal salt	4
+Dawn_1_IT049	Dextran	Minimal salt	5
+Dawn_1_IT050	Arabinogalactan	Minimal salt	5
+Dawn_1_IT051	Glucosamine	Minimal salt	5
+Dawn_1_IT052	Ethylene glycol	Minimal salt	5
+Dawn_1_IT053	Shikimic acid	Minimal salt	5
+Dawn_1_IT054	Laminarin	Minimal salt	5
+Dawn_1_IT055	Xylose	Minimal salt	5
+Dawn_1_IT056	Chondroitin	Minimal salt	5
+Dawn_1_IT057	Salicylic acid	Minimal salt	5
+Dawn_1_IT058	Glycogen	Minimal salt	5
+Dawn_1_IT059	Cellopentaose	Minimal salt	5
+Dawn_1_IT060	Cellobiose	Minimal salt	5
+Dawn_1_IT061	Dextran	Minimal salt	6
+Dawn_1_IT062	Arabinogalactan	Minimal salt	6
+Dawn_1_IT063	Glucosamine	Minimal salt	6
+Dawn_1_IT064	Ethylene glycol	Minimal salt	6
+Dawn_1_IT065	Shikimic acid	Minimal salt	6
+Dawn_1_IT066	Laminarin	Minimal salt	6
+Dawn_1_IT067	Xylose	Minimal salt	6
+Dawn_1_IT068	Chondroitin	Minimal salt	6
+Dawn_1_IT069	Salicylic acid	Minimal salt	6
+Dawn_1_IT070	Glycogen	Minimal salt	6
+Dawn_1_IT071	Cellopentaose	Minimal salt	6
+Dawn_1_IT072	Cellobiose	Minimal salt	6
+Dawn_1_IT073	Dextran	Minimal salt	7
+Dawn_1_IT074	Arabinogalactan	Minimal salt	7
+Dawn_1_IT075	Glucosamine	Minimal salt	7
+Dawn_1_IT076	Ethylene glycol	Minimal salt	7
+Dawn_1_IT077	Shikimic acid	Minimal salt	7
+Dawn_1_IT078	Laminarin	Minimal salt	7
+Dawn_1_IT079	Xylose	Minimal salt	7
+Dawn_1_IT080	Chondroitin	Minimal salt	7
+Dawn_1_IT081	Salicylic acid	Minimal salt	7
+Dawn_1_IT082	Glycogen	Minimal salt	7
+Dawn_1_IT083	Cellopentaose	Minimal salt	7
+Dawn_1_IT084	Cellobiose	Minimal salt	7
+Dawn_1_IT085	Dextran	Minimal salt	8
+Dawn_1_IT086	Arabinogalactan	Minimal salt	8
+Dawn_1_IT087	Glucosamine	Minimal salt	8
+Dawn_1_IT088	Ethylene glycol	Minimal salt	8
+Dawn_1_IT089	Shikimic acid	Minimal salt	8
+Dawn_1_IT090	Laminarin	Minimal salt	8
+Dawn_1_IT091	Xylose	Minimal salt	8
+Dawn_1_IT092	Chondroitin	Minimal salt	8
+Dawn_1_IT093	Salicylic acid	Minimal salt	8
+Dawn_1_IT094	Glycogen	Minimal salt	8
+Dawn_1_IT095	Cellopentaose	Minimal salt	8
+Dawn_1_IT096	Cellobiose	Minimal salt	8
+Dawn_2_IT001	Mannan	Minimal salt	1
+Dawn_2_IT002	Cellulose	Minimal salt	1
+Dawn_2_IT003	Xylan	Minimal salt	1
+Dawn_2_IT004	Aliginic acid	Minimal salt	1
+Dawn_2_IT005	Amylopectin	Minimal salt	1
+Dawn_2_IT006	Arabinoxylan	Minimal salt	1
+Dawn_2_IT007	Rhamnogalacturonan	Minimal salt	1
+Dawn_2_IT008	Glucuronoxylan	Minimal salt	1
+Dawn_2_IT009	Rhamnogalacturonan I	Minimal salt	1
+Dawn_2_IT010	Locust bean gum	Minimal salt	1
+Dawn_2_IT011	Chitin	Minimal salt	1
+Dawn_2_IT012	Starch	Minimal salt	1
+Dawn_2_IT013	Mannan	Minimal salt	2
+Dawn_2_IT014	Cellulose	Minimal salt	2
+Dawn_2_IT015	Xylan	Minimal salt	2
+Dawn_2_IT016	Aliginic acid	Minimal salt	2
+Dawn_2_IT017	Amylopectin	Minimal salt	2
+Dawn_2_IT018	Arabinoxylan	Minimal salt	2
+Dawn_2_IT019	Rhamnogalacturonan	Minimal salt	2
+Dawn_2_IT020	Glucuronoxylan	Minimal salt	2
+Dawn_2_IT021	Rhamnogalacturonan I	Minimal salt	2
+Dawn_2_IT022	Locust bean gum	Minimal salt	2
+Dawn_2_IT023	Chitin	Minimal salt	2
+Dawn_2_IT024	Starch	Minimal salt	2
+Dawn_2_IT025	Mannan	Minimal salt	3
+Dawn_2_IT026	Cellulose	Minimal salt	3
+Dawn_2_IT027	Xylan	Minimal salt	3
+Dawn_2_IT028	Aliginic acid	Minimal salt	3
+Dawn_2_IT029	Amylopectin	Minimal salt	3
+Dawn_2_IT030	Arabinoxylan	Minimal salt	3
+Dawn_2_IT031	Rhamnogalacturonan	Minimal salt	3
+Dawn_2_IT032	Glucuronoxylan	Minimal salt	3
+Dawn_2_IT033	Rhamnogalacturonan I	Minimal salt	3
+Dawn_2_IT034	Locust bean gum	Minimal salt	3
+Dawn_2_IT035	Chitin	Minimal salt	3
+Dawn_2_IT036	Starch	Minimal salt	3
+Dawn_2_IT037	Mannan	Minimal salt	4
+Dawn_2_IT038	Cellulose	Minimal salt	4
+Dawn_2_IT039	Xylan	Minimal salt	4
+Dawn_2_IT040	Aliginic acid	Minimal salt	4
+Dawn_2_IT041	Amylopectin	Minimal salt	4
+Dawn_2_IT042	Arabinoxylan	Minimal salt	4
+Dawn_2_IT043	Rhamnogalacturonan	Minimal salt	4
+Dawn_2_IT044	Glucuronoxylan	Minimal salt	4
+Dawn_2_IT045	Rhamnogalacturonan I	Minimal salt	4
+Dawn_2_IT046	Locust bean gum	Minimal salt	4
+Dawn_2_IT047	Chitin	Minimal salt	4
+Dawn_2_IT048	Starch	Minimal salt	4
+Dawn_2_IT049	Mannan	Minimal salt	5
+Dawn_2_IT050	Cellulose	Minimal salt	5
+Dawn_2_IT051	Xylan	Minimal salt	5
+Dawn_2_IT052	Aliginic acid	Minimal salt	5
+Dawn_2_IT053	Amylopectin	Minimal salt	5
+Dawn_2_IT054	Arabinoxylan	Minimal salt	5
+Dawn_2_IT055	Rhamnogalacturonan	Minimal salt	5
+Dawn_2_IT056	Glucuronoxylan	Minimal salt	5
+Dawn_2_IT057	Rhamnogalacturonan I	Minimal salt	5
+Dawn_2_IT058	Locust bean gum	Minimal salt	5
+Dawn_2_IT059	Chitin	Minimal salt	5
+Dawn_2_IT060	Starch	Minimal salt	5
+Dawn_2_IT061	Mannan	Minimal salt	6
+Dawn_2_IT062	Cellulose	Minimal salt	6
+Dawn_2_IT063	Xylan	Minimal salt	6
+Dawn_2_IT064	Aliginic acid	Minimal salt	6
+Dawn_2_IT065	Amylopectin	Minimal salt	6
+Dawn_2_IT066	Arabinoxylan	Minimal salt	6
+Dawn_2_IT067	Rhamnogalacturonan	Minimal salt	6
+Dawn_2_IT068	Glucuronoxylan	Minimal salt	6
+Dawn_2_IT069	Rhamnogalacturonan I	Minimal salt	6
+Dawn_2_IT070	Locust bean gum	Minimal salt	6
+Dawn_2_IT071	Chitin	Minimal salt	6
+Dawn_2_IT072	Starch	Minimal salt	6
+Dawn_2_IT073	Mannan	Minimal salt	7
+Dawn_2_IT074	Cellulose	Minimal salt	7
+Dawn_2_IT075	Xylan	Minimal salt	7
+Dawn_2_IT076	Aliginic acid	Minimal salt	7
+Dawn_2_IT077	Amylopectin	Minimal salt	7
+Dawn_2_IT078	Arabinoxylan	Minimal salt	7
+Dawn_2_IT079	Rhamnogalacturonan	Minimal salt	7
+Dawn_2_IT080	Glucuronoxylan	Minimal salt	7
+Dawn_2_IT081	Rhamnogalacturonan I	Minimal salt	7
+Dawn_2_IT082	Locust bean gum	Minimal salt	7
+Dawn_2_IT083	Chitin	Minimal salt	7
+Dawn_2_IT084	Starch	Minimal salt	7
+Dawn_2_IT085	Mannan	Minimal salt	8
+Dawn_2_IT086	Cellulose	Minimal salt	8
+Dawn_2_IT087	Xylan	Minimal salt	8
+Dawn_2_IT088	Aliginic acid	Minimal salt	8
+Dawn_2_IT089	Amylopectin	Minimal salt	8
+Dawn_2_IT090	Arabinoxylan	Minimal salt	8
+Dawn_2_IT091	Rhamnogalacturonan	Minimal salt	8
+Dawn_2_IT092	Glucuronoxylan	Minimal salt	8
+Dawn_2_IT093	Rhamnogalacturonan I	Minimal salt	8
+Dawn_2_IT094	Locust bean gum	Minimal salt	8
+Dawn_2_IT095	Chitin	Minimal salt	8
+Dawn_2_IT096	Starch	Minimal salt	8
+Dawn_3_IT001	Dextran	High salt	1
+Dawn_3_IT002	Arabinogalactan	High salt	1
+Dawn_3_IT003	Glucosamine	High salt	1
+Dawn_3_IT004	Ethylene glycol	High salt	1
+Dawn_3_IT005	Shikimic acid	High salt	1
+Dawn_3_IT006	Laminarin	High salt	1
+Dawn_3_IT007	Xylose	High salt	1
+Dawn_3_IT008	Chondroitin	High salt	1
+Dawn_3_IT009	Salicylic acid	High salt	1
+Dawn_3_IT010	Glycogen	High salt	1
+Dawn_3_IT011	Cellopentaose	High salt	1
+Dawn_3_IT012	Cellobiose	High salt	1
+Dawn_3_IT013	Dextran	High salt	2
+Dawn_3_IT014	Arabinogalactan	High salt	2
+Dawn_3_IT015	Glucosamine	High salt	2
+Dawn_3_IT016	Ethylene glycol	High salt	2
+Dawn_3_IT017	Shikimic acid	High salt	2
+Dawn_3_IT018	Laminarin	High salt	2
+Dawn_3_IT019	Xylose	High salt	2
+Dawn_3_IT020	Chondroitin	High salt	2
+Dawn_3_IT021	Salicylic acid	High salt	2
+Dawn_3_IT022	Glycogen	High salt	2
+Dawn_3_IT023	Cellopentaose	High salt	2
+Dawn_3_IT024	Cellobiose	High salt	2
+Dawn_3_IT025	Dextran	High salt	3
+Dawn_3_IT026	Arabinogalactan	High salt	3
+Dawn_3_IT027	Glucosamine	High salt	3
+Dawn_3_IT028	Ethylene glycol	High salt	3
+Dawn_3_IT029	Shikimic acid	High salt	3
+Dawn_3_IT030	Laminarin	High salt	3
+Dawn_3_IT031	Xylose	High salt	3
+Dawn_3_IT032	Chondroitin	High salt	3
+Dawn_3_IT033	Salicylic acid	High salt	3
+Dawn_3_IT034	Glycogen	High salt	3
+Dawn_3_IT035	Cellopentaose	High salt	3
+Dawn_3_IT036	Cellobiose	High salt	3
+Dawn_3_IT037	Dextran	High salt	4
+Dawn_3_IT038	Arabinogalactan	High salt	4
+Dawn_3_IT039	Glucosamine	High salt	4
+Dawn_3_IT040	Ethylene glycol	High salt	4
+Dawn_3_IT041	Shikimic acid	High salt	4
+Dawn_3_IT042	Laminarin	High salt	4
+Dawn_3_IT043	Xylose	High salt	4
+Dawn_3_IT044	Chondroitin	High salt	4
+Dawn_3_IT045	Salicylic acid	High salt	4
+Dawn_3_IT046	Glycogen	High salt	4
+Dawn_3_IT047	Cellopentaose	High salt	4
+Dawn_3_IT048	Cellobiose	High salt	4
+Dawn_3_IT049	Dextran	High salt	5
+Dawn_3_IT050	Arabinogalactan	High salt	5
+Dawn_3_IT051	Glucosamine	High salt	5
+Dawn_3_IT052	Ethylene glycol	High salt	5
+Dawn_3_IT053	Shikimic acid	High salt	5
+Dawn_3_IT054	Laminarin	High salt	5
+Dawn_3_IT055	Xylose	High salt	5
+Dawn_3_IT056	Chondroitin	High salt	5
+Dawn_3_IT057	Salicylic acid	High salt	5
+Dawn_3_IT058	Glycogen	High salt	5
+Dawn_3_IT059	Cellopentaose	High salt	5
+Dawn_3_IT060	Cellobiose	High salt	5
+Dawn_3_IT061	Dextran	High salt	6
+Dawn_3_IT062	Arabinogalactan	High salt	6
+Dawn_3_IT063	Glucosamine	High salt	6
+Dawn_3_IT064	Ethylene glycol	High salt	6
+Dawn_3_IT065	Shikimic acid	High salt	6
+Dawn_3_IT066	Laminarin	High salt	6
+Dawn_3_IT068	Chondroitin	High salt	6
+Dawn_3_IT069	Salicylic acid	High salt	6
+Dawn_3_IT070	Glycogen	High salt	6
+Dawn_3_IT071	Cellopentaose	High salt	6
+Dawn_3_IT072	Cellobiose	High salt	6
+Dawn_3_IT073	Dextran	High salt	7
+Dawn_3_IT074	Arabinogalactan	High salt	7
+Dawn_3_IT075	Glucosamine	High salt	7
+Dawn_3_IT076	Ethylene glycol	High salt	7
+Dawn_3_IT077	Shikimic acid	High salt	7
+Dawn_3_IT078	Laminarin	High salt	7
+Dawn_3_IT079	Xylose	High salt	6
+Dawn_3_IT080	Chondroitin	High salt	7
+Dawn_3_IT081	Salicylic acid	High salt	7
+Dawn_3_IT082	Glycogen	High salt	7
+Dawn_3_IT083	Cellopentaose	High salt	7
+Dawn_3_IT084	Cellobiose	High salt	7
+Dawn_3_IT085	Dextran	High salt	8
+Dawn_3_IT086	Arabinogalactan	High salt	8
+Dawn_3_IT087	Glucosamine	High salt	8
+Dawn_3_IT088	Ethylene glycol	High salt	8
+Dawn_3_IT089	Shikimic acid	High salt	8
+Dawn_3_IT090	Laminarin	High salt	8
+Dawn_3_IT091	Xylose	High salt	7
+Dawn_3_IT092	Chondroitin	High salt	8
+Dawn_3_IT093	Salicylic acid	High salt	8
+Dawn_3_IT094	Glycogen	High salt	8
+Dawn_3_IT095	Cellopentaose	High salt	8
+Dawn_3_IT096	Cellobiose	High salt	8
+Dawn_4_IT001	Mannan	High salt	1
+Dawn_4_IT002	Cellulose	High salt	1
+Dawn_4_IT003	Xylan	High salt	1
+Dawn_4_IT004	Aliginic acid	High salt	1
+Dawn_4_IT005	Amylopectin	High salt	1
+Dawn_4_IT006	Arabinoxylan	High salt	1
+Dawn_4_IT007	Rhamnogalacturonan	High salt	1
+Dawn_4_IT008	Glucuronoxylan	High salt	1
+Dawn_4_IT009	Rhamnogalacturonan I	High salt	1
+Dawn_4_IT010	Locust bean gum	High salt	1
+Dawn_4_IT011	Chitin	High salt	1
+Dawn_4_IT012	Starch	High salt	1
+Dawn_4_IT013	Mannan	High salt	2
+Dawn_4_IT014	Cellulose	High salt	2
+Dawn_4_IT015	Xylan	High salt	2
+Dawn_4_IT016	Aliginic acid	High salt	2
+Dawn_4_IT017	Amylopectin	High salt	2
+Dawn_4_IT018	Arabinoxylan	High salt	2
+Dawn_4_IT019	Rhamnogalacturonan	High salt	2
+Dawn_4_IT020	Glucuronoxylan	High salt	2
+Dawn_4_IT021	Rhamnogalacturonan I	High salt	2
+Dawn_4_IT022	Locust bean gum	High salt	2
+Dawn_4_IT023	Chitin	High salt	2
+Dawn_4_IT024	Starch	High salt	2
+Dawn_4_IT025	Mannan	High salt	3
+Dawn_4_IT026	Cellulose	High salt	3
+Dawn_4_IT027	Xylan	High salt	3
+Dawn_4_IT028	Aliginic acid	High salt	3
+Dawn_4_IT029	Amylopectin	High salt	3
+Dawn_4_IT030	Arabinoxylan	High salt	3
+Dawn_4_IT031	Rhamnogalacturonan	High salt	3
+Dawn_4_IT032	Glucuronoxylan	High salt	3
+Dawn_4_IT033	Rhamnogalacturonan I	High salt	3
+Dawn_4_IT034	Locust bean gum	High salt	3
+Dawn_4_IT035	Chitin	High salt	3
+Dawn_4_IT036	Starch	High salt	3
+Dawn_4_IT037	Mannan	High salt	4
+Dawn_4_IT038	Cellulose	High salt	4
+Dawn_4_IT039	Xylan	High salt	4
+Dawn_4_IT040	Aliginic acid	High salt	4
+Dawn_4_IT041	Amylopectin	High salt	4
+Dawn_4_IT042	Arabinoxylan	High salt	4
+Dawn_4_IT043	Rhamnogalacturonan	High salt	4
+Dawn_4_IT044	Glucuronoxylan	High salt	4
+Dawn_4_IT045	Rhamnogalacturonan I	High salt	4
+Dawn_4_IT046	Locust bean gum	High salt	4
+Dawn_4_IT047	Chitin	High salt	4
+Dawn_4_IT048	Starch	High salt	4
+Dawn_4_IT049	Mannan	High salt	5
+Dawn_4_IT050	Cellulose	High salt	5
+Dawn_4_IT051	Xylan	High salt	5
+Dawn_4_IT052	Aliginic acid	High salt	5
+Dawn_4_IT053	Amylopectin	High salt	5
+Dawn_4_IT054	Arabinoxylan	High salt	5
+Dawn_4_IT055	Rhamnogalacturonan	High salt	5
+Dawn_4_IT056	Glucuronoxylan	High salt	5
+Dawn_4_IT057	Rhamnogalacturonan I	High salt	5
+Dawn_4_IT058	Locust bean gum	High salt	5
+Dawn_4_IT059	Chitin	High salt	5
+Dawn_4_IT060	Starch	High salt	5
+Dawn_4_IT061	Mannan	High salt	6
+Dawn_4_IT062	Cellulose	High salt	6
+Dawn_4_IT063	Xylan	High salt	6
+Dawn_4_IT064	Aliginic acid	High salt	6
+Dawn_4_IT065	Amylopectin	High salt	6
+Dawn_4_IT066	Arabinoxylan	High salt	6
+Dawn_4_IT067	Rhamnogalacturonan	High salt	6
+Dawn_4_IT068	Glucuronoxylan	High salt	6
+Dawn_4_IT069	Rhamnogalacturonan I	High salt	6
+Dawn_4_IT070	Locust bean gum	High salt	6
+Dawn_4_IT071	Chitin	High salt	6
+Dawn_4_IT072	Starch	High salt	6
+Dawn_4_IT073	Mannan	High salt	7
+Dawn_4_IT074	Cellulose	High salt	7
+Dawn_4_IT076	Aliginic acid	High salt	7
+Dawn_4_IT077	Amylopectin	High salt	7
+Dawn_4_IT078	Arabinoxylan	High salt	7
+Dawn_4_IT079	Rhamnogalacturonan	High salt	7
+Dawn_4_IT080	Glucuronoxylan	High salt	7
+Dawn_4_IT081	Rhamnogalacturonan I	High salt	7
+Dawn_4_IT082	Locust bean gum	High salt	7
+Dawn_4_IT083	Chitin	High salt	7
+Dawn_4_IT084	Starch	High salt	7
+Dawn_4_IT085	Mannan	High salt	8
+Dawn_4_IT086	Cellulose	High salt	8
+Dawn_4_IT087	Xylan	High salt	7
+Dawn_4_IT089	Amylopectin	High salt	8
+Dawn_4_IT090	Arabinoxylan	High salt	8
+Dawn_4_IT091	Rhamnogalacturonan	High salt	8
+Dawn_4_IT092	Glucuronoxylan	High salt	8
+Dawn_4_IT093	Rhamnogalacturonan I	High salt	8
+Dawn_4_IT094	Locust bean gum	High salt	8
+Dawn_4_IT095	Chitin	High salt	8
+Dawn_4_IT096	Starch	High salt	8
+Dawn_5_IT001	No compound control	Minimal salt	1
+Dawn_5_IT002	No compound control	Minimal salt	2
+Dawn_5_IT003	No compound control	Minimal salt	3
+Dawn_5_IT004	No compound control	Minimal salt	4
+Dawn_5_IT005	No compound control	Minimal salt	5
+Dawn_5_IT006	No compound control	Minimal salt	6
+Dawn_5_IT007	No compound control	Minimal salt	7
+Dawn_5_IT008	No compound control	Minimal salt	8
+Dawn_5_IT009	No compound control	High salt	1
+Dawn_5_IT010	No compound control	High salt	2
+Dawn_5_IT011	No compound control	High salt	3
+Dawn_5_IT012	No compound control	High salt	4
+Dawn_5_IT013	No compound control	High salt	5
+Dawn_5_IT014	No compound control	High salt	6
+Dawn_5_IT015	No compound control	High salt	7
+Dawn_5_IT016	No compound control	High salt	8
+Dawn_5_IT017	Soil tea	none	1
+Dawn_5_IT018	Soil tea	none	2
+Dawn_5_IT019	Soil tea	none	3
+Dawn_5_IT020	Soil tea	none	4
+Dawn_5_IT021	Soil tea	none	5
+Dawn_5_IT022	Soil tea	none	6
+Dawn_5_IT023	Soil tea	none	7
+Dawn_5_IT024	Soil tea	none	8
